@@ -918,5 +918,26 @@
     "youtube_url": "https://youtu.be/BxilocIRFLg",
     "publish_at": "2026-11-29T16:30:00Z",
     "uploaded_at": "2026-11-27T04:41:51.425655+00:00"
+  },
+  {
+    "id": "cats-eyes-shine",
+    "style": "inside-out",
+    "folder": "videos/cats-eyes-shine",
+    "video_file": "videos/cats-eyes-shine/renders/cats-eyes-shine.mp4",
+    "thumbnail": "videos/cats-eyes-shine/thumbnail.jpg",
+    "title": "Why Do Cats' Eyes Glow in the Dark? \ud83d\udc31\u2728 #Shorts",
+    "description": "Why do cats' eyes shine in the dark?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Cats",
+      "Animals",
+      "Biology",
+      "Vision",
+      "MicroDocs"
+    ],
+    "status": "scheduled",
+    "youtube_url": "https://youtu.be/6eGyIDmkLsE",
+    "publish_at": "2026-11-29T23:30:00Z",
+    "uploaded_at": "2026-11-28T22:14:02.470564+00:00"
   }
 ]

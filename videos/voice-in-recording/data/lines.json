@@ -1,5 +1,5 @@
 {
- "duration": 33.572,
+ "duration": 33.571,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -37,13 +37,13 @@
    "i": 5,
    "text": "An audio recording captures only the airborne sound waves, revealing how your voice actually sounds to the world.",
    "start": 22.61,
-   "end": 27.772
+   "end": 27.77
   },
   {
    "i": 6,
    "text": "Don't worry; everyone hates their recorded voice, but to others, it sounds completely normal.",
-   "start": 28.052,
-   "end": 32.272
+   "start": 28.05,
+   "end": 32.271
   }
  ]
 }

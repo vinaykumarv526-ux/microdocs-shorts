@@ -1,5 +1,5 @@
 {
- "duration": 34.01,
+ "duration": 34.004,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -25,25 +25,25 @@
    "i": 3,
    "text": "When vehicle tires roll over the milled asphalt grooves, it creates intense tactile vibrations and a loud drone.",
    "start": 13.693,
-   "end": 18.87
+   "end": 18.865
   },
   {
    "i": 4,
    "text": "This physical jolt instantly shocks drowsy or inattentive drivers awake before they crash into trees.",
-   "start": 19.151,
-   "end": 23.746
+   "start": 19.145,
+   "end": 23.74
   },
   {
    "i": 5,
    "text": "Federal studies show rumble strips reduce fatal run-off-the-road crashes by over thirty-five percent.",
-   "start": 24.026,
-   "end": 28.555
+   "start": 24.02,
+   "end": 28.549
   },
   {
    "i": 6,
    "text": "Those humble grooves in the pavement silently save thousands of lives every single year.",
-   "start": 28.835,
-   "end": 32.71
+   "start": 28.829,
+   "end": 32.704
   }
  ]
 }

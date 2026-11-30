@@ -177,6 +177,10 @@ def generate_shots_inside_out(topic):
         "why-deja-vu": ("dejavuKit.js", "DJK"),
         "airplane-window-hole": ("windowKit.js", "WK"),
         "how-trains-run": ("trainKit.js", "TK"),
+        "cats-eyes-shine": ("catEyeKit.js", "CEK"),
+        "voice-in-recording": ("voiceKit.js", "VK"),
+        "rumble-strips": ("rumbleKit.js", "RK"),
+        "why-brain-freeze": ("freezeKit.js", "FK"),
     }
 
     code = f"""// AUTO-GENERATED 2D FLAT ARCHITECTURAL MODEL: {topic['title']}

@@ -15,7 +15,7 @@ if hasattr(sys.stderr, 'reconfigure'):
 sys.path.insert(0, str(Path(__file__).parent))
 from youtube_upload import upload_video
 from catalog import TOPICS
-from generate_topic_project import create_project_for_topic, render_project
+from generate_topic_project import create_project_for_topic, render_project, CUSTOM_KIT_MAP
 
 QUEUE_FILE = Path("queue.json")
 MIN_FUTURE_BUFFER = 6  # 6 slots = 3 full days ahead (2 videos per day)
@@ -32,11 +32,15 @@ DAILY_SLOTS = [
 ]
 
 def get_next_slot(latest_str):
+    now = datetime.now(timezone.utc)
     if not latest_str:
-        now = datetime.now(timezone.utc)
-        target_date = now.date() + timedelta(days=1)
-        first_h, first_m = DAILY_SLOTS[0]
-        return datetime(target_date.year, target_date.month, target_date.day, first_h, first_m, tzinfo=timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+        # Pick the next upcoming daily slot at least 20 mins from now
+        for day_offset in range(0, 3):
+            target_date = now.date() + timedelta(days=day_offset)
+            for h, m in DAILY_SLOTS:
+                cand = datetime(target_date.year, target_date.month, target_date.day, h, m, tzinfo=timezone.utc)
+                if cand > now + timedelta(minutes=20):
+                    return cand.strftime('%Y-%m-%dT%H:%M:%SZ')
 
     dt = datetime.fromisoformat(latest_str.replace('Z', '+00:00'))
     curr_h, curr_m = dt.hour, dt.minute
@@ -45,11 +49,14 @@ def get_next_slot(latest_str):
     for h, m in DAILY_SLOTS:
         if (h > curr_h) or (h == curr_h and m > curr_m):
             next_dt = dt.replace(hour=h, minute=m, second=0, microsecond=0)
-            return next_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
+            if next_dt > now + timedelta(minutes=20):
+                return next_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
 
-    # Otherwise roll over to first slot of next day
+    # Otherwise roll over to first future slot
     first_h, first_m = DAILY_SLOTS[0]
     next_dt = (dt + timedelta(days=1)).replace(hour=first_h, minute=first_m, second=0, microsecond=0)
+    while next_dt <= now + timedelta(minutes=20):
+        next_dt += timedelta(days=1)
     return next_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
 
 def main():
@@ -63,15 +70,21 @@ def main():
     now_utc = datetime.now(timezone.utc)
     print(f"Current UTC time: {now_utc.isoformat()}")
 
-    # 1. Process any manually queued "ready" items first
+    future_scheduled = [
+        x for x in queue
+        if x.get("publish_at") and datetime.fromisoformat(x["publish_at"].replace("Z", "+00:00")) > now_utc
+    ]
+    latest_slot = max((x["publish_at"] for x in future_scheduled), default=None)
+
+    # 1. Process any manually queued "ready" bespoke items first
     ready_item = next((x for x in queue if x.get("status") == "ready"), None)
     if ready_item:
-        print(f"Found ready item: {ready_item['id']} ('{ready_item['title']}')")
+        print(f"Found ready bespoke item: {ready_item['id']} ('{ready_item['title']}')")
+        folder = Path(ready_item["folder"])
         video_path = Path(ready_item["video_file"])
         if not video_path.exists():
-            folder = Path(ready_item["folder"])
             render_project(folder, ready_item["id"])
-        
+
         thumb_file = folder / "thumbnail.jpg"
         if not thumb_file.exists() and video_path.exists():
             try:
@@ -81,6 +94,9 @@ def main():
                 print(f"Thumbnail generation warning: {e}")
 
         publish_at = ready_item.get("publish_at")
+        if not publish_at or datetime.fromisoformat(publish_at.replace("Z", "+00:00")) <= now_utc + timedelta(minutes=20):
+            publish_at = get_next_slot(latest_slot)
+
         video_id = upload_video(
             file_path=str(video_path),
             title=ready_item["title"],
@@ -91,42 +107,34 @@ def main():
             thumbnail_path=str(thumb_file) if thumb_file and thumb_file.exists() else None
         )
         ready_item["status"] = "scheduled" if publish_at else "uploaded"
+        ready_item["publish_at"] = publish_at
         ready_item["uploaded_at"] = datetime.now(timezone.utc).isoformat()
         ready_item["youtube_url"] = f"https://youtu.be/{video_id}"
         if thumb_file and thumb_file.exists():
             ready_item["thumbnail"] = f"videos/{ready_item['id']}/thumbnail.jpg"
         with open(QUEUE_FILE, "w", encoding="utf-8") as f:
             json.dump(queue, f, indent=2)
-        print(f"Successfully processed ready item -> https://youtu.be/{video_id}")
+        print(f"Successfully scheduled ready item -> https://youtu.be/{video_id} at {publish_at}")
+        return
 
-    # 2. Check future scheduled items to ensure 2-day buffer
-    future_scheduled = [
-        x for x in queue
-        if x.get("publish_at") and datetime.fromisoformat(x["publish_at"].replace("Z", "+00:00")) > now_utc
-    ]
+    # 2. Check future scheduled items
     print(f"Future scheduled videos count: {len(future_scheduled)}")
     for item in future_scheduled:
         print(f"  • {item['publish_at']}: {item['title']} ({item.get('youtube_url', 'N/A')})")
 
-    # Find the latest scheduled slot time
-    latest_slot = None
-    if future_scheduled:
-        latest_slot = max(x["publish_at"] for x in future_scheduled)
-    elif queue:
-        scheduled_all = [x["publish_at"] for x in queue if x.get("publish_at")]
-        if scheduled_all:
-            latest_slot = max(scheduled_all)
+    # Guard: NEVER fall back to generic template placeholders if a topic lacks a bespoke kit
+    existing_ids = {x["id"] for x in queue}
+    available_topics = [
+        t for t in TOPICS
+        if t["id"] not in existing_ids
+        and (t["id"] in CUSTOM_KIT_MAP or (Path("videos") / t["id"] / "src" / "shots.js").exists())
+    ]
 
-    # If future buffer is less than required (or during twice-daily schedule run)
-    # create the next video and schedule it to keep the 2-day horizon
+    if not available_topics:
+        print("No pre-built bespoke topics or 'ready' queue items left. Skipping to avoid generic fallback visuals.")
+        return
+
     if len(future_scheduled) < MIN_FUTURE_BUFFER or True:
-        existing_ids = {x["id"] for x in queue}
-        available_topics = [t for t in TOPICS if t["id"] not in existing_ids]
-
-        if not available_topics:
-            print("All catalog topics have been produced! Please add more topics to catalog.py.")
-            return
-
         target_slot = get_next_slot(latest_slot)
         retry_count = 0
         for next_topic in available_topics:

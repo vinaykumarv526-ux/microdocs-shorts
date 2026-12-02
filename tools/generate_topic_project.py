@@ -160,6 +160,30 @@ export function buildShots(E) {{
     return code
 
 
+# Registry of topics that have custom topic-specific vector kits
+CUSTOM_KIT_MAP = {
+    "traffic-lights-colors": ("trafficKit.js", "TLK"),
+    "why-popcorn-pops": ("popcornKit.js", "PK"),
+    "manhole-round": ("manholeKit.js", "MK"),
+    "american-wood-frame-homes": ("woodHouseKit.js", "WHK"),
+    "why-deja-vu": ("dejavuKit.js", "DJK"),
+    "airplane-window-hole": ("windowKit.js", "WK"),
+    "how-trains-run": ("trainKit.js", "TK"),
+    "cats-eyes-shine": ("catEyeKit.js", "CEK"),
+    "voice-in-recording": ("voiceKit.js", "VK"),
+    "rumble-strips": ("rumbleKit.js", "RK"),
+    "why-brain-freeze": ("freezeKit.js", "FK"),
+    "body-stored-energy": ("fatBurnKit.js", "FBK"),
+    "phone-stop-updates": ("phoneUpdateKit.js", "PUK"),
+    "black-hole-fall": ("blackHoleKit.js", "BHK"),
+    "us-power-grid-failure": ("powerGridKit.js", "PGK"),
+    "bridge-closes-rush-hour": ("bridgeTrafficKit.js", "BTK"),
+    "rocket-launch-first-60s": ("rocketLaunchKit.js", "RLK"),
+    "plastic-bottle-recycling": ("recyclingKit.js", "RCK"),
+    "hurricane-hits-coast": ("hurricaneKit.js", "HK"),
+}
+
+
 # --- 2. INSIDE OUT 2D SHOTS GENERATOR ---
 def generate_shots_inside_out(topic):
     title = topic['title'].upper().replace('?', '')
@@ -168,20 +192,7 @@ def generate_shots_inside_out(topic):
     lines = topic["script"]["lines"]
     num_lines = len(lines)
 
-    # Check if a custom kit exists for this topic
-    custom_kit_map = {
-        "traffic-lights-colors": ("trafficKit.js", "TLK"),
-        "why-popcorn-pops": ("popcornKit.js", "PK"),
-        "manhole-round": ("manholeKit.js", "MK"),
-        "american-wood-frame-homes": ("woodHouseKit.js", "WHK"),
-        "why-deja-vu": ("dejavuKit.js", "DJK"),
-        "airplane-window-hole": ("windowKit.js", "WK"),
-        "how-trains-run": ("trainKit.js", "TK"),
-        "cats-eyes-shine": ("catEyeKit.js", "CEK"),
-        "voice-in-recording": ("voiceKit.js", "VK"),
-        "rumble-strips": ("rumbleKit.js", "RK"),
-        "why-brain-freeze": ("freezeKit.js", "FK"),
-    }
+    custom_kit_map = CUSTOM_KIT_MAP
 
     code = f"""// AUTO-GENERATED 2D FLAT ARCHITECTURAL MODEL: {topic['title']}
 import {{ ctx, C, W, H, clamp, lerp, seg, eo, eio, eob, rnd, bigText, rr, circle, ell, line, fillAll }} from './core/lib.js';
@@ -626,9 +637,12 @@ VOICE_MAP = {
     "tall-tale": "en-US-BrianNeural"
 }
 
-def create_project_for_topic(topic, style="inside-out"):
+def create_project_for_topic(topic, style="inside-out", force=False):
     topic_id = topic["id"]
     project_dir = Path(f"videos/{topic_id}")
+    if (project_dir / "src/shots.js").exists() and not force:
+        print(f"Preserving existing bespoke project at {project_dir}")
+        return project_dir
     
     # Pick template directory based on style
     template_name = f"template_{style.replace('-', '_')}"

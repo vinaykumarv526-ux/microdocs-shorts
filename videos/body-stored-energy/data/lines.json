@@ -1,5 +1,5 @@
 {
- "duration": 34.187,
+ "duration": 34.181,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -31,19 +31,19 @@
    "i": 4,
    "text": "Your metabolism flips the biological metabolic switch, breaking down adipose tissue into fatty acids.",
    "start": 19.166,
-   "end": 24.303
+   "end": 24.298
   },
   {
    "i": 5,
    "text": "By hour sixteen, ketones flood your bloodstream to fuel your brain with razor-sharp focus.",
-   "start": 24.583,
-   "end": 28.783
+   "start": 24.578,
+   "end": 28.778
   },
   {
    "i": 6,
    "text": "Intermittent fasting simply allows your ancient fat-burning engine time to turn on.",
-   "start": 29.063,
-   "end": 32.887
+   "start": 29.058,
+   "end": 32.881
   }
  ]
 }

@@ -7,8 +7,7 @@
   },
   {
    "t": 0.3,
-   "type": "slide",
-   "dur": 3.5
+   "type": "pop"
   },
   {
    "t": 5.496,
@@ -23,16 +22,16 @@
    "type": "whoosh"
   },
   {
-   "t": 10.39,
-   "type": "slam"
+   "t": 10.44,
+   "type": "pop"
   },
   {
    "t": 14.913,
    "type": "whoosh"
   },
   {
-   "t": 15.263,
-   "type": "pop"
+   "t": 15.163,
+   "type": "slam"
   },
   {
    "t": 19.848,

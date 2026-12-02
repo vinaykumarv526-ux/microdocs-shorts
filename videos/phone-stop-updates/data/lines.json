@@ -1,5 +1,5 @@
 {
- "duration": 33.825,
+ "duration": 33.807,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -31,19 +31,19 @@
    "i": 4,
    "text": "Newer operating systems require modern neural engines, larger RAM, and advanced GPU instruction sets.",
    "start": 17.324,
-   "end": 22.803
+   "end": 22.785
   },
   {
    "i": 5,
    "text": "Without chipmaker driver support, installing new updates would cause phones to lag, overheat, and crash.",
-   "start": 23.083,
-   "end": 28.033
+   "start": 23.065,
+   "end": 28.015
   },
   {
    "i": 6,
    "text": "Once updates stop, unpatched security vulnerabilities make it time for a phone upgrade.",
-   "start": 28.313,
-   "end": 32.525
+   "start": 28.295,
+   "end": 32.507
   }
  ]
 }

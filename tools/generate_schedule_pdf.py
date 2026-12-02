@@ -89,14 +89,18 @@ def main():
 
     used_count = len(ordered_entries)
     remaining_items = []
-    for item in ready_items:
+    for ready_idx, item in enumerate(ready_items):
+        upload_day = 2 + (ready_idx // 6)
+        upload_utc = datetime(2026, 12, 3, 9, 0, tzinfo=timezone.utc) + timedelta(days=ready_idx // 6)
         remaining_items.append(
             {
                 "id": item["id"],
                 "title": item["title"],
-                "status": "Ready (Cron)",
-                "url": "Auto-upload via Cron",
+                "status": f"Ready (Day {upload_day})",
+                "url": f"Upload {upload_utc.strftime('%b %d')} 09:00 Z",
                 "kit": CUSTOM_KIT_MAP.get(item["id"], ("Custom", ""))[0],
+                "upload_utc": upload_utc,
+                "publish_utc": datetime.fromisoformat(item["publish_at"].replace("Z", "+00:00")) if item.get("publish_at") else None,
             }
         )
     for t in upcoming_topics:
@@ -113,7 +117,8 @@ def main():
 
     for idx in range(used_count, len(slots_utc)):
         entry = remaining_items[idx - used_count]
-        entry["publish_utc"] = slots_utc[idx]
+        if not entry.get("publish_utc"):
+            entry["publish_utc"] = slots_utc[idx]
         ordered_entries.append(entry)
 
     # Build PDF
@@ -199,13 +204,13 @@ def main():
     summary_data = [
         [
             Paragraph("<b>Window:</b> Dec 03 – Dec 23, 2026 (IST)", cell_style),
-            Paragraph("<b>Cadence:</b> 2 Shorts/Day (42 Total)", cell_style),
+            Paragraph("<b>Publish Pace:</b> 2 Shorts/Day (42 Total)", cell_style),
             Paragraph("<b>Slot 1:</b> 05:00 AM IST (23:30 UTC / 06:30 PM EST)", cell_style),
             Paragraph("<b>Slot 2:</b> 10:00 PM IST (16:30 UTC / 11:30 AM EST)", cell_style),
-            Paragraph("<b>Cron:</b> 22:30 UTC &amp; 15:30 UTC", cell_style),
+            Paragraph("<b>Upload Cron:</b> 6/Day @ 09:00 UTC (Done Day 7)", cell_style),
         ]
     ]
-    sum_table = Table(summary_data, colWidths=[50 * mm, 46 * mm, 66 * mm, 66 * mm, 48 * mm])
+    sum_table = Table(summary_data, colWidths=[46 * mm, 46 * mm, 64 * mm, 64 * mm, 56 * mm])
     sum_table.setStyle(
         TableStyle(
             [
@@ -222,8 +227,8 @@ def main():
     elements.append(sum_table)
     elements.append(Spacer(1, 2 * mm))
 
-    col_widths = [9 * mm, 37 * mm, 34 * mm, 21 * mm, 39 * mm, 70 * mm, 29 * mm, 37 * mm]
-    headers = ["#", "Publish Time (IST)", "Publish (UTC / EST)", "Cron", "Topic ID", "Video Title", "Status", "YouTube URL / Pipeline"]
+    col_widths = [9 * mm, 37 * mm, 34 * mm, 24 * mm, 39 * mm, 67 * mm, 29 * mm, 37 * mm]
+    headers = ["#", "Publish Time (IST)", "Publish (UTC / EST)", "Upload Batch", "Topic ID", "Video Title", "Status", "YouTube URL / Pipeline"]
 
     for week_idx in range(3):
         start_i = week_idx * 14
@@ -259,9 +264,14 @@ def main():
 
             ist_str = pub_ist.strftime("%a %b %d · %I:%M %p")
             utc_str = pub_utc.strftime("%Y-%m-%d %H:%M Z") + "\n" + pub_est.strftime("(%b %d %I:%M %p EST)")
-            cron_str = cron_utc.strftime("%b %d %H:%M Z")
-
             status = item["status"]
+            if item.get("upload_utc"):
+                cron_str = item["upload_utc"].strftime("%b %d 09:00 Z")
+            elif status == "Scheduled":
+                cron_str = "Day 1 (Uploaded)"
+            else:
+                cron_str = (pub_utc - timedelta(hours=1)).strftime("%b %d %H:%M Z")
+
             if status == "Scheduled":
                 status_color = "#047857"
                 bg_badge = "#D1FAE5"
@@ -297,7 +307,7 @@ def main():
         if week_idx == 2:
             elements.append(
                 Paragraph(
-                    "<b>Production Guard Note:</b> Slots 1–6 are already rendered &amp; scheduled on YouTube. Slots 7–8 (plastic-bottle-recycling &amp; hurricane-hits-coast) have bespoke kits built and are queued as 'ready' for GitHub Actions. Slots 9–42 require building custom 2D vector kits ahead of their cron trigger so the pipeline never falls back to generic placeholders.",
+                    "<b>7-Day Completion Plan (All 42 Videos Have Bespoke Visual Kits):</b> Slots 1–6 uploaded on Day 1 (Dec 02–03). Daily GitHub Actions cron at 09:00 UTC (01:00 AM PST / 02:30 PM IST) uploads 6 ready bespoke shorts per day across Days 2–7 (Dec 03–08), completing all 42 scheduled YouTube Shorts for the full 3-week horizon by Day 7.",
                     note_style,
                 )
             )

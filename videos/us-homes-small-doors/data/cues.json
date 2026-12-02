@@ -7,31 +7,30 @@
   },
   {
    "t": 0.3,
-   "type": "slide",
-   "dur": 3.5
+   "type": "pop"
   },
   {
    "t": 4.929,
    "type": "whoosh"
   },
   {
-   "t": 5.229,
-   "type": "pop"
+   "t": 5.179,
+   "type": "slam"
   },
   {
    "t": 8.322,
    "type": "whoosh"
   },
   {
-   "t": 8.572,
-   "type": "slam"
+   "t": 8.622,
+   "type": "pop"
   },
   {
    "t": 12.927,
    "type": "whoosh"
   },
   {
-   "t": 13.277,
+   "t": 13.227,
    "type": "pop"
   },
   {
@@ -47,8 +46,8 @@
    "type": "whoosh"
   },
   {
-   "t": 23.305,
-   "type": "ding"
+   "t": 23.355,
+   "type": "pop"
   },
   {
    "t": 27.868,

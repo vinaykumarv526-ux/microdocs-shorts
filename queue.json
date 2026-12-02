@@ -1144,7 +1144,8 @@
       "Plastic",
       "MicroDocs"
     ],
-    "status": "ready"
+    "status": "ready",
+    "publish_at": "2026-12-05T23:30:00Z"
   },
   {
     "id": "hurricane-hits-coast",
@@ -1161,6 +1162,619 @@
       "Nature",
       "MicroDocs"
     ],
-    "status": "ready"
+    "status": "ready",
+    "publish_at": "2026-12-06T16:30:00Z"
+  },
+  {
+    "id": "bee-sting-inside-body",
+    "style": "inside-out",
+    "folder": "videos/bee-sting-inside-body",
+    "video_file": "videos/bee-sting-inside-body/renders/bee-sting-inside-body.mp4",
+    "title": "What ACTUALLY Happens Inside Your Body After a Bee Sting? \ud83d\udc1d\ud83d\udca5 #Shorts",
+    "description": "What happens inside your body after a bee sting?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "BeeSting",
+      "ImmuneSystem",
+      "Anatomy",
+      "Science",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-06T23:30:00Z"
+  },
+  {
+    "id": "total-solar-eclipse-minutes",
+    "style": "inside-out",
+    "folder": "videos/total-solar-eclipse-minutes",
+    "video_file": "videos/total-solar-eclipse-minutes/renders/total-solar-eclipse-minutes.mp4",
+    "title": "What Happens in the First Minutes of a Solar Eclipse? \ud83c\udf18\u2600\ufe0f #Shorts",
+    "description": "What happens during the first minutes of a total solar eclipse?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "SolarEclipse",
+      "Space",
+      "Astronomy",
+      "Sun",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-07T16:30:00Z"
+  },
+  {
+    "id": "us-homes-small-doors",
+    "style": "inside-out",
+    "folder": "videos/us-homes-small-doors",
+    "video_file": "videos/us-homes-small-doors/renders/us-homes-small-doors.mp4",
+    "title": "Why Old American Homes Have Tiny Mystery Doors \ud83d\udeaa\u2753 #Shorts",
+    "description": "Why do U.S. homes have those little doors near the floor?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "AmericanHomes",
+      "History",
+      "Architecture",
+      "Curiosity",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-07T23:30:00Z"
+  },
+  {
+    "id": "school-bus-flashing-lights",
+    "style": "inside-out",
+    "folder": "videos/school-bus-flashing-lights",
+    "video_file": "videos/school-bus-flashing-lights/renders/school-bus-flashing-lights.mp4",
+    "title": "Why American School Buses Have Flashing Red Lights \ud83d\ude8c\ud83d\uded1 #Shorts",
+    "description": "Why do American school buses stop with flashing red lights?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "SchoolBus",
+      "TrafficLaws",
+      "Safety",
+      "USA",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-08T16:30:00Z"
+  },
+  {
+    "id": "us-electoral-vote-system",
+    "style": "inside-out",
+    "folder": "videos/us-electoral-vote-system",
+    "video_file": "videos/us-electoral-vote-system/renders/us-electoral-vote-system.mp4",
+    "title": "How the U.S. Electoral College ACTUALLY Works \ud83d\uddf3\ufe0f\ud83c\uddfa\ud83c\uddf8 #Shorts",
+    "description": "How does the U.S. electoral vote system work?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "ElectoralCollege",
+      "Politics",
+      "Government",
+      "USA",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-08T23:30:00Z"
+  },
+  {
+    "id": "highway-exit-numbers-milemarkers",
+    "style": "inside-out",
+    "folder": "videos/highway-exit-numbers-milemarkers",
+    "video_file": "videos/highway-exit-numbers-milemarkers/renders/highway-exit-numbers-milemarkers.mp4",
+    "title": "Why U.S. Highway Exit Numbers SKIP Numbers \ud83d\udee3\ufe0f\ud83d\udd22 #Shorts",
+    "description": "Why are U.S. highway exit numbers sometimes not consecutive?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Highways",
+      "TravelTips",
+      "Interstate",
+      "USA",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-09T16:30:00Z"
+  },
+  {
+    "id": "airport-luggage-sorting",
+    "style": "inside-out",
+    "folder": "videos/airport-luggage-sorting",
+    "video_file": "videos/airport-luggage-sorting/renders/airport-luggage-sorting.mp4",
+    "title": "How Airports Sort 100,000 Bags Without Losing Them \ud83e\uddf3\u2708\ufe0f #Shorts",
+    "description": "How do airport luggage systems sort thousands of bags?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Airport",
+      "Luggage",
+      "Aviation",
+      "Tech",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-09T23:30:00Z"
+  },
+  {
+    "id": "fire-hydrants-sidewalks",
+    "style": "inside-out",
+    "folder": "videos/fire-hydrants-sidewalks",
+    "video_file": "videos/fire-hydrants-sidewalks/renders/fire-hydrants-sidewalks.mp4",
+    "title": "Why Are Fire Hydrants Placed on Sidewalks? \ud83d\ude92\ud83d\udeb0 #Shorts",
+    "description": "Why do many U.S. neighborhoods have fire hydrants on the sidewalk?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "FireHydrant",
+      "Firefighter",
+      "CityPlanning",
+      "Safety",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-10T16:30:00Z"
+  },
+  {
+    "id": "911-find-location",
+    "style": "inside-out",
+    "folder": "videos/911-find-location",
+    "video_file": "videos/911-find-location/renders/911-find-location.mp4",
+    "title": "How Does 911 ACTUALLY Find Your Location? \ud83d\udea8\ud83d\udcde #Shorts",
+    "description": "How does the 911 system find your location?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "911",
+      "Emergency",
+      "Smartphone",
+      "Safety",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-10T23:30:00Z"
+  },
+  {
+    "id": "penny-cost",
+    "style": "inside-out",
+    "folder": "videos/penny-cost",
+    "video_file": "videos/penny-cost/renders/penny-cost.mp4",
+    "title": "Why Does It Cost 3\u00a2 to Make a 1\u00a2 Penny? \ud83e\ude99\ud83d\udcb8 #Shorts",
+    "description": "Why are pennies still around if they cost more to make?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Penny",
+      "Money",
+      "Economics",
+      "USMint",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-11T16:30:00Z"
+  },
+  {
+    "id": "drivethrough-loop-detector",
+    "style": "inside-out",
+    "folder": "videos/drivethrough-loop-detector",
+    "video_file": "videos/drivethrough-loop-detector/renders/drivethrough-loop-detector.mp4",
+    "title": "How Fast-Food Drive-Throughs Know You Arrived \ud83c\udf54\ud83d\ude97 #Shorts",
+    "description": "How does a drive-through know when your car arrives?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "FastFood",
+      "DriveThru",
+      "Tech",
+      "Invention",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-11T23:30:00Z"
+  },
+  {
+    "id": "daylight-saving-time-us",
+    "style": "inside-out",
+    "folder": "videos/daylight-saving-time-us",
+    "video_file": "videos/daylight-saving-time-us/renders/daylight-saving-time-us.mp4",
+    "title": "Why Some U.S. States NEVER Change Their Clocks \u23f0\u2600\ufe0f #Shorts",
+    "description": "Why do some U.S. states change clocks while others don't?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "DaylightSaving",
+      "Time",
+      "Arizona",
+      "Hawaii",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-12T16:30:00Z"
+  },
+  {
+    "id": "algorithm-video-recommendation",
+    "style": "inside-out",
+    "folder": "videos/algorithm-video-recommendation",
+    "video_file": "videos/algorithm-video-recommendation/renders/algorithm-video-recommendation.mp4",
+    "title": "How the Algorithm Knows What You'll Watch Next \ud83d\udcf1\ud83e\udd16 #Shorts",
+    "description": "How does an app know which videos you might watch?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Algorithm",
+      "TikTok",
+      "YouTube",
+      "AI",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-12T23:30:00Z"
+  },
+  {
+    "id": "delete-photo-phone",
+    "style": "inside-out",
+    "folder": "videos/delete-photo-phone",
+    "video_file": "videos/delete-photo-phone/renders/delete-photo-phone.mp4",
+    "title": "What REALLY Happens When You Delete a Photo? \ud83d\uddd1\ufe0f\ud83d\udcf8 #Shorts",
+    "description": "What happens when you delete a photo from your phone?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Smartphones",
+      "DataPrivacy",
+      "Tech",
+      "Storage",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-13T16:30:00Z"
+  },
+  {
+    "id": "website-hear-microphone",
+    "style": "inside-out",
+    "folder": "videos/website-hear-microphone",
+    "video_file": "videos/website-hear-microphone/renders/website-hear-microphone.mp4",
+    "title": "Can Websites Secretly Listen to Your Microphone? \ud83c\udf99\ufe0f\ud83d\udc40 #Shorts",
+    "description": "Can a website hear you through your microphone?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Privacy",
+      "CyberSecurity",
+      "Microphone",
+      "Web",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-13T23:30:00Z"
+  },
+  {
+    "id": "facial-recognition-phone",
+    "style": "inside-out",
+    "folder": "videos/facial-recognition-phone",
+    "video_file": "videos/facial-recognition-phone/renders/facial-recognition-phone.mp4",
+    "title": "How Face ID Works in Total Pitch Darkness \ud83d\udcf1\ud83d\udc41\ufe0f #Shorts",
+    "description": "How does facial recognition unlock a phone?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "FaceID",
+      "Apple",
+      "Smartphones",
+      "Biometrics",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-14T16:30:00Z"
+  },
+  {
+    "id": "wifi-drops-signal",
+    "style": "inside-out",
+    "folder": "videos/wifi-drops-signal",
+    "video_file": "videos/wifi-drops-signal/renders/wifi-drops-signal.mp4",
+    "title": "What REALLY Happens When Your Wi-Fi Drops? \ud83d\udcf6\u274c #Shorts",
+    "description": "What is actually happening when Wi-Fi drops?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "WiFi",
+      "Internet",
+      "Tech",
+      "HowItWorks",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-14T23:30:00Z"
+  },
+  {
+    "id": "how-ai-image-diffusion-works",
+    "style": "inside-out",
+    "folder": "videos/how-ai-image-diffusion-works",
+    "video_file": "videos/how-ai-image-diffusion-works/renders/how-ai-image-diffusion-works.mp4",
+    "title": "How AI Creates Hyper-Realistic Images in Seconds \ud83c\udfa8\ud83e\udd16 #Shorts",
+    "description": "How can AI create a realistic image from a sentence?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "AI",
+      "Midjourney",
+      "ArtificialIntelligence",
+      "Tech",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-15T16:30:00Z"
+  },
+  {
+    "id": "why-ads-follow-you",
+    "style": "inside-out",
+    "folder": "videos/why-ads-follow-you",
+    "video_file": "videos/why-ads-follow-you/renders/why-ads-follow-you.mp4",
+    "title": "Why That One Ad FOLLOWS You Everywhere Online \ud83c\udfaf\ud83d\uded2 #Shorts",
+    "description": "Why do ads seem to follow you around the internet?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "OnlineAds",
+      "Retargeting",
+      "Privacy",
+      "Marketing",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-15T23:30:00Z"
+  },
+  {
+    "id": "datacenter-power-loss",
+    "style": "inside-out",
+    "folder": "videos/datacenter-power-loss",
+    "video_file": "videos/datacenter-power-loss/renders/datacenter-power-loss.mp4",
+    "title": "What Happens When a Cloud Data Center Loses Power? \ud83c\udfe2\u26a1 #Shorts",
+    "description": "What happens when a data center loses power?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "DataCenter",
+      "Cloud",
+      "AWS",
+      "Tech",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-16T16:30:00Z"
+  },
+  {
+    "id": "qr-code-how-it-works",
+    "style": "inside-out",
+    "folder": "videos/qr-code-how-it-works",
+    "video_file": "videos/qr-code-how-it-works/renders/qr-code-how-it-works.mp4",
+    "title": "How Does a QR Code REALLY Store Information? \u2b1b\u2b1c #Shorts",
+    "description": "How do QR codes store information?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "QRCode",
+      "Tech",
+      "ComputerScience",
+      "HowItWorks",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-16T23:30:00Z"
+  },
+  {
+    "id": "two-people-same-ip",
+    "style": "inside-out",
+    "folder": "videos/two-people-same-ip",
+    "video_file": "videos/two-people-same-ip/renders/two-people-same-ip.mp4",
+    "title": "Can Two People Have the EXACT Same IP Address? \ud83c\udf10\ud83d\udcbb #Shorts",
+    "description": "Can two people have the same IP address?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "IPAddress",
+      "Networking",
+      "Internet",
+      "CyberSecurity",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-17T16:30:00Z"
+  },
+  {
+    "id": "stand-on-venus",
+    "style": "inside-out",
+    "folder": "videos/stand-on-venus",
+    "video_file": "videos/stand-on-venus/renders/stand-on-venus.mp4",
+    "title": "What If You Stood on the Surface of Venus? \ud83e\ude90\ud83d\udd25 #Shorts",
+    "description": "What would happen if you stood on Venus?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Venus",
+      "Space",
+      "Astronomy",
+      "Planets",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-17T23:30:00Z"
+  },
+  {
+    "id": "deepest-ocean",
+    "style": "inside-out",
+    "folder": "videos/deepest-ocean",
+    "video_file": "videos/deepest-ocean/renders/deepest-ocean.mp4",
+    "title": "How Terrifyingly Deep is the Mariana Trench? \ud83c\udf0a\ud83d\udd73\ufe0f #Shorts",
+    "description": "How deep is the deepest part of the ocean?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "MarianaTrench",
+      "Ocean",
+      "DeepSea",
+      "Earth",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-18T16:30:00Z"
+  },
+  {
+    "id": "why-space-silent",
+    "style": "inside-out",
+    "folder": "videos/why-space-silent",
+    "video_file": "videos/why-space-silent/renders/why-space-silent.mp4",
+    "title": "Why Space Is Totally and Completely SILENT \ud83d\ude80\ud83e\udd2b #Shorts",
+    "description": "Why is space silent?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Space",
+      "Physics",
+      "Acoustics",
+      "NASA",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-18T23:30:00Z"
+  },
+  {
+    "id": "volcano-climate-change",
+    "style": "inside-out",
+    "folder": "videos/volcano-climate-change",
+    "video_file": "videos/volcano-climate-change/renders/volcano-climate-change.mp4",
+    "title": "How a Single Volcano Can Freeze the Entire World \ud83c\udf0b\u2744\ufe0f #Shorts",
+    "description": "Could a volcano change the world's climate?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Volcano",
+      "Climate",
+      "History",
+      "EarthScience",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-19T16:30:00Z"
+  },
+  {
+    "id": "trees-mycorrhizal-network",
+    "style": "inside-out",
+    "folder": "videos/trees-mycorrhizal-network",
+    "video_file": "videos/trees-mycorrhizal-network/renders/trees-mycorrhizal-network.mp4",
+    "title": "Trees Secretly TALK to Each Other Underground \ud83c\udf32\ud83c\udf44 #Shorts",
+    "description": "How do trees send signals to one another?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Trees",
+      "Forest",
+      "Mycology",
+      "Nature",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-19T23:30:00Z"
+  },
+  {
+    "id": "northern-lights-aurora",
+    "style": "inside-out",
+    "folder": "videos/northern-lights-aurora",
+    "video_file": "videos/northern-lights-aurora/renders/northern-lights-aurora.mp4",
+    "title": "What REALLY Causes the Northern Lights? \ud83c\udf0c\u2728 #Shorts",
+    "description": "What causes the Northern Lights?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "NorthernLights",
+      "Aurora",
+      "SpaceWeather",
+      "Science",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-20T16:30:00Z"
+  },
+  {
+    "id": "why-sunset-red",
+    "style": "inside-out",
+    "folder": "videos/why-sunset-red",
+    "video_file": "videos/why-sunset-red/renders/why-sunset-red.mp4",
+    "title": "Why Are Sunsets Bright Red and Orange? \ud83c\udf05\ud83c\udfa8 #Shorts",
+    "description": "Why does the sky look red at sunset?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Sunset",
+      "Atmosphere",
+      "Physics",
+      "RayleighScattering",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-20T23:30:00Z"
+  },
+  {
+    "id": "what-lives-deepest-ocean",
+    "style": "inside-out",
+    "folder": "videos/what-lives-deepest-ocean",
+    "video_file": "videos/what-lives-deepest-ocean/renders/what-lives-deepest-ocean.mp4",
+    "title": "Alien Creatures Living at the Bottom of the Ocean \ud83d\udc1f\ud83d\udc7e #Shorts",
+    "description": "What lives in the deepest ocean?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "DeepSea",
+      "MarianaTrench",
+      "AlienLife",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-21T16:30:00Z"
+  },
+  {
+    "id": "bird-migration-navigation",
+    "style": "inside-out",
+    "folder": "videos/bird-migration-navigation",
+    "video_file": "videos/bird-migration-navigation/renders/bird-migration-navigation.mp4",
+    "title": "How Migrating Birds Fly 5,000 Miles Without GPS \ud83e\udd85\ud83e\udded #Shorts",
+    "description": "How do birds know where to migrate?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Birds",
+      "Migration",
+      "QuantumPhysics",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-21T23:30:00Z"
+  },
+  {
+    "id": "thinner-atmosphere-earth",
+    "style": "inside-out",
+    "folder": "videos/thinner-atmosphere-earth",
+    "video_file": "videos/thinner-atmosphere-earth/renders/thinner-atmosphere-earth.mp4",
+    "title": "What If Earth's Atmosphere Lost 50% of Its Air? \ud83c\udf2c\ufe0f\ud83d\udc80 #Shorts",
+    "description": "What would happen if Earth's atmosphere became thinner?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Atmosphere",
+      "Earth",
+      "Space",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-22T16:30:00Z"
+  },
+  {
+    "id": "how-dollar-bill-made",
+    "style": "inside-out",
+    "folder": "videos/how-dollar-bill-made",
+    "video_file": "videos/how-dollar-bill-made/renders/how-dollar-bill-made.mp4",
+    "title": "Why Dollar Bills Aren't Made of Paper \ud83d\udcb5\ud83d\udeab #Shorts",
+    "description": "How does a dollar bill get made?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "DollarBill",
+      "Money",
+      "BureauOfEngraving",
+      "USA",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-22T23:30:00Z"
+  },
+  {
+    "id": "bank-transfer-wire-ach",
+    "style": "inside-out",
+    "folder": "videos/bank-transfer-wire-ach",
+    "video_file": "videos/bank-transfer-wire-ach/renders/bank-transfer-wire-ach.mp4",
+    "title": "Why Bank Transfers Take 3 Days in 2026 \ud83c\udfe6\u23f3 #Shorts",
+    "description": "What happens when a bank transfer is sent?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Banking",
+      "Fintech",
+      "ACH",
+      "FederalReserve",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-23T16:30:00Z"
   }
 ]

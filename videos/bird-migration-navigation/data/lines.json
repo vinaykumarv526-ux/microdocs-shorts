@@ -1,5 +1,5 @@
 {
- "duration": 35.061,
+ "duration": 33.368,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -7,43 +7,43 @@
    "i": 0,
    "text": "How can a tiny songbird fly five thousand miles across oceans and land in the exact same backyard tree every year?",
    "start": 0.35,
-   "end": 5.748
+   "end": 5.462
   },
   {
    "i": 1,
    "text": "Birds possess navigational abilities that surpass modern human military guidance systems.",
-   "start": 6.029,
-   "end": 10.636
+   "start": 5.742,
+   "end": 10.101
   },
   {
    "i": 2,
    "text": "They use the position of the sun during the day, and memorized star constellations at night.",
-   "start": 10.916,
-   "end": 15.281
+   "start": 10.381,
+   "end": 14.517
   },
   {
    "i": 3,
    "text": "They even smell atmospheric odor gradients to track geographic river coastlines.",
-   "start": 15.561,
-   "end": 19.669
+   "start": 14.797,
+   "end": 18.676
   },
   {
    "i": 4,
    "text": "Most mind-blowing of all, birds possess quantum compasses in their eyes.",
-   "start": 19.949,
-   "end": 23.443
+   "start": 18.956,
+   "end": 22.263
   },
   {
    "i": 5,
    "text": "Special proteins called cryptochromes allow birds to literally see Earth's invisible magnetic field lines as shades of light.",
-   "start": 23.723,
-   "end": 29.669
+   "start": 22.543,
+   "end": 28.174
   },
   {
    "i": 6,
    "text": "Birds navigate the globe using quantum physics built directly into their retinas.",
-   "start": 29.949,
-   "end": 33.761
+   "start": 28.454,
+   "end": 32.068
   }
  ]
 }

@@ -1,11 +1,10 @@
-name: Automated Twice-Daily YouTube Shorts Publisher
+name: Automated 6-Daily-Quota YouTube Shorts Scheduler
 
 on:
   schedule:
-    # 15:30 UTC -> Slot 16:30 UTC (Daily Slot 1)
-    - cron: '30 15 * * *'
-    # 22:30 UTC -> Slot 23:30 UTC (Daily Slot 2)
-    - cron: '30 22 * * *'
+    # 09:00 UTC daily (01:00 AM PST, right after YouTube's midnight Pacific quota reset / 02:30 PM IST)
+    # Uploads up to 6 ready bespoke shorts per day until the 3-week PDF schedule is 100% populated by Day 7.
+    - cron: '0 9 * * *'
   workflow_dispatch: # Allows clicking "Run workflow" in GitHub UI anytime
 
 permissions:
@@ -14,7 +13,7 @@ permissions:
 jobs:
   publish_short:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
 
     steps:
       - name: Checkout Repository

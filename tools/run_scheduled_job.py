@@ -76,45 +76,61 @@ def main():
     ]
     latest_slot = max((x["publish_at"] for x in future_scheduled), default=None)
 
-    # 1. Process any manually queued "ready" bespoke items first
-    ready_item = next((x for x in queue if x.get("status") == "ready"), None)
-    if ready_item:
-        print(f"Found ready bespoke item: {ready_item['id']} ('{ready_item['title']}')")
-        folder = Path(ready_item["folder"])
-        video_path = Path(ready_item["video_file"])
-        if not video_path.exists():
-            render_project(folder, ready_item["id"])
+    # 1. Process up to MAX_UPLOADS_PER_RUN (default 6/day = YouTube API quota safe cap) "ready" bespoke items
+    max_per_run = int(os.environ.get("MAX_UPLOADS_PER_RUN", "6"))
+    ready_items = [x for x in queue if x.get("status") == "ready"]
+    if ready_items:
+        uploaded_count = 0
+        for ready_item in ready_items[:max_per_run]:
+            print(f"\n[{uploaded_count + 1}/{min(len(ready_items), max_per_run)}] Processing ready bespoke item: {ready_item['id']} ('{ready_item['title']}')")
+            folder = Path(ready_item["folder"])
+            video_path = Path(ready_item["video_file"])
+            if not video_path.exists():
+                render_project(folder, ready_item["id"])
 
-        thumb_file = folder / "thumbnail.jpg"
-        if not thumb_file.exists() and video_path.exists():
+            thumb_file = folder / "thumbnail.jpg"
+            if not thumb_file.exists() and video_path.exists():
+                try:
+                    from generate_thumbnail import create_thumbnail_for_project
+                    thumb_file = create_thumbnail_for_project(folder, ready_item["id"], video_path)
+                except Exception as e:
+                    print(f"Thumbnail generation warning: {e}")
+
+            publish_at = ready_item.get("publish_at")
+            if not publish_at or datetime.fromisoformat(publish_at.replace("Z", "+00:00")) <= now_utc + timedelta(minutes=20):
+                publish_at = get_next_slot(latest_slot)
+
             try:
-                from generate_thumbnail import create_thumbnail_for_project
-                thumb_file = create_thumbnail_for_project(folder, ready_item["id"], video_path)
+                video_id = upload_video(
+                    file_path=str(video_path),
+                    title=ready_item["title"],
+                    description=ready_item["description"],
+                    tags=ready_item.get("tags", []),
+                    privacy="private" if publish_at else "public",
+                    publish_at=publish_at,
+                    thumbnail_path=str(thumb_file) if thumb_file and thumb_file.exists() else None
+                )
             except Exception as e:
-                print(f"Thumbnail generation warning: {e}")
+                err_msg = str(e)
+                print(f"! Upload paused at {ready_item['id']}: {err_msg}")
+                if "quotaExceeded" in err_msg or "uploadLimitExceeded" in err_msg or "exceeded" in err_msg.lower():
+                    print("Daily YouTube quota/upload cap reached; keeping remaining items 'ready' for tomorrow's run.")
+                    break
+                raise
 
-        publish_at = ready_item.get("publish_at")
-        if not publish_at or datetime.fromisoformat(publish_at.replace("Z", "+00:00")) <= now_utc + timedelta(minutes=20):
-            publish_at = get_next_slot(latest_slot)
+            ready_item["status"] = "scheduled" if publish_at else "uploaded"
+            ready_item["publish_at"] = publish_at
+            ready_item["uploaded_at"] = datetime.now(timezone.utc).isoformat()
+            ready_item["youtube_url"] = f"https://youtu.be/{video_id}"
+            if thumb_file and thumb_file.exists():
+                ready_item["thumbnail"] = f"videos/{ready_item['id']}/thumbnail.jpg"
+            latest_slot = max(latest_slot, publish_at) if latest_slot else publish_at
+            with open(QUEUE_FILE, "w", encoding="utf-8") as f:
+                json.dump(queue, f, indent=2)
+            uploaded_count += 1
+            print(f"✓ Scheduled ready item -> https://youtu.be/{video_id} at {publish_at}")
 
-        video_id = upload_video(
-            file_path=str(video_path),
-            title=ready_item["title"],
-            description=ready_item["description"],
-            tags=ready_item.get("tags", []),
-            privacy="private" if publish_at else "public",
-            publish_at=publish_at,
-            thumbnail_path=str(thumb_file) if thumb_file and thumb_file.exists() else None
-        )
-        ready_item["status"] = "scheduled" if publish_at else "uploaded"
-        ready_item["publish_at"] = publish_at
-        ready_item["uploaded_at"] = datetime.now(timezone.utc).isoformat()
-        ready_item["youtube_url"] = f"https://youtu.be/{video_id}"
-        if thumb_file and thumb_file.exists():
-            ready_item["thumbnail"] = f"videos/{ready_item['id']}/thumbnail.jpg"
-        with open(QUEUE_FILE, "w", encoding="utf-8") as f:
-            json.dump(queue, f, indent=2)
-        print(f"Successfully scheduled ready item -> https://youtu.be/{video_id} at {publish_at}")
+        print(f"\nBatch complete: uploaded {uploaded_count} video(s). Remaining ready: {sum(1 for x in queue if x.get('status') == 'ready')}")
         return
 
     # 2. Check future scheduled items
@@ -134,7 +150,7 @@ def main():
         print("No pre-built bespoke topics or 'ready' queue items left. Skipping to avoid generic fallback visuals.")
         return
 
-    if len(future_scheduled) < MIN_FUTURE_BUFFER or True:
+    if len(future_scheduled) < MIN_FUTURE_BUFFER:
         target_slot = get_next_slot(latest_slot)
         retry_count = 0
         for next_topic in available_topics:

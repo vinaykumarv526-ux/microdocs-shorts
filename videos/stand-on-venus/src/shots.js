@@ -1,7 +1,8 @@
-// AUTO-GENERATED INSIDE OUT 2D: What If You Stood on the Surface of Venus? 🪐🔥 #Shorts
+// 2D FLAT ARCHITECTURAL MODEL: What would happen if you stood on Venus?
 import { ctx, C, W, H, clamp, lerp, seg, eo, eio, eob, rnd, bigText, rr, circle, ell, line, fillAll } from './core/lib.js';
 import { L, Le, Wd, T } from './core/timing.js';
 import * as K from './core/kit.js';
+import * as VHK from './core/venusHellKit.js';
 
 export function buildShots() {
   const S = [], CUES = [];
@@ -9,100 +10,93 @@ export function buildShots() {
   const cue = (t, type, o = {}) => CUES.push({ t: +t.toFixed(3), type, ...o });
   const cut = (i) => (i === 0 ? 0 : L(i) - 0.08);
 
-  // 1 · HOOK
+  // 1 · HOOK: Step out of spaceship onto Venus surface
   {
     const st = cut(0);
-    add({ id: 'S01', at: st, cam: [540, 820], note: 'hook opening',
+    add({ id: 'S01', at: st, cam: [540, 760], zoom: 0.1, note: 'venus airlock hook',
       draw(lt) {
-        fillAll('#0F172A');
-        K.man({ x: 540, y: 1100, s: 1.5, mouth: 'o', eyes: 'wide', brow: 1 });
-        bigText('STANDING ON VENUS', 540, 420, 84, '#FFD43B', 0, eob(seg(lt, 0.1, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.venusAirlockCountdown(540, 740, 0.96, lt, false);
+        K.pill('SURVIVAL TIME ON VENUS', 540, 240, 48, C.ink, '#F59E0B', eob(seg(lt, 0, 0.35)));
       } });
     cue(st, 'whoosh'); cue(st + 0.3, 'pop');
   }
-
-  // 2 · INTERNAL CUTAWAY
+  // 2 · ANSWER: Less than one single second
   {
     const st = cut(1);
-    add({ id: 'S02', at: st, cam: [540, 960], note: 'internal cutaway',
+    add({ id: 'S02', at: st, cam: [540, 760], zoom: 0.08, note: 'less than one second lethal timer',
       draw(lt) {
-        fillAll('#1E1B4B');
-        K.xrayBody(540, 960, 1.2, '#06B6D4');
-        K.badge(540, 400, 'CRITICAL', '#EF4444', eob(seg(lt, 0, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.venusAirlockCountdown(540, 740, 0.96, lt, true);
+        K.pill('LESS THAN 1 SINGLE SECOND', 540, 240, 48, C.ink, '#EF4444', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.3, 'slam');
+    cue(st, 'whoosh'); cue(st + 0.25, 'slam');
   }
-
-  // 3 · PROGRESSION
+  // 3 · GREENHOUSE TRAP: Runaway 96% CO2 atmosphere
   {
     const st = cut(2);
-    add({ id: 'S03', at: st, cam: [540, 960], note: 'progression',
+    add({ id: 'S03', at: st, cam: [540, 760], zoom: 0.08, note: '96 percent CO2 greenhouse trap',
       draw(lt) {
-        fillAll('#1E293B');
-        K.man({ x: 540, y: 1150, s: 1.3, mouth: 'open', eyes: 'shock' });
-        K.badge(540, 420, 'ALERT', '#F59E0B', eob(seg(lt, 0, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.greenhouseCo2Trap(540, 740, 0.96, lt);
+        K.pill('96% CO₂ RUNAWAY GREENHOUSE', 540, 240, 46, C.ink, '#F59E0B', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.25, 'pop');
+    cue(st, 'whoosh'); cue(st + 0.3, 'pop');
   }
-
-  // 4 · INTERNAL CUTAWAY
+  // 4 · 900F / 465C: Hot enough to melt solid lead
   {
     const st = cut(3);
-    add({ id: 'S04', at: st, cam: [540, 960], note: 'internal cutaway',
+    add({ id: 'S04', at: st, cam: [540, 760], zoom: 0.08, note: '900F lead melting temperature',
       draw(lt) {
-        fillAll('#1E1B4B');
-        K.xrayBody(540, 960, 1.2, '#06B6D4');
-        K.badge(540, 400, 'CRITICAL', '#EF4444', eob(seg(lt, 0, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.leadMeltingThermometer(540, 740, 0.96, lt);
+        K.pill('900°F (465°C) MELTS LEAD', 540, 240, 48, C.ink, '#EF4444', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.3, 'slam');
+    cue(st, 'whoosh'); cue(st + 0.25, 'slam');
   }
-
-  // 5 · PROGRESSION
+  // 5 · 92 BAR PRESSURE: 90x Earth = 3,000 ft underwater
   {
     const st = cut(4);
-    add({ id: 'S05', at: st, cam: [540, 960], note: 'progression',
+    add({ id: 'S05', at: st, cam: [540, 760], zoom: 0.08, note: '92 bar atmospheric pressure',
       draw(lt) {
-        fillAll('#1E293B');
-        K.man({ x: 540, y: 1150, s: 1.3, mouth: 'open', eyes: 'shock' });
-        K.badge(540, 420, 'ALERT', '#F59E0B', eob(seg(lt, 0, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.ninetyBarCrushChamber(540, 740, 0.96, lt, false);
+        K.pill('90x EARTH PRESSURE (92 BAR)', 540, 240, 46, C.ink, '#FACC15', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.25, 'pop');
+    cue(st, 'whoosh'); cue(st + 0.3, 'pop');
   }
-
-  // 6 · INTERNAL CUTAWAY
+  // 6 · CRUSHED FLAT: Crushed like an aluminum soda can
   {
     const st = cut(5);
-    add({ id: 'S06', at: st, cam: [540, 960], note: 'internal cutaway',
+    add({ id: 'S06', at: st, cam: [540, 760], zoom: 0.08, note: 'soda can crush comparison',
       draw(lt) {
-        fillAll('#1E1B4B');
-        K.xrayBody(540, 960, 1.2, '#06B6D4');
-        K.badge(540, 400, 'CRITICAL', '#EF4444', eob(seg(lt, 0, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.ninetyBarCrushChamber(540, 740, 0.96, lt, true);
+        K.pill('CRUSHED LIKE A SODA CAN', 540, 240, 48, C.ink, '#EF4444', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.3, 'slam');
+    cue(st, 'whoosh'); cue(st + 0.25, 'slam');
   }
-
-  // 7 · PROGRESSION
+  // 7 · ACID RAIN: Sulfuric acid clouds evaporating before ground
   {
     const st = cut(6);
-    add({ id: 'S07', at: st, cam: [540, 960], note: 'progression',
+    add({ id: 'S07', at: st, cam: [540, 760], zoom: 0.08, note: 'sulfuric acid rain virga',
       draw(lt) {
-        fillAll('#1E293B');
-        K.man({ x: 540, y: 1150, s: 1.3, mouth: 'open', eyes: 'shock' });
-        K.badge(540, 420, 'ALERT', '#F59E0B', eob(seg(lt, 0, 0.4)));
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.sulfuricAcidVirga(540, 740, 0.96, lt);
+        K.pill('CORROSIVE SULFURIC ACID RAIN', 540, 240, 44, C.ink, '#FACC15', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.25, 'pop');
+    cue(st, 'whoosh'); cue(st + 0.3, 'pop');
   }
-
-  // 8 · OUTRO
+  // 8 · RESOLUTION: Literal hell in our solar system
   {
     const st = cut(7);
-    add({ id: 'S08', at: st, cam: [540, 960], note: 'outro resolution',
+    add({ id: 'S08', at: st, cam: [540, 760], zoom: 0.1, note: 'venus literal hell resolution',
       draw(lt) {
-        fillAll('#064E3B');
-        K.badge(540, 520, 'VERDICT', '#10B981', eob(seg(lt, 0, 0.4)));
-        K.man({ x: 540, y: 1200, s: 1.4, mouth: 'smile', eyes: 'norm' });
+        ctx.fillStyle = C.bg; ctx.fillRect(-300, -300, W + 600, H + 600);
+        VHK.leadMeltingThermometer(540, 740, 0.96, lt + 1.0);
+        K.pill('SOLAR SYSTEM HELLSCAPE', 540, 240, 48, C.ink, '#EF4444', eob(seg(lt, 0, 0.35)));
       } });
-    cue(st, 'whoosh'); cue(st + 0.3, 'ding');
+    cue(st, 'whoosh'); cue(st + 0.25, 'ding');
   }
 
   return { shots: S, cues: CUES };

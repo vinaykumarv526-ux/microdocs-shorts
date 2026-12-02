@@ -1,5 +1,5 @@
 {
- "duration": 36.126,
+ "duration": 34.397,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -7,43 +7,43 @@
    "i": 0,
    "text": "Every March and November, Americans scramble to change their clocks, except in two entire states.",
    "start": 0.35,
-   "end": 5.136
+   "end": 4.891
   },
   {
    "i": 1,
    "text": "Hawaii and almost all of Arizona refuse to observe Daylight Saving Time.",
-   "start": 5.416,
-   "end": 9.144
+   "start": 5.171,
+   "end": 8.699
   },
   {
    "i": 2,
    "text": "The federal Uniform Time Act of nineteen sixty-six allows states to opt out of moving clocks forward.",
-   "start": 9.424,
-   "end": 14.405
+   "start": 8.979,
+   "end": 13.696
   },
   {
    "i": 3,
    "text": "Hawaii sits close to the equator, where day length barely changes throughout the four seasons anyway.",
-   "start": 14.686,
-   "end": 19.348
+   "start": 13.976,
+   "end": 18.389
   },
   {
    "i": 4,
    "text": "In scorching Arizona, adding an extra hour of blistering sunlight in the hot evening is the last thing residents want.",
-   "start": 19.628,
-   "end": 25.12
+   "start": 18.669,
+   "end": 23.873
   },
   {
    "i": 5,
    "text": "Extra daylight in Phoenix means blasting expensive air conditioning an extra hour during summer heatwaves.",
-   "start": 25.4,
-   "end": 30.515
+   "start": 24.153,
+   "end": 28.996
   },
   {
    "i": 6,
    "text": "Would you prefer year-round permanent daylight time, or should we keep changing the clocks?",
-   "start": 30.795,
-   "end": 34.826
+   "start": 29.276,
+   "end": 33.097
   }
  ]
 }

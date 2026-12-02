@@ -1,5 +1,5 @@
 {
- "duration": 36.951,
+ "duration": 35.181,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -7,43 +7,43 @@
    "i": 0,
    "text": "Have you ever talked about buying hiking boots, and suddenly your phone shows ads for hiking boots everywhere?",
    "start": 0.35,
-   "end": 5.238
+   "end": 4.988
   },
   {
    "i": 1,
    "text": "It feels like your phone is eavesdropping on your vocal conversations.",
-   "start": 5.518,
-   "end": 8.705
+   "start": 5.268,
+   "end": 8.285
   },
   {
    "i": 2,
    "text": "Security researchers have thoroughly analyzed network packets and found apps rarely secretly stream your voice.",
-   "start": 8.985,
-   "end": 14.303
+   "start": 8.565,
+   "end": 13.586
   },
   {
    "i": 3,
    "text": "Modern mobile operating systems strictly require explicit microphone permissions, displaying an orange privacy dot.",
-   "start": 14.583,
-   "end": 20.544
+   "start": 13.866,
+   "end": 19.515
   },
   {
    "i": 4,
    "text": "The reality is far creepier: ad tracking networks don't need your microphone.",
-   "start": 20.825,
-   "end": 24.525
+   "start": 19.795,
+   "end": 23.308
   },
   {
    "i": 5,
    "text": "They predict your desires by combining your GPS location, browsing history, and what your nearby friends just purchased.",
-   "start": 24.805,
-   "end": 30.675
+   "start": 23.588,
+   "end": 29.152
   },
   {
    "i": 6,
    "text": "The predictive data algorithms are simply so frighteningly accurate that they don't even need to listen.",
-   "start": 30.955,
-   "end": 35.651
+   "start": 29.432,
+   "end": 33.881
   }
  ]
 }

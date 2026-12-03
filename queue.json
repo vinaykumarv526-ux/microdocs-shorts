@@ -1144,8 +1144,11 @@
       "Plastic",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-05T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-05T23:30:00Z",
+    "uploaded_at": "2026-12-03T19:05:07.237383+00:00",
+    "youtube_url": "https://youtu.be/fiScmzrb_cE",
+    "thumbnail": "videos/plastic-bottle-recycling/thumbnail.jpg"
   },
   {
     "id": "hurricane-hits-coast",
@@ -1162,8 +1165,11 @@
       "Nature",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-06T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-06T16:30:00Z",
+    "uploaded_at": "2026-12-03T19:06:28.410749+00:00",
+    "youtube_url": "https://youtu.be/V7gIdkOecUI",
+    "thumbnail": "videos/hurricane-hits-coast/thumbnail.jpg"
   },
   {
     "id": "bee-sting-inside-body",
@@ -1180,8 +1186,11 @@
       "Science",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-06T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-06T23:30:00Z",
+    "uploaded_at": "2026-12-03T19:07:49.771726+00:00",
+    "youtube_url": "https://youtu.be/9J_Wj7nET30",
+    "thumbnail": "videos/bee-sting-inside-body/thumbnail.jpg"
   },
   {
     "id": "total-solar-eclipse-minutes",
@@ -1198,8 +1207,11 @@
       "Sun",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-07T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-07T16:30:00Z",
+    "uploaded_at": "2026-12-03T19:09:11.067792+00:00",
+    "youtube_url": "https://youtu.be/tXljxvPsj-Y",
+    "thumbnail": "videos/total-solar-eclipse-minutes/thumbnail.jpg"
   },
   {
     "id": "us-homes-small-doors",

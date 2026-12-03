@@ -78,11 +78,26 @@ def main():
 
     # 1. Process up to MAX_UPLOADS_PER_RUN (default 6/day = YouTube API quota safe cap) "ready" bespoke items
     max_per_run = int(os.environ.get("MAX_UPLOADS_PER_RUN", "6"))
+
+    # Daily quota-window guard: YouTube API quota resets at 08:00 UTC (midnight PST).
+    reset_today = now_utc.replace(hour=8, minute=0, second=0, microsecond=0)
+    last_reset_utc = reset_today if now_utc >= reset_today else (reset_today - timedelta(days=1))
+    uploaded_today = sum(
+        1 for x in queue
+        if x.get("uploaded_at") and datetime.fromisoformat(x["uploaded_at"].replace("Z", "+00:00")) >= last_reset_utc
+    )
+    remaining_today = max(0, max_per_run - uploaded_today)
+    print(f"Uploads since last 08:00 UTC reset ({last_reset_utc.strftime('%Y-%m-%d %H:%MZ')}): {uploaded_today}/{max_per_run}")
+    if remaining_today == 0:
+        print("Daily 6-video quota batch already completed for this quota day. Exiting cleanly.")
+        return
+
     ready_items = [x for x in queue if x.get("status") == "ready"]
     if ready_items:
         uploaded_count = 0
-        for ready_item in ready_items[:max_per_run]:
-            print(f"\n[{uploaded_count + 1}/{min(len(ready_items), max_per_run)}] Processing ready bespoke item: {ready_item['id']} ('{ready_item['title']}')")
+        target_batch = ready_items[:remaining_today]
+        for ready_item in target_batch:
+            print(f"\n[{uploaded_count + 1}/{len(target_batch)}] Processing ready bespoke item: {ready_item['id']} ('{ready_item['title']}')")
             folder = Path(ready_item["folder"])
             video_path = Path(ready_item["video_file"])
             if not video_path.exists():

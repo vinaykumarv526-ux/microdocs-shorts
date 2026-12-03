@@ -2,10 +2,15 @@ name: Automated 6-Daily-Quota YouTube Shorts Scheduler
 
 on:
   schedule:
-    # 09:00 UTC daily (01:00 AM PST, right after YouTube's midnight Pacific quota reset / 02:30 PM IST)
-    # Uploads up to 6 ready bespoke shorts per day until the 3-week PDF schedule is 100% populated by Day 7.
-    - cron: '0 9 * * *'
+    # Off-peak primary (09:19 UTC = 01:19 AM PST / 02:49 PM IST) + backup (14:47 UTC = 08:17 PM IST).
+    # run_scheduled_job.py tracks uploads since 08:00 UTC reset so backup safely skips if 6/6 already ran.
+    - cron: '19 9 * * *'
+    - cron: '47 14 * * *'
   workflow_dispatch: # Allows clicking "Run workflow" in GitHub UI anytime
+
+concurrency:
+  group: youtube-publisher
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -60,4 +65,5 @@ jobs:
           git config user.email "bot@microdocs.media"
           git add queue.json videos/ template_deep_dive/ tools/
           git commit -m "Auto-generated & scheduled next 3D short on YouTube [skip ci]" || echo "No changes to commit"
+          git pull --rebase origin main
           git push origin main

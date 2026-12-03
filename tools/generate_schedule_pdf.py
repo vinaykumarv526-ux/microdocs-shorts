@@ -90,14 +90,14 @@ def main():
     used_count = len(ordered_entries)
     remaining_items = []
     for ready_idx, item in enumerate(ready_items):
-        upload_day = 2 + (ready_idx // 6)
-        upload_utc = datetime(2026, 12, 3, 9, 0, tzinfo=timezone.utc) + timedelta(days=ready_idx // 6)
+        upload_day = 3 + (ready_idx // 6)
+        upload_utc = datetime(2026, 12, 4, 9, 19, tzinfo=timezone.utc) + timedelta(days=ready_idx // 6)
         remaining_items.append(
             {
                 "id": item["id"],
                 "title": item["title"],
                 "status": f"Ready (Day {upload_day})",
-                "url": f"Upload {upload_utc.strftime('%b %d')} 09:00 Z",
+                "url": f"Upload {upload_utc.strftime('%b %d')} 09:19 Z",
                 "kit": CUSTOM_KIT_MAP.get(item["id"], ("Custom", ""))[0],
                 "upload_utc": upload_utc,
                 "publish_utc": datetime.fromisoformat(item["publish_at"].replace("Z", "+00:00")) if item.get("publish_at") else None,
@@ -207,7 +207,7 @@ def main():
             Paragraph("<b>Publish Pace:</b> 2 Shorts/Day (42 Total)", cell_style),
             Paragraph("<b>Slot 1:</b> 05:00 AM IST (23:30 UTC / 06:30 PM EST)", cell_style),
             Paragraph("<b>Slot 2:</b> 10:00 PM IST (16:30 UTC / 11:30 AM EST)", cell_style),
-            Paragraph("<b>Upload Cron:</b> 6/Day @ 09:00 UTC (Done Day 7)", cell_style),
+            Paragraph("<b>Upload Cron:</b> 6/Day @ 09:19 UTC (+14:47 Z backup)", cell_style),
         ]
     ]
     sum_table = Table(summary_data, colWidths=[46 * mm, 46 * mm, 64 * mm, 64 * mm, 56 * mm])
@@ -266,9 +266,9 @@ def main():
             utc_str = pub_utc.strftime("%Y-%m-%d %H:%M Z") + "\n" + pub_est.strftime("(%b %d %I:%M %p EST)")
             status = item["status"]
             if item.get("upload_utc"):
-                cron_str = item["upload_utc"].strftime("%b %d 09:00 Z")
+                cron_str = item["upload_utc"].strftime("%b %d %H:%M Z")
             elif status == "Scheduled":
-                cron_str = "Day 1 (Uploaded)"
+                cron_str = "Uploaded"
             else:
                 cron_str = (pub_utc - timedelta(hours=1)).strftime("%b %d %H:%M Z")
 

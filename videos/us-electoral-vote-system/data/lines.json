@@ -1,5 +1,5 @@
 {
- "duration": 37.27,
+ "duration": 37.297,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -7,43 +7,43 @@
    "i": 0,
    "text": "In American presidential elections, how can a candidate win the popular vote but still lose the presidency?",
    "start": 0.35,
-   "end": 5.417
+   "end": 5.42
   },
   {
    "i": 1,
    "text": "When American citizens vote for president, they aren't voting directly for the candidate.",
-   "start": 5.697,
-   "end": 9.74
+   "start": 5.7,
+   "end": 9.743
   },
   {
    "i": 2,
    "text": "They are actually voting for a slate of state electors designated by political parties.",
-   "start": 10.02,
-   "end": 13.929
+   "start": 10.023,
+   "end": 13.932
   },
   {
    "i": 3,
    "text": "Each state's electoral votes equal its total members of Congress: two senators plus House representatives based on population.",
-   "start": 14.209,
-   "end": 20.169
+   "start": 14.212,
+   "end": 20.172
   },
   {
    "i": 4,
    "text": "Out of five hundred and thirty-eight total electoral votes, the first candidate to reach two hundred and seventy wins.",
-   "start": 20.449,
-   "end": 25.538
+   "start": 20.452,
+   "end": 25.546
   },
   {
    "i": 5,
    "text": "In forty-eight states, the winner-take-all rule awards every single electoral vote to whoever wins that state.",
-   "start": 25.818,
-   "end": 30.662
+   "start": 25.826,
+   "end": 30.67
   },
   {
    "i": 6,
    "text": "The Founders created this balance to prevent high-population cities from completely deciding national elections.",
-   "start": 30.942,
-   "end": 35.97
+   "start": 30.95,
+   "end": 35.997
   }
  ]
 }

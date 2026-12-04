@@ -819,12 +819,18 @@ if __name__ == "__main__":
     print(f"Project for {topic_id} ({style}) created successfully!")
     return project_dir
 
-def render_project(project_dir, topic_id):
+def render_project(project_dir, topic_id, force=False):
     project_dir = Path(project_dir).resolve()
     video_out = project_dir / f"renders/{topic_id}.mp4"
-    if video_out.exists():
-        print(f"Video already rendered at {video_out}")
-        return video_out
+    if video_out.exists() and not force:
+        mp4_mtime = video_out.stat().st_mtime
+        watched_files = list((project_dir / "src").rglob("*")) + [project_dir / "script.json"]
+        newest_src = max((f.stat().st_mtime for f in watched_files if f.is_file()), default=0)
+        if newest_src <= mp4_mtime:
+            print(f"Video already up-to-date at {video_out}")
+            return video_out
+        print(f"Source files updated after {video_out.name}; removing stale render and rebuilding...")
+        video_out.unlink()
 
     print(f"--- 1. Generating audio for {topic_id} ---")
     subprocess.run([sys.executable, "generate_audio.py"], cwd=str(project_dir), check=True)

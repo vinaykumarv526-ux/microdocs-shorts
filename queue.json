@@ -1144,11 +1144,8 @@
       "Plastic",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-05T23:30:00Z",
-    "uploaded_at": "2026-12-03T19:09:36.280613+00:00",
-    "youtube_url": "https://youtu.be/BKCZ5DLcQVM",
-    "thumbnail": "videos/plastic-bottle-recycling/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-05T23:30:00Z"
   },
   {
     "id": "hurricane-hits-coast",
@@ -1165,11 +1162,8 @@
       "Nature",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-06T16:30:00Z",
-    "uploaded_at": "2026-12-03T19:09:49.973415+00:00",
-    "youtube_url": "https://youtu.be/gTgLLIoV6Ak",
-    "thumbnail": "videos/hurricane-hits-coast/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-06T16:30:00Z"
   },
   {
     "id": "bee-sting-inside-body",
@@ -1186,11 +1180,8 @@
       "Science",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-06T23:30:00Z",
-    "uploaded_at": "2026-12-03T19:10:02.838861+00:00",
-    "youtube_url": "https://youtu.be/0cakusw5m6o",
-    "thumbnail": "videos/bee-sting-inside-body/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-06T23:30:00Z"
   },
   {
     "id": "total-solar-eclipse-minutes",
@@ -1207,11 +1198,8 @@
       "Sun",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-07T16:30:00Z",
-    "uploaded_at": "2026-12-03T19:10:13.709254+00:00",
-    "youtube_url": "https://youtu.be/FutfJhz3tVg",
-    "thumbnail": "videos/total-solar-eclipse-minutes/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-07T16:30:00Z"
   },
   {
     "id": "us-homes-small-doors",
@@ -1228,11 +1216,8 @@
       "Curiosity",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-07T23:30:00Z",
-    "uploaded_at": "2026-12-03T19:10:24.780139+00:00",
-    "youtube_url": "https://youtu.be/APa38Mcvp84",
-    "thumbnail": "videos/us-homes-small-doors/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-07T23:30:00Z"
   },
   {
     "id": "school-bus-flashing-lights",
@@ -1249,11 +1234,8 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-08T16:30:00Z",
-    "uploaded_at": "2026-12-03T19:10:36.352794+00:00",
-    "youtube_url": "https://youtu.be/0wY8eM_TwpM",
-    "thumbnail": "videos/school-bus-flashing-lights/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-08T16:30:00Z"
   },
   {
     "id": "us-electoral-vote-system",

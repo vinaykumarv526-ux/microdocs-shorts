@@ -90,13 +90,13 @@ def main():
     used_count = len(ordered_entries)
     remaining_items = []
     for ready_idx, item in enumerate(ready_items):
-        upload_day = 3 + (ready_idx // 6)
-        upload_utc = datetime(2026, 12, 4, 9, 19, tzinfo=timezone.utc) + timedelta(days=ready_idx // 6)
+        upload_day = 2 + (ready_idx // 6)
+        upload_utc = datetime(2026, 12, 5, 9, 19, tzinfo=timezone.utc) + timedelta(days=ready_idx // 6)
         remaining_items.append(
             {
                 "id": item["id"],
                 "title": item["title"],
-                "status": f"Ready (Day {upload_day})",
+                "status": f"Ready (Batch {upload_day})",
                 "url": f"Upload {upload_utc.strftime('%b %d')} 09:19 Z",
                 "kit": CUSTOM_KIT_MAP.get(item["id"], ("Custom", ""))[0],
                 "upload_utc": upload_utc,
@@ -307,7 +307,7 @@ def main():
         if week_idx == 2:
             elements.append(
                 Paragraph(
-                    "<b>7-Day Completion Plan (All 42 Videos Have Bespoke Visual Kits):</b> Slots 1–6 uploaded on Day 1 (Dec 02–03). Daily GitHub Actions cron at 09:00 UTC (01:00 AM PST / 02:30 PM IST) uploads 6 ready bespoke shorts per day across Days 2–7 (Dec 03–08), completing all 42 scheduled YouTube Shorts for the full 3-week horizon by Day 7.",
+                    "<b>Upload Rollout Plan (All 42 Videos Have Verified Bespoke Visual Kits):</b> Slots 1–6 are uploaded &amp; scheduled on YouTube. Daily GitHub Actions cron at 09:19 UTC (with 14:47 UTC backup) uploads 6 ready bespoke shorts per day across Dec 05–10, completing all 42 scheduled YouTube Shorts for the full 3-week horizon.",
                     note_style,
                 )
             )

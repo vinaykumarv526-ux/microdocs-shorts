@@ -1270,8 +1270,11 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-08T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-08T23:30:00Z",
+    "uploaded_at": "2026-12-07T04:46:57.766382+00:00",
+    "youtube_url": "https://youtu.be/6tTAWUdyt18",
+    "thumbnail": "videos/us-electoral-vote-system/thumbnail.jpg"
   },
   {
     "id": "highway-exit-numbers-milemarkers",
@@ -1288,8 +1291,11 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-09T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-09T16:30:00Z",
+    "uploaded_at": "2026-12-07T04:51:09.857786+00:00",
+    "youtube_url": "https://youtu.be/lewqjOow8A4",
+    "thumbnail": "videos/highway-exit-numbers-milemarkers/thumbnail.jpg"
   },
   {
     "id": "airport-luggage-sorting",
@@ -1306,8 +1312,11 @@
       "Tech",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-09T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-09T23:30:00Z",
+    "uploaded_at": "2026-12-07T04:56:02.627912+00:00",
+    "youtube_url": "https://youtu.be/pgDZr5YSCJo",
+    "thumbnail": "videos/airport-luggage-sorting/thumbnail.jpg"
   },
   {
     "id": "fire-hydrants-sidewalks",
@@ -1324,8 +1333,11 @@
       "Safety",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-10T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-10T16:30:00Z",
+    "uploaded_at": "2026-12-07T05:00:24.213569+00:00",
+    "youtube_url": "https://youtu.be/de9jEKu00pg",
+    "thumbnail": "videos/fire-hydrants-sidewalks/thumbnail.jpg"
   },
   {
     "id": "911-find-location",
@@ -1342,8 +1354,11 @@
       "Safety",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-10T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-10T23:30:00Z",
+    "uploaded_at": "2026-12-07T05:04:36.379659+00:00",
+    "youtube_url": "https://youtu.be/4puCVZxo4NE",
+    "thumbnail": "videos/911-find-location/thumbnail.jpg"
   },
   {
     "id": "penny-cost",
@@ -1360,8 +1375,11 @@
       "USMint",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-11T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-11T16:30:00Z",
+    "uploaded_at": "2026-12-07T05:07:24.569508+00:00",
+    "youtube_url": "https://youtu.be/5RlwNVzgagg",
+    "thumbnail": "videos/penny-cost/thumbnail.jpg"
   },
   {
     "id": "drivethrough-loop-detector",

@@ -1,5 +1,5 @@
 {
- "duration": 35.616,
+ "duration": 35.609,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -37,13 +37,13 @@
    "i": 5,
    "text": "Once over land, the hurricane loses warm ocean fuel, weakening into torrential inland rain deluges.",
    "start": 25.184,
-   "end": 30.236
+   "end": 30.228
   },
   {
    "i": 6,
    "text": "Storm surge causes nearly ninety percent of all direct hurricane fatalities.",
-   "start": 30.516,
-   "end": 34.316
+   "start": 30.508,
+   "end": 34.309
   }
  ]
 }

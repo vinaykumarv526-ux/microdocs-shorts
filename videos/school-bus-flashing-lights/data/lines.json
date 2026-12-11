@@ -1,5 +1,5 @@
 {
- "duration": 34.292,
+ "duration": 34.296,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -37,13 +37,13 @@
    "i": 5,
    "text": "This creates an enforced pedestrian safety zone around the vehicle because children often run across blind traffic.",
    "start": 23.422,
-   "end": 28.46
+   "end": 28.465
   },
   {
    "i": 6,
    "text": "School buses are legally the safest form of passenger transportation in the entire country.",
-   "start": 28.74,
-   "end": 32.992
+   "start": 28.745,
+   "end": 32.996
   }
  ]
 }

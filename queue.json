@@ -1145,9 +1145,9 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "publish_at": "2026-12-23T23:30:00Z",
-    "uploaded_at": "2026-12-06T04:16:15.022395+00:00",
-    "youtube_url": "https://youtu.be/biLGrDFH2Yg",
+    "publish_at": "2026-12-05T23:30:00Z",
+    "uploaded_at": "2026-12-04T22:15:11.226188+00:00",
+    "youtube_url": "https://youtu.be/EZUbIMRdz5k",
     "thumbnail": "videos/plastic-bottle-recycling/thumbnail.jpg"
   },
   {
@@ -1167,8 +1167,8 @@
     ],
     "status": "scheduled",
     "publish_at": "2026-12-06T16:30:00Z",
-    "uploaded_at": "2026-12-06T04:16:27.633807+00:00",
-    "youtube_url": "https://youtu.be/pvMi2p98ghU",
+    "uploaded_at": "2026-12-04T22:16:20.886825+00:00",
+    "youtube_url": "https://youtu.be/9QyAMgd68UA",
     "thumbnail": "videos/hurricane-hits-coast/thumbnail.jpg"
   },
   {
@@ -1188,8 +1188,8 @@
     ],
     "status": "scheduled",
     "publish_at": "2026-12-06T23:30:00Z",
-    "uploaded_at": "2026-12-06T04:16:39.971924+00:00",
-    "youtube_url": "https://youtu.be/TGwmCJ5a0qk",
+    "uploaded_at": "2026-12-04T22:17:26.865560+00:00",
+    "youtube_url": "https://youtu.be/WG0fAkpF5Xc",
     "thumbnail": "videos/bee-sting-inside-body/thumbnail.jpg"
   },
   {
@@ -1209,8 +1209,8 @@
     ],
     "status": "scheduled",
     "publish_at": "2026-12-07T16:30:00Z",
-    "uploaded_at": "2026-12-06T04:16:53.125199+00:00",
-    "youtube_url": "https://youtu.be/wbfL5ntNQL4",
+    "uploaded_at": "2026-12-04T22:18:35.595949+00:00",
+    "youtube_url": "https://youtu.be/2Ya433sVFlA",
     "thumbnail": "videos/total-solar-eclipse-minutes/thumbnail.jpg"
   },
   {
@@ -1230,8 +1230,8 @@
     ],
     "status": "scheduled",
     "publish_at": "2026-12-07T23:30:00Z",
-    "uploaded_at": "2026-12-06T04:17:04.927978+00:00",
-    "youtube_url": "https://youtu.be/5lKp4Wnzg9k",
+    "uploaded_at": "2026-12-04T22:19:44.168710+00:00",
+    "youtube_url": "https://youtu.be/e-Cp6OrkuaU",
     "thumbnail": "videos/us-homes-small-doors/thumbnail.jpg"
   },
   {
@@ -1251,8 +1251,8 @@
     ],
     "status": "scheduled",
     "publish_at": "2026-12-08T16:30:00Z",
-    "uploaded_at": "2026-12-06T04:17:16.369694+00:00",
-    "youtube_url": "https://youtu.be/xazcHn60qSA",
+    "uploaded_at": "2026-12-04T22:20:52.227004+00:00",
+    "youtube_url": "https://youtu.be/evZcUHOxhN4",
     "thumbnail": "videos/school-bus-flashing-lights/thumbnail.jpg"
   },
   {
@@ -1270,11 +1270,8 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-08T23:30:00Z",
-    "uploaded_at": "2026-12-07T04:46:57.766382+00:00",
-    "youtube_url": "https://youtu.be/6tTAWUdyt18",
-    "thumbnail": "videos/us-electoral-vote-system/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-08T23:30:00Z"
   },
   {
     "id": "highway-exit-numbers-milemarkers",
@@ -1291,11 +1288,8 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-09T16:30:00Z",
-    "uploaded_at": "2026-12-07T04:51:09.857786+00:00",
-    "youtube_url": "https://youtu.be/lewqjOow8A4",
-    "thumbnail": "videos/highway-exit-numbers-milemarkers/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-09T16:30:00Z"
   },
   {
     "id": "airport-luggage-sorting",
@@ -1312,11 +1306,8 @@
       "Tech",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-09T23:30:00Z",
-    "uploaded_at": "2026-12-07T04:56:02.627912+00:00",
-    "youtube_url": "https://youtu.be/pgDZr5YSCJo",
-    "thumbnail": "videos/airport-luggage-sorting/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-09T23:30:00Z"
   },
   {
     "id": "fire-hydrants-sidewalks",
@@ -1333,11 +1324,8 @@
       "Safety",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-10T16:30:00Z",
-    "uploaded_at": "2026-12-07T05:00:24.213569+00:00",
-    "youtube_url": "https://youtu.be/de9jEKu00pg",
-    "thumbnail": "videos/fire-hydrants-sidewalks/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-10T16:30:00Z"
   },
   {
     "id": "911-find-location",
@@ -1354,11 +1342,8 @@
       "Safety",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-10T23:30:00Z",
-    "uploaded_at": "2026-12-07T05:04:36.379659+00:00",
-    "youtube_url": "https://youtu.be/4puCVZxo4NE",
-    "thumbnail": "videos/911-find-location/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-10T23:30:00Z"
   },
   {
     "id": "penny-cost",
@@ -1375,11 +1360,8 @@
       "USMint",
       "MicroDocs"
     ],
-    "status": "scheduled",
-    "publish_at": "2026-12-11T16:30:00Z",
-    "uploaded_at": "2026-12-07T05:07:24.569508+00:00",
-    "youtube_url": "https://youtu.be/5RlwNVzgagg",
-    "thumbnail": "videos/penny-cost/thumbnail.jpg"
+    "status": "ready",
+    "publish_at": "2026-12-11T16:30:00Z"
   },
   {
     "id": "drivethrough-loop-detector",

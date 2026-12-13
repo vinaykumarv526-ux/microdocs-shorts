@@ -31,12 +31,12 @@
    "i": 4,
    "text": "Instead, the operating system simply deletes the file index pointer, marking that flash memory block as available space.",
    "start": 17.237,
-   "end": 22.953
+   "end": 22.952
   },
   {
    "i": 5,
    "text": "The binary data of your photo remains magnetically retrievable until new app downloads or 4K videos overwrite it.",
-   "start": 23.233,
+   "start": 23.232,
    "end": 28.689
   },
   {

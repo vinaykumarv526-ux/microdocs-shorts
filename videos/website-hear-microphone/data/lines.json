@@ -1,5 +1,5 @@
 {
- "duration": 35.181,
+ "duration": 35.199,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -19,31 +19,31 @@
    "i": 2,
    "text": "Security researchers have thoroughly analyzed network packets and found apps rarely secretly stream your voice.",
    "start": 8.565,
-   "end": 13.586
+   "end": 13.607
   },
   {
    "i": 3,
    "text": "Modern mobile operating systems strictly require explicit microphone permissions, displaying an orange privacy dot.",
-   "start": 13.866,
-   "end": 19.515
+   "start": 13.887,
+   "end": 19.534
   },
   {
    "i": 4,
    "text": "The reality is far creepier: ad tracking networks don't need your microphone.",
-   "start": 19.795,
-   "end": 23.308
+   "start": 19.814,
+   "end": 23.327
   },
   {
    "i": 5,
    "text": "They predict your desires by combining your GPS location, browsing history, and what your nearby friends just purchased.",
-   "start": 23.588,
-   "end": 29.152
+   "start": 23.607,
+   "end": 29.17
   },
   {
    "i": 6,
    "text": "The predictive data algorithms are simply so frighteningly accurate that they don't even need to listen.",
-   "start": 29.432,
-   "end": 33.881
+   "start": 29.45,
+   "end": 33.899
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "duration": 35.241,
+ "duration": 35.242,
  "voice": "en-US-GuyNeural",
  "speed": 1.0,
  "lines": [
@@ -43,7 +43,7 @@
    "i": 6,
    "text": "Because it reads true geometric depth with invisible infrared, photos or sleeping eyes can never unlock it.",
    "start": 29.089,
-   "end": 33.941
+   "end": 33.942
   }
  ]
 }

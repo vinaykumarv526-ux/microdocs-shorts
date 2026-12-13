@@ -56,8 +56,8 @@ def main():
 
     q_map = {x["id"]: x for x in queue}
 
-    # Future scheduled items starting Dec 2 23:30 UTC
-    start_utc = datetime(2026, 12, 2, 23, 30, tzinfo=timezone.utc)
+    # Future scheduled items starting Dec 14 14:00 UTC (reconfigured 1/day peak schedule)
+    start_utc = datetime(2026, 12, 14, 14, 0, tzinfo=timezone.utc)
     scheduled_items = sorted(
         [
             x
@@ -71,7 +71,8 @@ def main():
     ready_items = [x for x in queue if x.get("status") == "ready"]
     upcoming_topics = [t for t in catalog.TOPICS if t["id"] not in q_map]
 
-    slots_utc = build_slots(start_utc, total_slots=42)
+    # Single daily slot: 14:00 UTC (07:30 PM IST / 09:00 AM EST)
+    slots_utc = [start_utc + timedelta(days=i) for i in range(21)]
 
     # Map items to slots cleanly
     ordered_entries = []
@@ -192,10 +193,10 @@ def main():
     )
 
     elements = []
-    elements.append(Paragraph("MicroDocs Official (@MicroDocsOfficial) — 3-Week Upload & Publishing Schedule", title_style))
+    elements.append(Paragraph("MicroDocs Official (@MicroDocsOfficial) — Reconfigured Peak 1/Day Publishing Schedule", title_style))
     elements.append(
         Paragraph(
-            "21 Days | 42 Shorts (2 Videos/Day) | Daily Slots: 05:00 AM IST (23:30 UTC / 06:30 PM EST) & 10:00 PM IST (16:30 UTC / 11:30 AM EST) | Style: Inside Out 2D Architectural",
+            "21 Days | 1 Short/Day Uncontested Window | Daily Publish Slot: 07:30 PM IST (14:00 UTC / 09:00 AM EST) | Prioritized High-Stakes Topics",
             subtitle_style,
         )
     )
@@ -203,11 +204,11 @@ def main():
     # Summary bar table
     summary_data = [
         [
-            Paragraph("<b>Window:</b> Dec 03 – Dec 25, 2026 (IST)", cell_style),
-            Paragraph("<b>Publish Pace:</b> 2 Shorts/Day (42 Total)", cell_style),
-            Paragraph("<b>Slot 1:</b> 05:00 AM IST (23:30 UTC / 06:30 PM EST)", cell_style),
-            Paragraph("<b>Slot 2:</b> 10:00 PM IST (16:30 UTC / 11:30 AM EST)", cell_style),
-            Paragraph("<b>Upload Cron:</b> 6/Day @ 09:19 UTC (+14:47 Z backup)", cell_style),
+            Paragraph("<b>Window:</b> Dec 14, 2026 – Jan 03, 2027", cell_style),
+            Paragraph("<b>Publish Pace:</b> 1 Short / Day (Uncontested)", cell_style),
+            Paragraph("<b>Peak Slot (IST):</b> 07:30 PM IST Daily", cell_style),
+            Paragraph("<b>Global Slot:</b> 14:00 UTC / 09:00 AM EST", cell_style),
+            Paragraph("<b>Cron Upload:</b> 09:19 UTC (+14:47 Z backup)", cell_style),
         ]
     ]
     sum_table = Table(summary_data, colWidths=[46 * mm, 46 * mm, 64 * mm, 64 * mm, 56 * mm])
@@ -231,9 +232,11 @@ def main():
     headers = ["#", "Publish Time (IST)", "Publish (UTC / EST)", "Upload Batch", "Topic ID", "Video Title", "Status", "YouTube URL / Pipeline"]
 
     for week_idx in range(3):
-        start_i = week_idx * 14
-        end_i = start_i + 14
+        start_i = week_idx * 7
+        end_i = start_i + 7
         week_slice = ordered_entries[start_i:end_i]
+        if not week_slice:
+            continue
         w_start_ist = week_slice[0]["publish_utc"].astimezone(IST).strftime("%b %d")
         w_end_ist = week_slice[-1]["publish_utc"].astimezone(IST).strftime("%b %d, %Y")
 
@@ -307,7 +310,7 @@ def main():
         if week_idx == 2:
             elements.append(
                 Paragraph(
-                    "<b>Final 3-Day Completion Plan (All 42 Videos Have Verified Bespoke Visual Kits):</b> Slots 1–24 are already uploaded/scheduled on YouTube. Daily GitHub Actions cron at 09:19 UTC (with 14:47 UTC backup) uploads 6 ready bespoke shorts per day across Dec 14–16, completing all 42 scheduled YouTube Shorts through Dec 25.",
+                    "<b>Reconfigured Growth Strategy:</b> Switched from 2/day overlapping slots to <b>1 Short/Day at 14:00 UTC (07:30 PM IST / 09:00 AM EST)</b> so each video gets an uncontested 24h Shorts Shelf test window. Prioritized Space, Ocean &amp; Survival topics (Dec 19–28) and paused low-curiosity tech/finance trivia.",
                     note_style,
                 )
             )

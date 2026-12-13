@@ -827,7 +827,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "youtube_url": "https://youtu.be/j3Vkif_J9Eg",
+    "youtube_url": "https://youtu.be/H87Fj7ZhaME",
     "publish_at": "2026-11-27T16:30:00Z",
     "uploaded_at": "2026-11-27T04:40:41.864448+00:00"
   },
@@ -849,7 +849,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "youtube_url": "https://youtu.be/TlxjWclZPSM",
+    "youtube_url": "https://youtu.be/GGfM-Ug59Jo",
     "publish_at": "2026-11-27T23:30:00Z",
     "uploaded_at": "2026-11-27T04:40:55.695547+00:00"
   },
@@ -915,7 +915,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "youtube_url": "https://youtu.be/BxilocIRFLg",
+    "youtube_url": "https://youtu.be/YTZR1Fbl_u8",
     "publish_at": "2026-11-29T16:30:00Z",
     "uploaded_at": "2026-11-27T04:41:51.425655+00:00"
   },
@@ -1210,7 +1210,7 @@
     "status": "scheduled",
     "publish_at": "2026-12-07T16:30:00Z",
     "uploaded_at": "2026-12-04T22:18:35.595949+00:00",
-    "youtube_url": "https://youtu.be/2Ya433sVFlA",
+    "youtube_url": "https://youtu.be/wbfL5ntNQL4",
     "thumbnail": "videos/total-solar-eclipse-minutes/thumbnail.jpg"
   },
   {
@@ -1252,7 +1252,7 @@
     "status": "scheduled",
     "publish_at": "2026-12-08T16:30:00Z",
     "uploaded_at": "2026-12-04T22:20:52.227004+00:00",
-    "youtube_url": "https://youtu.be/evZcUHOxhN4",
+    "youtube_url": "https://youtu.be/xazcHn60qSA",
     "thumbnail": "videos/school-bus-flashing-lights/thumbnail.jpg"
   },
   {
@@ -1418,7 +1418,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "publish_at": "2026-12-13T23:30:00Z",
+    "publish_at": "2026-12-18T14:00:00Z",
     "uploaded_at": "2026-12-13T08:49:16.459401+00:00",
     "youtube_url": "https://youtu.be/vT9prgbvJzo",
     "thumbnail": "videos/daylight-saving-time-us/thumbnail.jpg"
@@ -1439,7 +1439,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "publish_at": "2026-12-14T16:30:00Z",
+    "publish_at": "2026-12-17T14:00:00Z",
     "uploaded_at": "2026-12-13T08:50:36.580609+00:00",
     "youtube_url": "https://youtu.be/bZY2dhgNw-s",
     "thumbnail": "videos/algorithm-video-recommendation/thumbnail.jpg"
@@ -1460,7 +1460,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "publish_at": "2026-12-14T23:30:00Z",
+    "publish_at": "2026-12-16T14:00:00Z",
     "uploaded_at": "2026-12-13T08:51:54.231052+00:00",
     "youtube_url": "https://youtu.be/upymo_34XEs",
     "thumbnail": "videos/delete-photo-phone/thumbnail.jpg"
@@ -1481,7 +1481,7 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "publish_at": "2026-12-15T16:30:00Z",
+    "publish_at": "2026-12-14T14:00:00Z",
     "uploaded_at": "2026-12-13T08:53:10.389093+00:00",
     "youtube_url": "https://youtu.be/B2AG0eO8Ycw",
     "thumbnail": "videos/website-hear-microphone/thumbnail.jpg"
@@ -1502,118 +1502,10 @@
       "MicroDocs"
     ],
     "status": "scheduled",
-    "publish_at": "2026-12-15T23:30:00Z",
+    "publish_at": "2026-12-15T14:00:00Z",
     "uploaded_at": "2026-12-13T08:54:29.710190+00:00",
     "youtube_url": "https://youtu.be/lhPOuO2gAlg",
     "thumbnail": "videos/facial-recognition-phone/thumbnail.jpg"
-  },
-  {
-    "id": "wifi-drops-signal",
-    "style": "inside-out",
-    "folder": "videos/wifi-drops-signal",
-    "video_file": "videos/wifi-drops-signal/renders/wifi-drops-signal.mp4",
-    "title": "What REALLY Happens When Your Wi-Fi Drops? \ud83d\udcf6\u274c #Shorts",
-    "description": "What is actually happening when Wi-Fi drops?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "WiFi",
-      "Internet",
-      "Tech",
-      "HowItWorks",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-16T16:30:00Z"
-  },
-  {
-    "id": "how-ai-image-diffusion-works",
-    "style": "inside-out",
-    "folder": "videos/how-ai-image-diffusion-works",
-    "video_file": "videos/how-ai-image-diffusion-works/renders/how-ai-image-diffusion-works.mp4",
-    "title": "How AI Creates Hyper-Realistic Images in Seconds \ud83c\udfa8\ud83e\udd16 #Shorts",
-    "description": "How can AI create a realistic image from a sentence?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "AI",
-      "Midjourney",
-      "ArtificialIntelligence",
-      "Tech",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-16T23:30:00Z"
-  },
-  {
-    "id": "why-ads-follow-you",
-    "style": "inside-out",
-    "folder": "videos/why-ads-follow-you",
-    "video_file": "videos/why-ads-follow-you/renders/why-ads-follow-you.mp4",
-    "title": "Why That One Ad FOLLOWS You Everywhere Online \ud83c\udfaf\ud83d\uded2 #Shorts",
-    "description": "Why do ads seem to follow you around the internet?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "OnlineAds",
-      "Retargeting",
-      "Privacy",
-      "Marketing",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-17T16:30:00Z"
-  },
-  {
-    "id": "datacenter-power-loss",
-    "style": "inside-out",
-    "folder": "videos/datacenter-power-loss",
-    "video_file": "videos/datacenter-power-loss/renders/datacenter-power-loss.mp4",
-    "title": "What Happens When a Cloud Data Center Loses Power? \ud83c\udfe2\u26a1 #Shorts",
-    "description": "What happens when a data center loses power?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "DataCenter",
-      "Cloud",
-      "AWS",
-      "Tech",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-17T23:30:00Z"
-  },
-  {
-    "id": "qr-code-how-it-works",
-    "style": "inside-out",
-    "folder": "videos/qr-code-how-it-works",
-    "video_file": "videos/qr-code-how-it-works/renders/qr-code-how-it-works.mp4",
-    "title": "How Does a QR Code REALLY Store Information? \u2b1b\u2b1c #Shorts",
-    "description": "How do QR codes store information?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "QRCode",
-      "Tech",
-      "ComputerScience",
-      "HowItWorks",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-18T16:30:00Z"
-  },
-  {
-    "id": "two-people-same-ip",
-    "style": "inside-out",
-    "folder": "videos/two-people-same-ip",
-    "video_file": "videos/two-people-same-ip/renders/two-people-same-ip.mp4",
-    "title": "Can Two People Have the EXACT Same IP Address? \ud83c\udf10\ud83d\udcbb #Shorts",
-    "description": "Can two people have the same IP address?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "IPAddress",
-      "Networking",
-      "Internet",
-      "CyberSecurity",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-18T23:30:00Z"
   },
   {
     "id": "stand-on-venus",
@@ -1631,7 +1523,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-19T16:30:00Z"
+    "publish_at": "2026-12-19T14:00:00Z"
   },
   {
     "id": "deepest-ocean",
@@ -1649,133 +1541,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-19T23:30:00Z"
-  },
-  {
-    "id": "why-space-silent",
-    "style": "inside-out",
-    "folder": "videos/why-space-silent",
-    "video_file": "videos/why-space-silent/renders/why-space-silent.mp4",
-    "title": "Why Space Is Totally and Completely SILENT \ud83d\ude80\ud83e\udd2b #Shorts",
-    "description": "Why is space silent?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "Space",
-      "Physics",
-      "Acoustics",
-      "NASA",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-20T16:30:00Z"
-  },
-  {
-    "id": "volcano-climate-change",
-    "style": "inside-out",
-    "folder": "videos/volcano-climate-change",
-    "video_file": "videos/volcano-climate-change/renders/volcano-climate-change.mp4",
-    "title": "How a Single Volcano Can Freeze the Entire World \ud83c\udf0b\u2744\ufe0f #Shorts",
-    "description": "Could a volcano change the world's climate?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "Volcano",
-      "Climate",
-      "History",
-      "EarthScience",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-20T23:30:00Z"
-  },
-  {
-    "id": "trees-mycorrhizal-network",
-    "style": "inside-out",
-    "folder": "videos/trees-mycorrhizal-network",
-    "video_file": "videos/trees-mycorrhizal-network/renders/trees-mycorrhizal-network.mp4",
-    "title": "Trees Secretly TALK to Each Other Underground \ud83c\udf32\ud83c\udf44 #Shorts",
-    "description": "How do trees send signals to one another?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "Trees",
-      "Forest",
-      "Mycology",
-      "Nature",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-21T16:30:00Z"
-  },
-  {
-    "id": "northern-lights-aurora",
-    "style": "inside-out",
-    "folder": "videos/northern-lights-aurora",
-    "video_file": "videos/northern-lights-aurora/renders/northern-lights-aurora.mp4",
-    "title": "What REALLY Causes the Northern Lights? \ud83c\udf0c\u2728 #Shorts",
-    "description": "What causes the Northern Lights?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "NorthernLights",
-      "Aurora",
-      "SpaceWeather",
-      "Science",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-21T23:30:00Z"
-  },
-  {
-    "id": "why-sunset-red",
-    "style": "inside-out",
-    "folder": "videos/why-sunset-red",
-    "video_file": "videos/why-sunset-red/renders/why-sunset-red.mp4",
-    "title": "Why Are Sunsets Bright Red and Orange? \ud83c\udf05\ud83c\udfa8 #Shorts",
-    "description": "Why does the sky look red at sunset?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "Sunset",
-      "Atmosphere",
-      "Physics",
-      "RayleighScattering",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-22T16:30:00Z"
-  },
-  {
-    "id": "what-lives-deepest-ocean",
-    "style": "inside-out",
-    "folder": "videos/what-lives-deepest-ocean",
-    "video_file": "videos/what-lives-deepest-ocean/renders/what-lives-deepest-ocean.mp4",
-    "title": "Alien Creatures Living at the Bottom of the Ocean \ud83d\udc1f\ud83d\udc7e #Shorts",
-    "description": "What lives in the deepest ocean?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "DeepSea",
-      "MarianaTrench",
-      "AlienLife",
-      "Biology",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-22T23:30:00Z"
-  },
-  {
-    "id": "bird-migration-navigation",
-    "style": "inside-out",
-    "folder": "videos/bird-migration-navigation",
-    "video_file": "videos/bird-migration-navigation/renders/bird-migration-navigation.mp4",
-    "title": "How Migrating Birds Fly 5,000 Miles Without GPS \ud83e\udd85\ud83e\udded #Shorts",
-    "description": "How do birds know where to migrate?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
-    "tags": [
-      "Shorts",
-      "Birds",
-      "Migration",
-      "QuantumPhysics",
-      "Biology",
-      "MicroDocs"
-    ],
-    "status": "ready",
-    "publish_at": "2026-12-23T16:30:00Z"
+    "publish_at": "2026-12-20T14:00:00Z"
   },
   {
     "id": "thinner-atmosphere-earth",
@@ -1793,7 +1559,235 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-23T23:30:00Z"
+    "publish_at": "2026-12-21T14:00:00Z"
+  },
+  {
+    "id": "what-lives-deepest-ocean",
+    "style": "inside-out",
+    "folder": "videos/what-lives-deepest-ocean",
+    "video_file": "videos/what-lives-deepest-ocean/renders/what-lives-deepest-ocean.mp4",
+    "title": "Alien Creatures Living at the Bottom of the Ocean \ud83d\udc1f\ud83d\udc7e #Shorts",
+    "description": "What lives in the deepest ocean?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "DeepSea",
+      "MarianaTrench",
+      "AlienLife",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-22T14:00:00Z"
+  },
+  {
+    "id": "volcano-climate-change",
+    "style": "inside-out",
+    "folder": "videos/volcano-climate-change",
+    "video_file": "videos/volcano-climate-change/renders/volcano-climate-change.mp4",
+    "title": "How a Single Volcano Can Freeze the Entire World \ud83c\udf0b\u2744\ufe0f #Shorts",
+    "description": "Could a volcano change the world's climate?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Volcano",
+      "Climate",
+      "History",
+      "EarthScience",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-23T14:00:00Z"
+  },
+  {
+    "id": "why-space-silent",
+    "style": "inside-out",
+    "folder": "videos/why-space-silent",
+    "video_file": "videos/why-space-silent/renders/why-space-silent.mp4",
+    "title": "Why Space Is Totally and Completely SILENT \ud83d\ude80\ud83e\udd2b #Shorts",
+    "description": "Why is space silent?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Space",
+      "Physics",
+      "Acoustics",
+      "NASA",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-24T14:00:00Z"
+  },
+  {
+    "id": "northern-lights-aurora",
+    "style": "inside-out",
+    "folder": "videos/northern-lights-aurora",
+    "video_file": "videos/northern-lights-aurora/renders/northern-lights-aurora.mp4",
+    "title": "What REALLY Causes the Northern Lights? \ud83c\udf0c\u2728 #Shorts",
+    "description": "What causes the Northern Lights?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "NorthernLights",
+      "Aurora",
+      "SpaceWeather",
+      "Science",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-25T14:00:00Z"
+  },
+  {
+    "id": "bird-migration-navigation",
+    "style": "inside-out",
+    "folder": "videos/bird-migration-navigation",
+    "video_file": "videos/bird-migration-navigation/renders/bird-migration-navigation.mp4",
+    "title": "How Migrating Birds Fly 5,000 Miles Without GPS \ud83e\udd85\ud83e\udded #Shorts",
+    "description": "How do birds know where to migrate?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Birds",
+      "Migration",
+      "QuantumPhysics",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-26T14:00:00Z"
+  },
+  {
+    "id": "trees-mycorrhizal-network",
+    "style": "inside-out",
+    "folder": "videos/trees-mycorrhizal-network",
+    "video_file": "videos/trees-mycorrhizal-network/renders/trees-mycorrhizal-network.mp4",
+    "title": "Trees Secretly TALK to Each Other Underground \ud83c\udf32\ud83c\udf44 #Shorts",
+    "description": "How do trees send signals to one another?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Trees",
+      "Forest",
+      "Mycology",
+      "Nature",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-27T14:00:00Z"
+  },
+  {
+    "id": "why-sunset-red",
+    "style": "inside-out",
+    "folder": "videos/why-sunset-red",
+    "video_file": "videos/why-sunset-red/renders/why-sunset-red.mp4",
+    "title": "Why Are Sunsets Bright Red and Orange? \ud83c\udf05\ud83c\udfa8 #Shorts",
+    "description": "Why does the sky look red at sunset?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "Sunset",
+      "Atmosphere",
+      "Physics",
+      "RayleighScattering",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-28T14:00:00Z"
+  },
+  {
+    "id": "datacenter-power-loss",
+    "style": "inside-out",
+    "folder": "videos/datacenter-power-loss",
+    "video_file": "videos/datacenter-power-loss/renders/datacenter-power-loss.mp4",
+    "title": "What Happens When a Cloud Data Center Loses Power? \ud83c\udfe2\u26a1 #Shorts",
+    "description": "What happens when a data center loses power?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "DataCenter",
+      "Cloud",
+      "AWS",
+      "Tech",
+      "MicroDocs"
+    ],
+    "status": "paused"
+  },
+  {
+    "id": "how-ai-image-diffusion-works",
+    "style": "inside-out",
+    "folder": "videos/how-ai-image-diffusion-works",
+    "video_file": "videos/how-ai-image-diffusion-works/renders/how-ai-image-diffusion-works.mp4",
+    "title": "How AI Creates Hyper-Realistic Images in Seconds \ud83c\udfa8\ud83e\udd16 #Shorts",
+    "description": "How can AI create a realistic image from a sentence?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "AI",
+      "Midjourney",
+      "ArtificialIntelligence",
+      "Tech",
+      "MicroDocs"
+    ],
+    "status": "paused"
+  },
+  {
+    "id": "two-people-same-ip",
+    "style": "inside-out",
+    "folder": "videos/two-people-same-ip",
+    "video_file": "videos/two-people-same-ip/renders/two-people-same-ip.mp4",
+    "title": "Can Two People Have the EXACT Same IP Address? \ud83c\udf10\ud83d\udcbb #Shorts",
+    "description": "Can two people have the same IP address?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "IPAddress",
+      "Networking",
+      "Internet",
+      "CyberSecurity",
+      "MicroDocs"
+    ],
+    "status": "paused"
+  },
+  {
+    "id": "qr-code-how-it-works",
+    "style": "inside-out",
+    "folder": "videos/qr-code-how-it-works",
+    "video_file": "videos/qr-code-how-it-works/renders/qr-code-how-it-works.mp4",
+    "title": "How Does a QR Code REALLY Store Information? \u2b1b\u2b1c #Shorts",
+    "description": "How do QR codes store information?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "QRCode",
+      "Tech",
+      "ComputerScience",
+      "HowItWorks",
+      "MicroDocs"
+    ],
+    "status": "paused"
+  },
+  {
+    "id": "wifi-drops-signal",
+    "style": "inside-out",
+    "folder": "videos/wifi-drops-signal",
+    "video_file": "videos/wifi-drops-signal/renders/wifi-drops-signal.mp4",
+    "title": "What REALLY Happens When Your Wi-Fi Drops? \ud83d\udcf6\u274c #Shorts",
+    "description": "What is actually happening when Wi-Fi drops?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "WiFi",
+      "Internet",
+      "Tech",
+      "HowItWorks",
+      "MicroDocs"
+    ],
+    "status": "paused"
+  },
+  {
+    "id": "why-ads-follow-you",
+    "style": "inside-out",
+    "folder": "videos/why-ads-follow-you",
+    "video_file": "videos/why-ads-follow-you/renders/why-ads-follow-you.mp4",
+    "title": "Why That One Ad FOLLOWS You Everywhere Online \ud83c\udfaf\ud83d\uded2 #Shorts",
+    "description": "Why do ads seem to follow you around the internet?\n\nWatch the full breakdown in 3D!\n\n\ud83d\udd14 Subscribe to @MicroDocsOfficial for daily curiosity explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #Curiosity",
+    "tags": [
+      "Shorts",
+      "OnlineAds",
+      "Retargeting",
+      "Privacy",
+      "Marketing",
+      "MicroDocs"
+    ],
+    "status": "paused"
   },
   {
     "id": "how-dollar-bill-made",
@@ -1810,8 +1804,7 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-24T16:30:00Z"
+    "status": "paused"
   },
   {
     "id": "bank-transfer-wire-ach",
@@ -1828,7 +1821,6 @@
       "FederalReserve",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-24T23:30:00Z"
+    "status": "paused"
   }
 ]

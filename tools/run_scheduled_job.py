@@ -18,17 +18,17 @@ from catalog import TOPICS
 from generate_topic_project import create_project_for_topic, render_project, CUSTOM_KIT_MAP
 
 QUEUE_FILE = Path("queue.json")
-MIN_FUTURE_BUFFER = 6  # 6 slots = 3 full days ahead (2 videos per day)
+MIN_FUTURE_BUFFER = 7  # 7 slots = 7 full days ahead (1 peak Short per day)
 
-# Flagship Style: Inside Out (Flat 2D Cutaway Explainer)
+# Flagship Style: Inside Out / Deep Dive
 STYLE_ROTATION = [
-    "inside-out",   # Flat 2D Cutaway & Explainer (100% stable, fast render, high clarity)
+    "inside-out",
 ]
 
-# 2 peak daily slots: 16:30 UTC and 23:30 UTC (2 videos per day)
+# 1 peak global daily slot: 14:00 UTC (07:30 PM IST / 09:00 AM EST / 02:00 PM GMT)
+# Gives every Short an uncontested 24-hour Shorts Shelf test window without self-competition.
 DAILY_SLOTS = [
-    (16, 30),
-    (23, 30),
+    (14, 0),
 ]
 
 def get_next_slot(latest_str):

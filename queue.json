@@ -1270,8 +1270,11 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-08T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-08T23:30:00Z",
+    "uploaded_at": "2026-12-08T12:00:00+00:00",
+    "youtube_url": "https://youtu.be/6tTAWUdyt18",
+    "thumbnail": "videos/us-electoral-vote-system/thumbnail.jpg"
   },
   {
     "id": "highway-exit-numbers-milemarkers",
@@ -1288,8 +1291,11 @@
       "USA",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-09T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-09T16:30:00Z",
+    "uploaded_at": "2026-12-08T12:00:00+00:00",
+    "youtube_url": "https://youtu.be/lewqjOow8A4",
+    "thumbnail": "videos/highway-exit-numbers-milemarkers/thumbnail.jpg"
   },
   {
     "id": "airport-luggage-sorting",
@@ -1306,8 +1312,11 @@
       "Tech",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-09T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-09T23:30:00Z",
+    "uploaded_at": "2026-12-08T12:00:00+00:00",
+    "youtube_url": "https://youtu.be/pgDZr5YSCJo",
+    "thumbnail": "videos/airport-luggage-sorting/thumbnail.jpg"
   },
   {
     "id": "fire-hydrants-sidewalks",
@@ -1324,8 +1333,11 @@
       "Safety",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-10T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-10T16:30:00Z",
+    "uploaded_at": "2026-12-08T12:00:00+00:00",
+    "youtube_url": "https://youtu.be/de9jEKu00pg",
+    "thumbnail": "videos/fire-hydrants-sidewalks/thumbnail.jpg"
   },
   {
     "id": "911-find-location",
@@ -1342,8 +1354,11 @@
       "Safety",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-10T23:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-10T23:30:00Z",
+    "uploaded_at": "2026-12-08T12:00:00+00:00",
+    "youtube_url": "https://youtu.be/4puCVZxo4NE",
+    "thumbnail": "videos/911-find-location/thumbnail.jpg"
   },
   {
     "id": "penny-cost",
@@ -1360,8 +1375,11 @@
       "USMint",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-11T16:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-11T16:30:00Z",
+    "uploaded_at": "2026-12-08T12:00:00+00:00",
+    "youtube_url": "https://youtu.be/5RlwNVzgagg",
+    "thumbnail": "videos/penny-cost/thumbnail.jpg"
   },
   {
     "id": "drivethrough-loop-detector",
@@ -1379,7 +1397,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-11T23:30:00Z"
+    "publish_at": "2026-12-13T16:30:00Z"
   },
   {
     "id": "daylight-saving-time-us",
@@ -1397,7 +1415,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-12T16:30:00Z"
+    "publish_at": "2026-12-13T23:30:00Z"
   },
   {
     "id": "algorithm-video-recommendation",
@@ -1415,7 +1433,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-12T23:30:00Z"
+    "publish_at": "2026-12-14T16:30:00Z"
   },
   {
     "id": "delete-photo-phone",
@@ -1433,7 +1451,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-13T16:30:00Z"
+    "publish_at": "2026-12-14T23:30:00Z"
   },
   {
     "id": "website-hear-microphone",
@@ -1451,7 +1469,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-13T23:30:00Z"
+    "publish_at": "2026-12-15T16:30:00Z"
   },
   {
     "id": "facial-recognition-phone",
@@ -1469,7 +1487,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-14T16:30:00Z"
+    "publish_at": "2026-12-15T23:30:00Z"
   },
   {
     "id": "wifi-drops-signal",
@@ -1487,7 +1505,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-14T23:30:00Z"
+    "publish_at": "2026-12-16T16:30:00Z"
   },
   {
     "id": "how-ai-image-diffusion-works",
@@ -1505,7 +1523,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-15T16:30:00Z"
+    "publish_at": "2026-12-16T23:30:00Z"
   },
   {
     "id": "why-ads-follow-you",
@@ -1523,7 +1541,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-15T23:30:00Z"
+    "publish_at": "2026-12-17T16:30:00Z"
   },
   {
     "id": "datacenter-power-loss",
@@ -1541,7 +1559,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-16T16:30:00Z"
+    "publish_at": "2026-12-17T23:30:00Z"
   },
   {
     "id": "qr-code-how-it-works",
@@ -1559,7 +1577,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-16T23:30:00Z"
+    "publish_at": "2026-12-18T16:30:00Z"
   },
   {
     "id": "two-people-same-ip",
@@ -1577,7 +1595,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-17T16:30:00Z"
+    "publish_at": "2026-12-18T23:30:00Z"
   },
   {
     "id": "stand-on-venus",
@@ -1595,7 +1613,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-17T23:30:00Z"
+    "publish_at": "2026-12-19T16:30:00Z"
   },
   {
     "id": "deepest-ocean",
@@ -1613,7 +1631,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-18T16:30:00Z"
+    "publish_at": "2026-12-19T23:30:00Z"
   },
   {
     "id": "why-space-silent",
@@ -1631,7 +1649,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-18T23:30:00Z"
+    "publish_at": "2026-12-20T16:30:00Z"
   },
   {
     "id": "volcano-climate-change",
@@ -1649,7 +1667,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-19T16:30:00Z"
+    "publish_at": "2026-12-20T23:30:00Z"
   },
   {
     "id": "trees-mycorrhizal-network",
@@ -1667,7 +1685,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-19T23:30:00Z"
+    "publish_at": "2026-12-21T16:30:00Z"
   },
   {
     "id": "northern-lights-aurora",
@@ -1685,7 +1703,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-20T16:30:00Z"
+    "publish_at": "2026-12-21T23:30:00Z"
   },
   {
     "id": "why-sunset-red",
@@ -1703,7 +1721,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-20T23:30:00Z"
+    "publish_at": "2026-12-22T16:30:00Z"
   },
   {
     "id": "what-lives-deepest-ocean",
@@ -1721,7 +1739,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-21T16:30:00Z"
+    "publish_at": "2026-12-22T23:30:00Z"
   },
   {
     "id": "bird-migration-navigation",
@@ -1739,7 +1757,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-21T23:30:00Z"
+    "publish_at": "2026-12-23T16:30:00Z"
   },
   {
     "id": "thinner-atmosphere-earth",
@@ -1757,7 +1775,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-22T16:30:00Z"
+    "publish_at": "2026-12-23T23:30:00Z"
   },
   {
     "id": "how-dollar-bill-made",
@@ -1775,7 +1793,7 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-22T23:30:00Z"
+    "publish_at": "2026-12-24T16:30:00Z"
   },
   {
     "id": "bank-transfer-wire-ach",
@@ -1793,6 +1811,6 @@
       "MicroDocs"
     ],
     "status": "ready",
-    "publish_at": "2026-12-23T16:30:00Z"
+    "publish_at": "2026-12-24T23:30:00Z"
   }
 ]

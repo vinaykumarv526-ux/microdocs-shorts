@@ -1,0 +1,48 @@
+{
+  "title": "What Happens If Your Spacesuit Rips in Space?",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "sources": [
+    "NASA Human Spaceflight Vacuum Data",
+    "ESA Ebullism Studies"
+  ],
+  "lines": [
+    {
+      "text": "If your spacesuit tears in open space, you don't explode\u2014and you don't freeze instantly.",
+      "caps": "Suit *rips in space | you *DON'T explode"
+    },
+    {
+      "text": "First, zero air pressure rips oxygen straight out of your lungs in milliseconds.",
+      "caps": "Vacuum *rips | oxygen from *LUNGS"
+    },
+    {
+      "text": "Trying to hold your breath actually ruptures delicate lung tissue cleanly open.",
+      "caps": "Hold your *breath | lungs *RUPTURE open"
+    },
+    {
+      "text": "Next, saliva on your tongue and sweat begin boiling at normal body heat.",
+      "caps": "Water boils *on | your *TONGUE"
+    },
+    {
+      "text": "Nitrogen gas bubbles swell your soft tissue to nearly twice its size.",
+      "caps": "*Ebullism swells | your body *2x BIGGER"
+    },
+    {
+      "text": "You stay awake for just fifteen terrifying seconds before brain oxygen runs dry.",
+      "caps": "Only *15 seconds | until lights go *OUT"
+    },
+    {
+      "text": "Since vacuum can't conduct heat fast, freezing solid actually takes hours longer.",
+      "caps": "*Freezing solid | takes *HOURS later"
+    },
+    {
+      "text": "Vacuum suffocates your blood long before the cold ever touches you.",
+      "caps": "Vacuum *suffocates | long before *FREEZE",
+      "gap": 0.22
+    }
+  ]
+}

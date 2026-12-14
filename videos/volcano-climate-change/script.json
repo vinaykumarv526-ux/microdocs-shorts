@@ -1,44 +1,48 @@
 {
-  "title": "Could a volcano change the world's climate?",
+  "title": "How One Super Volcano Froze the Entire World",
   "voice": "en-US-ChristopherNeural",
   "speed": 1.0,
-  "lead": 0.35,
-  "outro": 1.0,
-  "gap": 0.28,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
   "music": "tension",
   "sources": [
-    "USGS Volcano Hazards Program Climate Effects",
-    "Smithsonian Global Volcanism Program"
+    "NOAA Mount Tambora Climate Record",
+    "USGS Volcanic Aerosols"
   ],
   "lines": [
     {
-      "text": "Can a single catastrophic volcanic eruption actually plunge the entire planet into an icy volcanic winter?",
-      "caps": "Could one volcano *freeze | the entire *planet?"
+      "text": "Can one single volcanic explosion freeze the entire planet for three years straight?",
+      "caps": "Can *ONE volcano | freeze planet *EARTH?"
     },
     {
-      "text": "History has proven that the answer is an undeniable yes.",
-      "caps": "History proves that the *answer | is an undeniable *yes!"
+      "text": "In eighteen fifteen, Mount Tambora blasted sixty million tons of sulfur straight skyward.",
+      "caps": "*60 MILLION tons | of sulfur into the *SKY"
     },
     {
-      "text": "When Indonesia's Mount Tambora erupted in eighteen fifteen, it blasted sixty million tons of sulfur dioxide into the stratosphere.",
-      "caps": "Blasted 60 million tons of *sulfur | high into the *stratosphere"
+      "text": "Fine volcanic glass shredded lungs nearby while gas climbed miles into the stratosphere.",
+      "caps": "Toxic *ash clouds | circled the *STRATOSPHERE"
     },
     {
-      "text": "The sulfur reacted with water vapor to form a shimmering global blanket of sulfate aerosol droplets.",
-      "caps": "Formed a global *veil of aerosols | reflecting solar *radiation"
+      "text": "High above weather clouds, sulfur mixed with vapor into a massive reflective mirror.",
+      "caps": "Sulfur built a *giant mirror | blocking the *SUN"
     },
     {
-      "text": "This volcanic veil reflected incoming sunlight back into space, cooling global temperatures for three straight years.",
-      "caps": "Cooled global temperatures *for | three straight *years!"
+      "text": "Sunlight bounced straight back into space, starving crops across Europe and North America.",
+      "caps": "Sunlight *bounced away | global crops *DIED"
     },
     {
-      "text": "Eighteen sixteen became known as the 'Year Without a Summer', with blizzards hitting New England in July.",
-      "caps": "Snow fell in *New England | in the middle of *July"
+      "text": "June turned into killing frost, with heavy snowstorms burying New England in July.",
+      "caps": "Blizzards hit *New England | in the middle of *JULY"
     },
     {
-      "text": "Massive volcanic eruptions hold the raw power to rewrite global climate overnight.",
-      "caps": "Volcanoes have the *raw power | to rewrite Earth's *climate!",
-      "gap": 0.3
+      "text": "Famine struck millions simply because high-altitude dust blocked a fraction of sunlight.",
+      "caps": "Tiny *dust particles | rewrote Earth's *CLIMATE"
+    },
+    {
+      "text": "One super-eruption doesn't burn the world\u2014it locks it in volcanic winter.",
+      "caps": "Volcanoes trigger *global | volcanic *WINTER",
+      "gap": 0.22
     }
   ]
 }

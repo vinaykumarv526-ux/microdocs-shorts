@@ -1,0 +1,48 @@
+{
+  "title": "What 10G Acceleration Does to the Human Body",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "sources": [
+    "NASA Aerospace Medicine G-LOC",
+    "USAF Centrifuge Tolerance Studies"
+  ],
+  "lines": [
+    {
+      "text": "Hit ten G-forces inside a fighter jet, and your body instantly weighs seventeen hundred pounds.",
+      "caps": "At *10G force | you weigh *1,700 POUNDS"
+    },
+    {
+      "text": "Each arm feels heavier than a refrigerator, pinning you helplessly to your seat.",
+      "caps": "Arms pin *down | like solid *LEAD"
+    },
+    {
+      "text": "Worse, your blood suddenly weighs as much as liquid iron inside your arteries.",
+      "caps": "Blood turns *heavy | as liquid *IRON"
+    },
+    {
+      "text": "Your heart desperately pumps, but blood drains downward out of your skull.",
+      "caps": "Blood *drains | straight down from your *SKULL"
+    },
+    {
+      "text": "First your color vision vanishes into gray tunnel sight as retinas starve.",
+      "caps": "Color fades *out | into *TUNNEL VISION"
+    },
+    {
+      "text": "After four seconds without brain oxygen, your eyelids drop into total unconsciousness.",
+      "caps": "4 seconds *zero oxygen | instant *BLACKOUT"
+    },
+    {
+      "text": "Compressing lungs struggle to lift your ribcage until flight suits squeeze your legs.",
+      "caps": "*G-suits squeeze | pushing blood *UPWARD"
+    },
+    {
+      "text": "Without special training, ten G knocks an untrained human out cold.",
+      "caps": "10G steals *blood | from your *BRAIN",
+      "gap": 0.22
+    }
+  ]
+}

@@ -1,49 +1,55 @@
 {
- "duration": 35.155,
- "voice": "en-US-GuyNeural",
+ "duration": 35.62,
+ "voice": "en-US-ChristopherNeural",
  "speed": 1.0,
  "lines": [
   {
    "i": 0,
-   "text": "In the Mariana Trench, where pressure would crush a steel submarine, what bizarre creatures actually survive?",
-   "start": 0.35,
-   "end": 5.496
+   "text": "Five miles down where submarines implode, real creatures still hunt in pitch blackness.",
+   "start": 0.25,
+   "end": 4.827
   },
   {
    "i": 1,
-   "text": "Under crushing pressure and freezing darkness, life has adapted in terrifying ways.",
-   "start": 5.776,
-   "end": 9.701
+   "text": "Meet the Mariana snailfish\u2014built without scales, using soft, flexible cartilage skulls.",
+   "start": 4.987,
+   "end": 10.317
   },
   {
    "i": 2,
-   "text": "The Mariana snailfish lives five miles deep, having completely scaleless gelatinous tissue to resist pressure.",
-   "start": 9.981,
-   "end": 15.182
+   "text": "Its translucent body packs special molecules so its cells don't shatter under pressure.",
+   "start": 10.477,
+   "end": 14.493
   },
   {
    "i": 3,
-   "text": "Giant amphipods grow to the size of dinner plates, feeding on dead whale carcasses sinking from above.",
-   "start": 15.462,
-   "end": 20.182
+   "text": "Lower down, football-sized giant amphipods shred dead whales sinking from the surface.",
+   "start": 14.653,
+   "end": 19.104
   },
   {
    "i": 4,
-   "text": "Deep sea anglerfish illuminate pitch black waters with glowing bioluminescent bacterial lures on their foreheads.",
-   "start": 20.462,
-   "end": 25.508
+   "text": "While deep-sea anglerfish dangle glowing bacterial lures to ambush blind prey.",
+   "start": 19.264,
+   "end": 23.153
   },
   {
    "i": 5,
-   "text": "Many deep-sea animals don't have eyes at all, navigating by sensing water pressure vibrations.",
-   "start": 25.788,
-   "end": 30.382
+   "text": "Many evolved with zero eyes at all, feeling every tiny heartbeat vibration nearby.",
+   "start": 23.313,
+   "end": 27.663
   },
   {
    "i": 6,
-   "text": "The bottom of our ocean feels closer to another planet than planet Earth.",
-   "start": 30.662,
-   "end": 33.855
+   "text": "They don't fight the crushing abyss\u2014their soft bodies literally equalize with it.",
+   "start": 27.823,
+   "end": 31.654
+  },
+  {
+   "i": 7,
+   "text": "Down there, evolution built aliens right here on planet Earth.",
+   "start": 31.814,
+   "end": 34.92
   }
  ]
 }

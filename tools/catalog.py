@@ -10,7 +10,13 @@ tools_dir = Path(__file__).parent
 if str(tools_dir) not in sys.path:
     sys.path.insert(0, str(tools_dir))
 
-from topics_100 import TOPICS
+from topics_100 import TOPICS as _BASE_TOPICS
+from deep_dive_10 import DEEP_DIVE_10
+
+_DD10_MAP = {t["id"]: t for t in DEEP_DIVE_10}
+TOPICS = [_DD10_MAP.get(t["id"], t) for t in _BASE_TOPICS]
+_BASE_IDS = {t["id"] for t in _BASE_TOPICS}
+TOPICS.extend(t for t in DEEP_DIVE_10 if t["id"] not in _BASE_IDS)
 
 if __name__ == "__main__":
     print(f"Catalog contains {len(TOPICS)} verified topics from the 100 curiosity hooks PDF.")

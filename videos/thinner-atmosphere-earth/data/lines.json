@@ -1,49 +1,55 @@
 {
- "duration": 33.617,
- "voice": "en-US-GuyNeural",
+ "duration": 34.007,
+ "voice": "en-US-ChristopherNeural",
  "speed": 1.0,
  "lines": [
   {
    "i": 0,
-   "text": "What would happen to planet Earth if our atmosphere suddenly lost half of its air pressure?",
-   "start": 0.35,
-   "end": 4.041
+   "text": "If Earth suddenly lost half its atmosphere, every beach would feel like Everest.",
+   "start": 0.25,
+   "end": 4.101
   },
   {
    "i": 1,
-   "text": "Instantly, sea level air would feel as thin as the death zone summit of Mount Everest.",
-   "start": 4.321,
-   "end": 8.139
+   "text": "With air pressure cut in half, your lungs can barely pull oxygen inside.",
+   "start": 4.261,
+   "end": 7.957
   },
   {
    "i": 2,
-   "text": "Every human on the planet would gasp for oxygen, losing consciousness within two minutes from acute hypoxia.",
-   "start": 8.419,
-   "end": 13.5
+   "text": "Within two minutes, blood oxygen crashes and most people blackout from severe hypoxia.",
+   "start": 8.117,
+   "end": 12.694
   },
   {
    "i": 3,
-   "text": "Water would boil at just one hundred and fifty degrees Fahrenheit, making hot cooking impossible.",
-   "start": 13.78,
-   "end": 18.167
+   "text": "Even the sky turns a bruised, dark indigo right in the middle of noon.",
+   "start": 12.854,
+   "end": 16.213
   },
   {
    "i": 4,
-   "text": "With less atmospheric shielding, lethal ultraviolet solar radiation and meteors would bombard the ground unchecked.",
-   "start": 18.447,
-   "end": 23.738
+   "text": "Lower pressure drops water's boiling point, vaporizing lakes faster across the globe.",
+   "start": 16.373,
+   "end": 20.651
   },
   {
    "i": 5,
-   "text": "Sky color would darken from brilliant azure blue to an eerie dark indigo even at midday.",
-   "start": 24.018,
-   "end": 28.222
+   "text": "With thinner shielding overhead, scorching ultraviolet rays and meteors slam Earth unchecked.",
+   "start": 20.811,
+   "end": 25.293
   },
   {
    "i": 6,
-   "text": "Our thick blanket of air is the only shield protecting us from the hostile void of space.",
-   "start": 28.502,
-   "end": 32.317
+   "text": "Within hours, billions of organisms suffocate while Earth plunges into deep freeze.",
+   "start": 25.453,
+   "end": 29.768
+  },
+  {
+   "i": 7,
+   "text": "That invisible blanket of air is the only wall keeping your blood alive.",
+   "start": 29.928,
+   "end": 33.307
   }
  ]
 }

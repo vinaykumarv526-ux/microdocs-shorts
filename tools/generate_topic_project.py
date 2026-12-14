@@ -663,7 +663,7 @@ STYLE_GENERATORS = {
 }
 
 VOICE_MAP = {
-    "deep-dive": "en-US-GuyNeural",
+    "deep-dive": "en-US-ChristopherNeural",
     "inside-out": "en-US-GuyNeural",
     "night-file": "en-US-RogerNeural",
     "stick-story": "en-US-EricNeural",

@@ -1,49 +1,55 @@
 {
- "duration": 31.532,
- "voice": "en-US-GuyNeural",
+ "duration": 32.837,
+ "voice": "en-US-ChristopherNeural",
  "speed": 1.0,
  "lines": [
   {
    "i": 0,
-   "text": "How deep is the deepest, darkest point on our entire planet?",
-   "start": 0.35,
-   "end": 3.257
+   "text": "Drop thirty-six thousand feet to Earth's deepest trench, and water turns into a hammer.",
+   "start": 0.25,
+   "end": 4.486
   },
   {
    "i": 1,
-   "text": "The Challenger Deep in the Mariana Trench plunges nearly thirty-six thousand feet into the abyss.",
-   "start": 3.537,
-   "end": 7.838
+   "text": "It is deep enough to bury Mount Everest with a mile of darkness above it.",
+   "start": 4.646,
+   "end": 7.806
   },
   {
    "i": 2,
-   "text": "If you took Mount Everest and placed it at the bottom, its highest snowy peak would still be over a mile underwater.",
-   "start": 8.118,
-   "end": 13.045
+   "text": "Here, sixteen thousand pounds of pressure crush every single square inch of you.",
+   "start": 7.966,
+   "end": 11.886
   },
   {
    "i": 3,
-   "text": "At this depth, water pressure reaches over sixteen thousand pounds per square inch.",
-   "start": 13.325,
-   "end": 17.254
+   "text": "That feels like fifty fully loaded jumbo jets stacked straight onto your chest.",
+   "start": 12.046,
+   "end": 15.704
   },
   {
    "i": 4,
-   "text": "That is equivalent to having fifty jumbo jet airplanes stacked directly on your chest.",
-   "start": 17.534,
-   "end": 21.489
+   "text": "Air inside your lungs and sinuses implodes instantly, snapping your ribcage flat.",
+   "start": 15.864,
+   "end": 20.072
   },
   {
    "i": 5,
-   "text": "Yet despite crushing pressure and absolute blackness, translucent ghost fish and amphipods thrive here.",
-   "start": 21.769,
-   "end": 26.55
+   "text": "Meanwhile, nitrogen gas dissolves into your blood while near-freezing water stops your heart.",
+   "start": 20.232,
+   "end": 24.507
   },
   {
    "i": 6,
-   "text": "We know vastly more about the craters on the Moon than the floor of our own oceans.",
-   "start": 26.83,
-   "end": 30.232
+   "text": "Yet bizarre ghost fish survive here with zero swim bladders and jelly-like skulls.",
+   "start": 24.667,
+   "end": 28.757
+  },
+  {
+   "i": 7,
+   "text": "At the ocean floor, physics instantly erases the human body.",
+   "start": 28.917,
+   "end": 32.137
   }
  ]
 }

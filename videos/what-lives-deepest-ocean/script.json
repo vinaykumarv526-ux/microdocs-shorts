@@ -1,44 +1,48 @@
 {
-  "title": "What lives in the deepest ocean?",
+  "title": "Alien Creatures Living 5 Miles Underwater",
   "voice": "en-US-ChristopherNeural",
   "speed": 1.0,
-  "lead": 0.35,
-  "outro": 1.0,
-  "gap": 0.28,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
   "music": "tension",
   "sources": [
-    "Woods Hole Oceanographic Institution Hadal Organisms",
+    "WHOI Hadal Organisms",
     "Journal of Deep-Sea Research"
   ],
   "lines": [
     {
-      "text": "In the Mariana Trench, where pressure would crush a steel submarine, what bizarre creatures actually survive?",
-      "caps": "What alien *creatures live | five miles *underwater?"
+      "text": "Five miles down where submarines implode, real creatures still hunt in pitch blackness.",
+      "caps": "*5 miles deep | real *monsters HUNT"
     },
     {
-      "text": "Under crushing pressure and freezing darkness, life has adapted in terrifying ways.",
-      "caps": "Life adapts in *mind-blowing | and terrifying *ways"
+      "text": "Meet the Mariana snailfish\u2014built without scales, using soft, flexible cartilage skulls.",
+      "caps": "The *snailfish | has soft flexible *SKULLS"
     },
     {
-      "text": "The Mariana snailfish lives five miles deep, having completely scaleless gelatinous tissue to resist pressure.",
-      "caps": "The snailfish has *gelatinous skin | and soft flexible *bones"
+      "text": "Its translucent body packs special molecules so its cells don't shatter under pressure.",
+      "caps": "Special *molecules | stop cells from *CRUSHING"
     },
     {
-      "text": "Giant amphipods grow to the size of dinner plates, feeding on dead whale carcasses sinking from above.",
-      "caps": "Giant amphipods *grow | to the size of *dinner plates!"
+      "text": "Lower down, football-sized giant amphipods shred dead whales sinking from the surface.",
+      "caps": "*Dinner-plate amphipods | shred sunken *WHALES"
     },
     {
-      "text": "Deep sea anglerfish illuminate pitch black waters with glowing bioluminescent bacterial lures on their foreheads.",
-      "caps": "Anglerfish use *bioluminescent lures | to bait unsuspecting *prey"
+      "text": "While deep-sea anglerfish dangle glowing bacterial lures to ambush blind prey.",
+      "caps": "Glowing *lures | ambush prey in the *DARK"
     },
     {
-      "text": "Many deep-sea animals don't have eyes at all, navigating by sensing water pressure vibrations.",
-      "caps": "Many creatures have *no eyes | relying purely on vibration *sensors"
+      "text": "Many evolved with zero eyes at all, feeling every tiny heartbeat vibration nearby.",
+      "caps": "*Zero eyes needed | they *FEEL heartbeats"
     },
     {
-      "text": "The bottom of our ocean feels closer to another planet than planet Earth.",
-      "caps": "The deep abyss feels *closer | to an alien *planet!",
-      "gap": 0.3
+      "text": "They don't fight the crushing abyss\u2014their soft bodies literally equalize with it.",
+      "caps": "Soft bodies *equalize | with *16,000 PSI"
+    },
+    {
+      "text": "Down there, evolution built aliens right here on planet Earth.",
+      "caps": "Evolution built *aliens | inside our *OCEANS",
+      "gap": 0.22
     }
   ]
 }

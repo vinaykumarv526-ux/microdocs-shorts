@@ -1,0 +1,55 @@
+{
+ "duration": 32.771,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Hit ten G-forces inside a fighter jet, and your body instantly weighs seventeen hundred pounds.",
+   "start": 0.25,
+   "end": 5.046
+  },
+  {
+   "i": 1,
+   "text": "Each arm feels heavier than a refrigerator, pinning you helplessly to your seat.",
+   "start": 5.206,
+   "end": 8.88
+  },
+  {
+   "i": 2,
+   "text": "Worse, your blood suddenly weighs as much as liquid iron inside your arteries.",
+   "start": 9.04,
+   "end": 12.864
+  },
+  {
+   "i": 3,
+   "text": "Your heart desperately pumps, but blood drains downward out of your skull.",
+   "start": 13.024,
+   "end": 16.415
+  },
+  {
+   "i": 4,
+   "text": "First your color vision vanishes into gray tunnel sight as retinas starve.",
+   "start": 16.575,
+   "end": 19.95
+  },
+  {
+   "i": 5,
+   "text": "After four seconds without brain oxygen, your eyelids drop into total unconsciousness.",
+   "start": 20.11,
+   "end": 24.394
+  },
+  {
+   "i": 6,
+   "text": "Compressing lungs struggle to lift your ribcage until flight suits squeeze your legs.",
+   "start": 24.554,
+   "end": 28.364
+  },
+  {
+   "i": 7,
+   "text": "Without special training, ten G knocks an untrained human out cold.",
+   "start": 28.524,
+   "end": 32.071
+  }
+ ]
+}

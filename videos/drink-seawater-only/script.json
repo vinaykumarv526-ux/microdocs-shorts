@@ -1,0 +1,48 @@
+{
+  "title": "What Happens If You Only Drink Ocean Water?",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "sources": [
+    "NOAA Seawater Salinity",
+    "National Kidney Foundation Osmosis"
+  ],
+  "lines": [
+    {
+      "text": "If you drink ocean water to survive dehydration, you actually die much faster.",
+      "caps": "Drinking *seawater | kills you *FASTER"
+    },
+    {
+      "text": "Ocean water packs three point five percent salt\u2014over four times your blood.",
+      "caps": "4x saltier *than | your own *BLOODSTREAM"
+    },
+    {
+      "text": "Through osmosis, concentrated salt violently sucks precious fresh water out of your cells.",
+      "caps": "Salt *rips water | straight out of *CELLS"
+    },
+    {
+      "text": "Your red blood cells shrivel up like raisins inside thickening, sluggish arteries.",
+      "caps": "Blood cells *shrivel | arteries run *THICK"
+    },
+    {
+      "text": "To flush that salt out, your kidneys burn more water than you swallowed.",
+      "caps": "*Kidneys drain | MORE water than you *DRANK"
+    },
+    {
+      "text": "Your brain physically shrinks inside your skull, sparking hallucinations and violent seizures.",
+      "caps": "Your *brain shrinks | sparking dark *HALLUCINATIONS"
+    },
+    {
+      "text": "Heartbeats race sky-high until toxic kidney failure stops blood flow completely.",
+      "caps": "*Kidney failure | stops your *HEARTBEAT"
+    },
+    {
+      "text": "Drinking the ocean tricks your throat while starving every cell of water.",
+      "caps": "Seawater *starves | every cell of *WATER",
+      "gap": 0.22
+    }
+  ]
+}

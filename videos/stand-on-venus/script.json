@@ -1,48 +1,48 @@
 {
-  "title": "What would happen if you stood on Venus?",
+  "title": "What If You Stood on Venus for 1 Second?",
   "voice": "en-US-ChristopherNeural",
   "speed": 1.0,
-  "lead": 0.35,
-  "outro": 1.0,
-  "gap": 0.28,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
   "music": "tension",
   "sources": [
     "NASA Venus Planetary Fact Sheet",
-    "Soviet Venera Probe Mission Logs"
+    "Soviet Venera Mission Data"
   ],
   "lines": [
     {
-      "text": "If you stepped out of a spaceship onto the surface of Venus, how long could your body survive?",
-      "caps": "How long could you *survive | on the surface of *Venus?"
+      "text": "If you stepped onto Venus without a suit, you'd die in under one second.",
+      "caps": "Stepping onto *Venus | kills you in *ONE SECOND"
     },
     {
-      "text": "The terrifying answer is less than one single second.",
-      "caps": "The terrifying answer is *less | than one *second!"
+      "text": "Instantly, ninety-two times Earth's air pressure slams your chest like three thousand feet underwater.",
+      "caps": "*92x Earth pressure | slams your *RIBCAGE"
     },
     {
-      "text": "Venus is trapped under a runaway greenhouse effect of ninety-six percent carbon dioxide.",
-      "caps": "Trapped under a runaway *greenhouse | effect of carbon *dioxide"
+      "text": "Your eardrums rupture, your lungs collapse flat, and ribs snap inward.",
+      "caps": "Eardrums *rupture | lungs collapse *FLAT"
     },
     {
-      "text": "Surface temperatures reach a blistering nine hundred degrees Fahrenheit, hot enough to melt solid lead.",
-      "caps": "Temperatures reach *900 degrees | hot enough to melt *lead!"
+      "text": "At nine hundred degrees Fahrenheit, lead melts and scorches your skin on contact.",
+      "caps": "*900\u00b0F oven heat | melts solid *LEAD"
     },
     {
-      "text": "The atmospheric pressure is ninety times heavier than Earth's, equivalent to being three thousand feet underwater.",
-      "caps": "Atmospheric pressure is equal to *3,000 feet | deep in the *ocean"
+      "text": "Heat races into your bloodstream while sulfuric acid clouds blister your eyes.",
+      "caps": "Blood *overheats | acid *blisters your eyes"
     },
     {
-      "text": "Your skull and ribcage would be crushed flat like an aluminum soda can instantly.",
-      "caps": "Your body would be *crushed flat | like an empty soda *can"
+      "text": "Before your brain can even register pain, every vital organ shuts down.",
+      "caps": "Vital *organs fail | before you feel *PAIN"
     },
     {
-      "text": "Thick clouds above rain corrosive sulfuric acid that evaporates before touching the scorched basalt ground.",
-      "caps": "Clouds rain corrosive *sulfuric acid | over volcanic *rock!"
+      "text": "Even armored titanium probes crushed and melted there in under two hours.",
+      "caps": "*Titanium probes | crushed in under *2 HOURS"
     },
     {
-      "text": "Venus is the absolute closest thing to a literal hell in our solar system.",
-      "caps": "Venus is a literal *hell | inside our solar *system!",
-      "gap": 0.3
+      "text": "Venus isn't Earth's twin\u2014it's a pressurized volcanic furnace.",
+      "caps": "Venus is a *pressurized | volcanic *FURNACE",
+      "gap": 0.22
     }
   ]
 }

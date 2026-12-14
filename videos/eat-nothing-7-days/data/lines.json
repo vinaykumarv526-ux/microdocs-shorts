@@ -1,0 +1,55 @@
+{
+ "duration": 36.356,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Stop eating every single calorie for seven days, and your body rewires its engine.",
+   "start": 0.25,
+   "end": 4.59
+  },
+  {
+   "i": 1,
+   "text": "After twenty-four hours, your liver burns out its last stored sugar glycogen.",
+   "start": 4.75,
+   "end": 8.376
+  },
+  {
+   "i": 2,
+   "text": "By day two, hunger hormones peak loudly while your stomach acid churns empty.",
+   "start": 8.536,
+   "end": 12.494
+  },
+  {
+   "i": 3,
+   "text": "Day three flips the metabolic switch\u2014your liver converts stored body fat into ketones.",
+   "start": 12.654,
+   "end": 17.221
+  },
+  {
+   "i": 4,
+   "text": "Inside starving cells, autophagy wakes up, recycling broken proteins and damaged junk.",
+   "start": 17.381,
+   "end": 22.427
+  },
+  {
+   "i": 5,
+   "text": "Your body actually saves heart muscle while slowing resting metabolism to conserve energy.",
+   "start": 22.587,
+   "end": 26.761
+  },
+  {
+   "i": 6,
+   "text": "By day seven, missing electrolytes risk dizzy blackouts and dangerous irregular heartbeats.",
+   "start": 26.921,
+   "end": 31.408
+  },
+  {
+   "i": 7,
+   "text": "Seven days without food proves humans are built for famine, not constant feasting.",
+   "start": 31.568,
+   "end": 35.656
+  }
+ ]
+}

@@ -1,44 +1,48 @@
 {
-  "title": "How deep is the deepest part of the ocean?",
+  "title": "What Happens to Your Body at the Bottom of the Ocean?",
   "voice": "en-US-ChristopherNeural",
   "speed": 1.0,
-  "lead": 0.35,
-  "outro": 1.0,
-  "gap": 0.28,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
   "music": "tension",
   "sources": [
-    "NOAA Ocean Exploration Challenger Deep",
-    "Woods Hole Oceanographic Institution Hadal Zone"
+    "NOAA Ocean Exploration",
+    "WHOI Hadal Zone Physics"
   ],
   "lines": [
     {
-      "text": "How deep is the deepest, darkest point on our entire planet?",
-      "caps": "How deep is the *deepest point | on planet *Earth?"
+      "text": "Drop thirty-six thousand feet to Earth's deepest trench, and water turns into a hammer.",
+      "caps": "*36,000 feet down | water turns into a *HAMMER"
     },
     {
-      "text": "The Challenger Deep in the Mariana Trench plunges nearly thirty-six thousand feet into the abyss.",
-      "caps": "Plunges nearly *36,000 feet | into the freezing *abyss"
+      "text": "It is deep enough to bury Mount Everest with a mile of darkness above it.",
+      "caps": "Deeper than *Mount Everest | in pitch *DARKNESS"
     },
     {
-      "text": "If you took Mount Everest and placed it at the bottom, its highest snowy peak would still be over a mile underwater.",
-      "caps": "Mount Everest would be *over | a mile *underwater!"
+      "text": "Here, sixteen thousand pounds of pressure crush every single square inch of you.",
+      "caps": "*16,000 PSI | crushes every *SQUARE INCH"
     },
     {
-      "text": "At this depth, water pressure reaches over sixteen thousand pounds per square inch.",
-      "caps": "Water pressure exceeds *16,000 pounds | per *square inch"
+      "text": "That feels like fifty fully loaded jumbo jets stacked straight onto your chest.",
+      "caps": "Like *50 jumbo jets | crushing your *CHEST"
     },
     {
-      "text": "That is equivalent to having fifty jumbo jet airplanes stacked directly on your chest.",
-      "caps": "Like 50 *jumbo jet airplanes | resting on your *chest"
+      "text": "Air inside your lungs and sinuses implodes instantly, snapping your ribcage flat.",
+      "caps": "Your *lungs implode | ribs snap *INWARD"
     },
     {
-      "text": "Yet despite crushing pressure and absolute blackness, translucent ghost fish and amphipods thrive here.",
-      "caps": "Translucent ghost *fish thrive | in complete *darkness!"
+      "text": "Meanwhile, nitrogen gas dissolves into your blood while near-freezing water stops your heart.",
+      "caps": "*Freezing water | stops your *HEARTBEAT"
     },
     {
-      "text": "We know vastly more about the craters on the Moon than the floor of our own oceans.",
-      "caps": "We know more about the *Moon | than our deep *oceans!",
-      "gap": 0.3
+      "text": "Yet bizarre ghost fish survive here with zero swim bladders and jelly-like skulls.",
+      "caps": "Gelatinous *ghost fish | thrive in the *ABYSS"
+    },
+    {
+      "text": "At the ocean floor, physics instantly erases the human body.",
+      "caps": "Physics *erases | the human *BODY",
+      "gap": 0.22
     }
   ]
 }

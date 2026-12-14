@@ -1,0 +1,48 @@
+{
+  "title": "What Happens If You Eat Nothing for 7 Days?",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "sources": [
+    "NIH Starvation Metabolism",
+    "Journal of Clinical Investigation Fasting"
+  ],
+  "lines": [
+    {
+      "text": "Stop eating every single calorie for seven days, and your body rewires its engine.",
+      "caps": "*Zero food for 7 days | body *REWIRES fuel"
+    },
+    {
+      "text": "After twenty-four hours, your liver burns out its last stored sugar glycogen.",
+      "caps": "Hour *24 | liver sugar runs *DRY"
+    },
+    {
+      "text": "By day two, hunger hormones peak loudly while your stomach acid churns empty.",
+      "caps": "Day 2 \u00b7 *Ghrelin spikes | stomach churns *EMPTY"
+    },
+    {
+      "text": "Day three flips the metabolic switch\u2014your liver converts stored body fat into ketones.",
+      "caps": "Day 3 \u00b7 *Ketosis starts | fat feeds *BRAIN"
+    },
+    {
+      "text": "Inside starving cells, autophagy wakes up, recycling broken proteins and damaged junk.",
+      "caps": "Day 4 \u00b7 *Autophagy | recycles broken *CELLS"
+    },
+    {
+      "text": "Your body actually saves heart muscle while slowing resting metabolism to conserve energy.",
+      "caps": "Day 5 \u00b7 *Metabolism | slows down *ENERGY"
+    },
+    {
+      "text": "By day seven, missing electrolytes risk dizzy blackouts and dangerous irregular heartbeats.",
+      "caps": "Day 7 \u00b7 *Electrolyte drop | strains your *HEART"
+    },
+    {
+      "text": "Seven days without food proves humans are built for famine, not constant feasting.",
+      "caps": "Built to *survive | extreme *FAMINE",
+      "gap": 0.22
+    }
+  ]
+}

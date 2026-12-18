@@ -1582,8 +1582,11 @@
       "Biology",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-22T14:00:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-22T14:00:00Z",
+    "uploaded_at": "2026-12-18T04:44:01.299086+00:00",
+    "youtube_url": "https://youtu.be/gsEokVJGxtw",
+    "thumbnail": "videos/what-lives-deepest-ocean/thumbnail.jpg"
   },
   {
     "id": "volcano-climate-change",
@@ -1600,8 +1603,11 @@
       "Disaster",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-23T14:00:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-23T14:00:00Z",
+    "uploaded_at": "2026-12-18T04:56:53.990396+00:00",
+    "youtube_url": "https://youtu.be/8IK-xOwbb5o",
+    "thumbnail": "videos/volcano-climate-change/thumbnail.jpg"
   },
   {
     "id": "why-space-silent",

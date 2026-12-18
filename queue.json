@@ -1666,8 +1666,11 @@
       "Physics",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-26T14:00:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-26T14:00:00Z",
+    "uploaded_at": "2026-12-18T19:37:36.236399+00:00",
+    "youtube_url": "https://youtu.be/8HwxeojjRac",
+    "thumbnail": "videos/ten-g-force-body/thumbnail.jpg"
   },
   {
     "id": "space-suit-rip",
@@ -1684,8 +1687,11 @@
       "HumanBody",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-27T14:00:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-27T14:00:00Z",
+    "uploaded_at": "2026-12-18T19:53:15.730345+00:00",
+    "youtube_url": "https://youtu.be/VPZ9ZHfiwLg",
+    "thumbnail": "videos/space-suit-rip/thumbnail.jpg"
   },
   {
     "id": "eat-nothing-7-days",

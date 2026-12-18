@@ -56,10 +56,13 @@ jobs:
           CHROME: "/usr/bin/google-chrome"
           QS: "&res=0.75&aa=0&shadow=512"
           FPS: "24"
+          MAX_UPLOADS_PER_RUN: "2"
+          MAX_RUN_MINUTES: "36"
         run: |
           xvfb-run --auto-servernum python tools/run_scheduled_job.py
 
       - name: Commit and Push Updates Back to GitHub
+        if: always()
         run: |
           git config user.name "MicroDocs Automation Bot"
           git config user.email "bot@microdocs.media"

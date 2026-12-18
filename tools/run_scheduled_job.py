@@ -3,7 +3,7 @@ Ensures YouTube is always ahead scheduled for 2 days (rolling 48h buffer / 4 fut
 Creates the video project, renders it headlessly with Three.js WebGL & FFmpeg,
 and uploads & schedules it on YouTube using OAuth refresh token credentials.
 """
-import os, sys, json
+import os, sys, json, time
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -13,7 +13,7 @@ if hasattr(sys.stderr, 'reconfigure'):
     sys.stderr.reconfigure(encoding='utf-8', errors='replace')
 
 sys.path.insert(0, str(Path(__file__).parent))
-from youtube_upload import upload_video
+from youtube_upload import upload_video, get_authenticated_service
 from catalog import TOPICS
 from generate_topic_project import create_project_for_topic, render_project, CUSTOM_KIT_MAP
 
@@ -59,7 +59,37 @@ def get_next_slot(latest_str):
         next_dt += timedelta(days=1)
     return next_dt.strftime('%Y-%m-%dT%H:%M:%SZ')
 
+def fetch_channel_existing():
+    """Fetch recent titles and scheduled slots from YouTube to prevent duplicate uploads."""
+    titles, slots = {}, {}
+    try:
+        yt = get_authenticated_service()
+        ch = yt.channels().list(part="contentDetails", mine=True).execute()
+        items = ch.get("items", [])
+        if not items:
+            return titles, slots
+        upl = items[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        pl = yt.playlistItems().list(part="contentDetails", playlistId=upl, maxResults=50).execute()
+        vids = [x["contentDetails"]["videoId"] for x in pl.get("items", [])]
+        if not vids:
+            return titles, slots
+        det = yt.videos().list(part="snippet,status", id=",".join(vids)).execute()
+        for v in det.get("items", []):
+            vid = v["id"]
+            t = v.get("snippet", {}).get("title", "").strip().lower()
+            if t and t not in titles:
+                titles[t] = vid
+            pat = v.get("status", {}).get("publishAt")
+            if pat and pat not in slots:
+                slots[pat] = vid
+    except Exception as e:
+        print(f"Warning: could not fetch existing YouTube videos ({e})")
+    return titles, slots
+
+
 def main():
+    run_start_mono = time.monotonic()
+    max_run_minutes = float(os.environ.get("MAX_RUN_MINUTES", "36"))
     if not QUEUE_FILE.exists():
         print("No queue.json found. Creating new queue...")
         queue = []
@@ -76,8 +106,9 @@ def main():
     ]
     latest_slot = max((x["publish_at"] for x in future_scheduled), default=None)
 
-    # 1. Process up to MAX_UPLOADS_PER_RUN (default 6/day = YouTube API quota safe cap) "ready" bespoke items
-    max_per_run = int(os.environ.get("MAX_UPLOADS_PER_RUN", "6"))
+    # 1. Separate daily YouTube API quota cap (6/day) from per-run render cap (default 2/run to beat 55m GH timeout)
+    daily_upload_cap = int(os.environ.get("DAILY_UPLOAD_CAP", "6"))
+    max_per_run = int(os.environ.get("MAX_UPLOADS_PER_RUN", "2"))
 
     # Daily quota-window guard: YouTube API quota resets at 08:00 UTC (midnight PST).
     reset_today = now_utc.replace(hour=8, minute=0, second=0, microsecond=0)
@@ -86,17 +117,41 @@ def main():
         1 for x in queue
         if x.get("uploaded_at") and datetime.fromisoformat(x["uploaded_at"].replace("Z", "+00:00")) >= last_reset_utc
     )
-    remaining_today = max(0, max_per_run - uploaded_today)
-    print(f"Uploads since last 08:00 UTC reset ({last_reset_utc.strftime('%Y-%m-%d %H:%MZ')}): {uploaded_today}/{max_per_run}")
+    remaining_today = max(0, daily_upload_cap - uploaded_today)
+    print(f"Uploads since last 08:00 UTC reset ({last_reset_utc.strftime('%Y-%m-%d %H:%MZ')}): {uploaded_today}/{daily_upload_cap}")
     if remaining_today == 0:
-        print("Daily 6-video quota batch already completed for this quota day. Exiting cleanly.")
+        print("Daily quota batch already completed for this quota day. Exiting cleanly.")
         return
+
+    existing_titles, existing_slots = fetch_channel_existing()
+    print(f"Channel guard loaded {len(existing_titles)} unique titles and {len(existing_slots)} scheduled slots from YouTube.")
 
     ready_items = [x for x in queue if x.get("status") == "ready"]
     if ready_items:
         uploaded_count = 0
-        target_batch = ready_items[:remaining_today]
+        target_batch = ready_items[:min(remaining_today, max_per_run)]
         for ready_item in target_batch:
+            elapsed_min = (time.monotonic() - run_start_mono) / 60.0
+            if elapsed_min >= max_run_minutes:
+                print(f"\nSoft time budget reached ({elapsed_min:.1f}/{max_run_minutes:.1f}m); exiting cleanly so queue.json pushes before timeout.")
+                break
+
+            publish_at = ready_item.get("publish_at")
+            if not publish_at or datetime.fromisoformat(publish_at.replace("Z", "+00:00")) <= now_utc + timedelta(minutes=20):
+                publish_at = get_next_slot(latest_slot)
+
+            norm_title = ready_item["title"].strip().lower()
+            existing_vid = existing_titles.get(norm_title) or (existing_slots.get(publish_at) if publish_at else None)
+            if existing_vid:
+                print(f"\n[DUPLICATE GUARD] '{ready_item['title']}' / slot {publish_at} already on YouTube (https://youtu.be/{existing_vid}). Syncing queue.json and skipping upload.")
+                ready_item["status"] = "scheduled" if publish_at else "uploaded"
+                ready_item["publish_at"] = publish_at
+                ready_item["youtube_url"] = f"https://youtu.be/{existing_vid}"
+                latest_slot = max(latest_slot, publish_at) if latest_slot else publish_at
+                with open(QUEUE_FILE, "w", encoding="utf-8") as f:
+                    json.dump(queue, f, indent=2)
+                continue
+
             print(f"\n[{uploaded_count + 1}/{len(target_batch)}] Processing ready bespoke item: {ready_item['id']} ('{ready_item['title']}')")
             folder = Path(ready_item["folder"])
             video_path = Path(ready_item["video_file"])
@@ -110,10 +165,6 @@ def main():
                     thumb_file = create_thumbnail_for_project(folder, ready_item["id"], video_path)
                 except Exception as e:
                     print(f"Thumbnail generation warning: {e}")
-
-            publish_at = ready_item.get("publish_at")
-            if not publish_at or datetime.fromisoformat(publish_at.replace("Z", "+00:00")) <= now_utc + timedelta(minutes=20):
-                publish_at = get_next_slot(latest_slot)
 
             try:
                 video_id = upload_video(

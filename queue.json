@@ -1624,8 +1624,11 @@
       "Astronaut",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-24T14:00:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-24T14:00:00Z",
+    "uploaded_at": "2026-12-18T16:04:50.156979+00:00",
+    "youtube_url": "https://youtu.be/LgGrEco34nU",
+    "thumbnail": "videos/why-space-silent/thumbnail.jpg"
   },
   {
     "id": "drink-seawater-only",
@@ -1642,8 +1645,11 @@
       "Biology",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-25T14:00:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-25T14:00:00Z",
+    "uploaded_at": "2026-12-18T16:16:28.806391+00:00",
+    "youtube_url": "https://youtu.be/Vh-04HnKR9g",
+    "thumbnail": "videos/drink-seawater-only/thumbnail.jpg"
   },
   {
     "id": "ten-g-force-body",

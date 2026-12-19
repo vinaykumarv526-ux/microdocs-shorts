@@ -88,39 +88,22 @@ def main():
             }
         )
 
-    used_count = len(ordered_entries)
-    remaining_items = []
-    for ready_idx, item in enumerate(ready_items):
-        upload_day = 1 + (ready_idx // 6)
-        upload_utc = datetime(2026, 12, 14, 9, 19, tzinfo=timezone.utc) + timedelta(days=ready_idx // 6)
-        remaining_items.append(
-            {
-                "id": item["id"],
-                "title": item["title"],
-                "status": f"Ready (Dec {14 + (ready_idx // 6)})",
-                "url": f"Upload {upload_utc.strftime('%b %d')} 09:19 Z",
-                "kit": CUSTOM_KIT_MAP.get(item["id"], ("Custom", ""))[0],
-                "upload_utc": upload_utc,
-                "publish_utc": datetime.fromisoformat(item["publish_at"].replace("Z", "+00:00")) if item.get("publish_at") else None,
-            }
-        )
-    for t in upcoming_topics:
-        has_kit = t["id"] in CUSTOM_KIT_MAP
-        remaining_items.append(
-            {
-                "id": t["id"],
-                "title": t["title"],
-                "status": "Needs Bespoke Kit" if not has_kit else "Ready (Kit)",
-                "url": "Pending Kit + Render",
-                "kit": CUSTOM_KIT_MAP[t["id"]][0] if has_kit else "To Build",
-            }
-        )
-
-    for idx in range(used_count, len(slots_utc)):
-        entry = remaining_items[idx - used_count]
-        if not entry.get("publish_utc"):
-            entry["publish_utc"] = slots_utc[idx]
-        ordered_entries.append(entry)
+    for item in ready_items:
+        pub_dt = datetime.fromisoformat(item["publish_at"].replace("Z", "+00:00")) if item.get("publish_at") else None
+        if pub_dt:
+            fmt = " [LONG 16:9]" if item.get("format") == "long" else ""
+            ordered_entries.append(
+                {
+                    "id": item["id"],
+                    "title": item["title"] + fmt,
+                    "status": f"Ready (Offline)",
+                    "url": "Pre-render & Fill Slot",
+                    "kit": CUSTOM_KIT_MAP.get(item["id"], ("Deep Dive 3D", ""))[0],
+                    "publish_utc": pub_dt,
+                }
+            )
+    ordered_entries.sort(key=lambda e: e["publish_utc"])
+    total_weeks = max(1, (len(ordered_entries) + 6) // 7)
 
     # Build PDF
     doc = SimpleDocTemplate(
@@ -231,7 +214,7 @@ def main():
     col_widths = [9 * mm, 37 * mm, 34 * mm, 24 * mm, 39 * mm, 67 * mm, 29 * mm, 37 * mm]
     headers = ["#", "Publish Time (IST)", "Publish (UTC / EST)", "Upload Batch", "Topic ID", "Video Title", "Status", "YouTube URL / Pipeline"]
 
-    for week_idx in range(3):
+    for week_idx in range(total_weeks):
         start_i = week_idx * 7
         end_i = start_i + 7
         week_slice = ordered_entries[start_i:end_i]

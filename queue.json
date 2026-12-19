@@ -1914,5 +1914,480 @@
       "MicroDocs"
     ],
     "status": "paused"
+  },
+  {
+    "id": "stand-on-mars-no-helmet",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/stand-on-mars-no-helmet",
+    "video_file": "videos/stand-on-mars-no-helmet/renders/stand-on-mars-no-helmet.mp4",
+    "title": "What If You Took Your Helmet Off on Mars? \ud83d\udd34\ud83d\udca8 #Shorts",
+    "description": "What happens second-by-second if you breathe Mars's near-vacuum atmosphere?\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Mars",
+      "Space",
+      "HumanBody",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-29T12:01:00Z"
+  },
+  {
+    "id": "fall-into-jupiter",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/fall-into-jupiter",
+    "video_file": "videos/fall-into-jupiter/renders/fall-into-jupiter.mp4",
+    "title": "What Happens If You Fall Inside Jupiter? \ud83d\udfe0\u26a1 #Shorts",
+    "description": "Inside Jupiter's crushing ammonia storms, supersonic winds, and liquid metallic hydrogen core.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Jupiter",
+      "Space",
+      "Planets",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-30T16:25:00Z"
+  },
+  {
+    "id": "drink-six-liters-water",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/drink-six-liters-water",
+    "video_file": "videos/drink-six-liters-water/renders/drink-six-liters-water.mp4",
+    "title": "What Happens If You Drink 6 Liters of Water Fast? \ud83d\udca7\u26a0\ufe0f #Shorts",
+    "description": "Why drinking massive amounts of plain water in 1 hour triggers lethal brain swelling.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Water",
+      "HumanBody",
+      "Brain",
+      "Medical",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-31T17:15:00Z"
+  },
+  {
+    "id": "freezer-minus-40-body",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/freezer-minus-40-body",
+    "video_file": "videos/freezer-minus-40-body/renders/freezer-minus-40-body.mp4",
+    "title": "What -40\u00b0F Freezing Does Inside Your Body \ud83e\udd76\u2744\ufe0f #Shorts",
+    "description": "Inside frostbite, blood vessel constriction, and fatal hypothermia at minus 40 degrees.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Hypothermia",
+      "Cold",
+      "HumanBody",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-01T12:28:00Z"
+  },
+  {
+    "id": "hold-breath-until-blackout",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/hold-breath-until-blackout",
+    "video_file": "videos/hold-breath-until-blackout/renders/hold-breath-until-blackout.mp4",
+    "title": "What Happens If You Hold Your Breath Until You Pass Out? \ud83e\udec1\u23f3 #Shorts",
+    "description": "Why your brain forces you unconscious before suffocation\u2014and the underwater trap.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "BreathHold",
+      "Lungs",
+      "HumanBody",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-02T16:04:00Z"
+  },
+  {
+    "id": "swallow-button-battery",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/swallow-button-battery",
+    "video_file": "videos/swallow-button-battery/renders/swallow-button-battery.mp4",
+    "title": "Why Swallowing One Tiny Battery Melts Your Throat \ud83d\udd0b\u26a0\ufe0f #Shorts",
+    "description": "How a tiny coin battery triggers a rapid chemical burn inside the human esophagus.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Medical",
+      "HumanBody",
+      "Battery",
+      "Safety",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-03T16:07:00Z"
+  },
+  {
+    "id": "fly-into-sun-corona",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/fly-into-sun-corona",
+    "video_file": "videos/fly-into-sun-corona/renders/fly-into-sun-corona.mp4",
+    "title": "What Happens If You Fly Into the Sun? \u2600\ufe0f\ud83d\udd25 #Shorts",
+    "description": "Why the Sun's outer atmosphere is millions of degrees hotter than its glowing surface.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Sun",
+      "Space",
+      "Astronomy",
+      "Physics",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-04T15:22:00Z"
+  },
+  {
+    "id": "no-water-4-days",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/no-water-4-days",
+    "video_file": "videos/no-water-4-days/renders/no-water-4-days.mp4",
+    "title": "What Happens If You Drink Zero Water for 4 Days? \ud83c\udfdc\ufe0f\ud83e\ude78 #Shorts",
+    "description": "Hour-by-hour dehydration inside your blood, kidneys, and shrinking brain.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Dehydration",
+      "HumanBody",
+      "Survival",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-05T13:29:00Z"
+  },
+  {
+    "id": "struck-by-lightning",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/struck-by-lightning",
+    "video_file": "videos/struck-by-lightning/renders/struck-by-lightning.mp4",
+    "title": "What 300 Million Volt Lightning Does Inside You \u26a1\ud83e\ude7b #Shorts",
+    "description": "Inside the 2-millisecond electrical flash when lightning strikes a human body.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Lightning",
+      "Physics",
+      "HumanBody",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-06T16:06:00Z"
+  },
+  {
+    "id": "breathe-pure-oxygen",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/breathe-pure-oxygen",
+    "video_file": "videos/breathe-pure-oxygen/renders/breathe-pure-oxygen.mp4",
+    "title": "What Happens If You Only Breathe 100% Oxygen? \ud83e\udee7\u26a0\ufe0f #Shorts",
+    "description": "Why pure oxygen sounds healthy\u2014but quietly destroys your lungs and brain.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Oxygen",
+      "Lungs",
+      "HumanBody",
+      "Science",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-07T15:18:00Z"
+  },
+  {
+    "id": "stand-on-neutron-star",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/stand-on-neutron-star",
+    "video_file": "videos/stand-on-neutron-star/renders/stand-on-neutron-star.mp4",
+    "title": "What If You Approached a Neutron Star? \ud83c\udf1f\ud83d\udc80 #Shorts",
+    "description": "How 200 billion G gravity stretches your body into subatomic spaghetti.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "NeutronStar",
+      "Space",
+      "Physics",
+      "BlackHole",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-08T17:43:00Z"
+  },
+  {
+    "id": "eat-ghost-pepper-capsaicin",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/eat-ghost-pepper-capsaicin",
+    "video_file": "videos/eat-ghost-pepper-capsaicin/renders/eat-ghost-pepper-capsaicin.mp4",
+    "title": "What Ultra-Spicy Capsaicin Actually Does Inside Your Body \ud83c\udf36\ufe0f\ud83d\udd25 #Shorts",
+    "description": "Why spicy peppers don't burn tissue\u2014they hack your brain's literal fire receptors.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Spicy",
+      "Capsaicin",
+      "HumanBody",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-09T14:26:00Z"
+  },
+  {
+    "id": "falling-elevator-jump",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/falling-elevator-jump",
+    "video_file": "videos/falling-elevator-jump/renders/falling-elevator-jump.mp4",
+    "title": "Why Jumping Inside a Falling Elevator Won't Save You \ud83d\uded7\ud83d\udca5 #Shorts",
+    "description": "Exact physics of why jumping at the last millisecond fails\u2014and what actually helps.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Elevator",
+      "Physics",
+      "Survival",
+      "HumanBody",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-10T13:36:00Z"
+  },
+  {
+    "id": "liquid-nitrogen-touch",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/liquid-nitrogen-touch",
+    "video_file": "videos/liquid-nitrogen-touch/renders/liquid-nitrogen-touch.mp4",
+    "title": "What Touching Liquid Nitrogen Actually Does to Skin \ud83e\uddea\u2744\ufe0f #Shorts",
+    "description": "The Leidenfrost vapor cushion\u2014and why soaking for 3 seconds shatters tissue.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "LiquidNitrogen",
+      "Physics",
+      "Cold",
+      "Chemistry",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-11T16:18:00Z"
+  },
+  {
+    "id": "space-dust-45000mph",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/space-dust-45000mph",
+    "video_file": "videos/space-dust-45000mph/renders/space-dust-45000mph.mp4",
+    "title": "What Happens If Space Dust Hits You at 45,000 MPH \u2604\ufe0f\ud83d\udca5 #Shorts",
+    "description": "Why a paint fleck in orbit packs the punch of a cannonball against a spacesuit.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Space",
+      "Physics",
+      "Astronaut",
+      "Orbit",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-12T17:28:00Z"
+  },
+  {
+    "id": "anesthesia-brain-shutdown",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/anesthesia-brain-shutdown",
+    "video_file": "videos/anesthesia-brain-shutdown/renders/anesthesia-brain-shutdown.mp4",
+    "title": "What Anesthesia Actually Does Inside Your Brain \ud83e\udde0\ud83d\udc89 #Shorts",
+    "description": "You aren't asleep under general anesthesia\u2014your brain regions stop talking.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Anesthesia",
+      "Brain",
+      "Medical",
+      "HumanBody",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-13T14:30:00Z"
+  },
+  {
+    "id": "nuclear-blast-close",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/nuclear-blast-close",
+    "video_file": "videos/nuclear-blast-close/renders/nuclear-blast-close.mp4",
+    "title": "What Happens 1 Mile From a Nuclear Blast? \u2622\ufe0f\ud83d\udca5 #Shorts",
+    "description": "Light flash, thermal pulse, and shockwave speed in the first 5 seconds.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Nuclear",
+      "Physics",
+      "Explosion",
+      "Science",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-14T14:01:00Z"
+  },
+  {
+    "id": "titan-moon-landing",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/titan-moon-landing",
+    "video_file": "videos/titan-moon-landing/renders/titan-moon-landing.mp4",
+    "title": "What If You Stood on Saturn's Moon Titan? \ud83d\udfe1\ud83e\uddca #Shorts",
+    "description": "Why you could flap fake wings and fly\u2014if the -290\u00b0F methane rain didn't freeze you.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Titan",
+      "Saturn",
+      "Space",
+      "Astronomy",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-15T12:28:00Z"
+  },
+  {
+    "id": "inside-300mph-tornado",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/inside-300mph-tornado",
+    "video_file": "videos/inside-300mph-tornado/renders/inside-300mph-tornado.mp4",
+    "title": "What Happens If You Get Sucked Into a Tornado? \ud83c\udf2a\ufe0f\u26a0\ufe0f #Shorts",
+    "description": "Inside an EF5 funnel: 300 MPH winds, flying wood shrapnel, and lung dust choke.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Tornado",
+      "Weather",
+      "Physics",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-16T13:12:00Z"
+  },
+  {
+    "id": "submarine-implosion-depth",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/submarine-implosion-depth",
+    "video_file": "videos/submarine-implosion-depth/renders/submarine-implosion-depth.mp4",
+    "title": "What Happens When a Submarine Implodes? \ud83d\udea2\ud83d\udca5 #Shorts",
+    "description": "Why deep-ocean hull failure kills faster than your brain can even fire a nerve signal.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Submarine",
+      "Ocean",
+      "Physics",
+      "Implosion",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-17T13:22:00Z"
+  },
+  {
+    "id": "never-blink-24-hours",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/never-blink-24-hours",
+    "video_file": "videos/never-blink-24-hours/renders/never-blink-24-hours.mp4",
+    "title": "What Happens If You Force Yourself Not to Blink? \ud83d\udc41\ufe0f\u23f3 #Shorts",
+    "description": "Inside your drying cornea as tear film evaporates and blurry micro-scratches form.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Eyes",
+      "HumanBody",
+      "Biology",
+      "Curiosity",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-18T17:16:00Z"
+  },
+  {
+    "id": "long-survive-solar-system",
+    "style": "deep-dive-long",
+    "format": "long",
+    "folder": "videos/long-survive-solar-system",
+    "video_file": "videos/long-survive-solar-system/renders/long-survive-solar-system.mp4",
+    "title": "Can a Human Survive 1 Second on Every Planet? | 3D Deep Dive",
+    "description": "Full 3D anatomical tour of what Venus, Mars, Jupiter, Uranus, and Titan do to your body.\n\nChapters:\n0:00 Mercury Extremes\n0:32 Venus Hell\n1:04 Mars Vacuum\n1:36 Gas & Ice Giants\n\nSubscribe to @MicroDocsOfficial for full 3D Deep Dive science documentaries!\n\n#Science #MicroDocs #3DAnimation #DeepDive #HumanBody",
+    "tags": [
+      "Space",
+      "SolarSystem",
+      "HumanBody",
+      "Science",
+      "3DAnimation",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2026-12-23T17:12:00Z"
+  },
+  {
+    "id": "long-human-body-limits",
+    "style": "deep-dive-long",
+    "format": "long",
+    "folder": "videos/long-human-body-limits",
+    "video_file": "videos/long-human-body-limits/renders/long-human-body-limits.mp4",
+    "title": "The Exact Breaking Point of Every Human Organ | 3D Deep Dive",
+    "description": "How much G-force, dehydration, sleeplessness, starvation, and pressure the human body can actually take.\n\nChapters:\n0:00 Oxygen Limit\n0:32 Water Limit\n1:04 Sleep & Food\n1:36 Pressure & G-Force\n\nSubscribe to @MicroDocsOfficial for full 3D Deep Dive science documentaries!\n\n#Science #MicroDocs #3DAnimation #DeepDive #HumanBody",
+    "tags": [
+      "HumanBody",
+      "Survival",
+      "Anatomy",
+      "Medical",
+      "Science",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-02T20:14:00Z"
+  },
+  {
+    "id": "long-deadly-venoms-inside-body",
+    "style": "deep-dive-long",
+    "format": "long",
+    "folder": "videos/long-deadly-venoms-inside-body",
+    "video_file": "videos/long-deadly-venoms-inside-body/renders/long-deadly-venoms-inside-body.mp4",
+    "title": "What the World's Deadliest Venoms Do Inside Your Organs | 3D Deep Dive",
+    "description": "3D anatomical breakdown of hemotoxins, neurotoxins, box jellyfish, and cone snail venom.\n\nChapters:\n0:00 Blood Clot Toxins\n0:32 Nerve Blockers\n1:04 Ocean Stingers\n1:36 How Antivenom Saves\n\nSubscribe to @MicroDocsOfficial for full 3D Deep Dive science documentaries!\n\n#Science #MicroDocs #3DAnimation #DeepDive #HumanBody",
+    "tags": [
+      "Venom",
+      "Biology",
+      "HumanBody",
+      "Toxins",
+      "Medical",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-10T18:08:00Z"
+  },
+  {
+    "id": "long-deepest-ocean-to-space",
+    "style": "deep-dive-long",
+    "format": "long",
+    "folder": "videos/long-deepest-ocean-to-space",
+    "video_file": "videos/long-deepest-ocean-to-space/renders/long-deepest-ocean-to-space.mp4",
+    "title": "36,000 Feet Underwater vs Open Space: Extreme Pressure Physics | 3D",
+    "description": "Comparing crushing abyssal ocean pressure against total vacuum inside the human body.\n\nChapters:\n0:00 Baseline 14.7 PSI\n0:32 Crushing Deep Ocean\n1:04 Explosive Space Vacuum\n1:36 How Suits Protect\n\nSubscribe to @MicroDocsOfficial for full 3D Deep Dive science documentaries!\n\n#Science #MicroDocs #3DAnimation #DeepDive #HumanBody",
+    "tags": [
+      "Ocean",
+      "Space",
+      "Physics",
+      "HumanBody",
+      "MarianaTrench",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-16T18:18:00Z"
   }
 ]

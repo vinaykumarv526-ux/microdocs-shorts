@@ -28,5 +28,7 @@ videos/**/review/
 .DS_Store
 Thumbs.db
 
+.autopilot.lock
+autopilot.log
 lemo-opuscar/
 

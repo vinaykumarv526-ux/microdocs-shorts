@@ -1,0 +1,55 @@
+{
+ "duration": 33.089,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Step onto Mars without a helmet, and your first breath steals all your oxygen.",
+   "start": 0.25,
+   "end": 3.978
+  },
+  {
+   "i": 1,
+   "text": "Mars has less than one percent of Earth's air pressure, mostly freezing carbon dioxide.",
+   "start": 4.138,
+   "end": 8.291
+  },
+  {
+   "i": 2,
+   "text": "Air blasts violently out of your chest, collapsing your alveoli within seconds.",
+   "start": 8.451,
+   "end": 12.473
+  },
+  {
+   "i": 3,
+   "text": "At that low pressure, saliva on your tongue and lung moisture begin boiling.",
+   "start": 12.633,
+   "end": 16.263
+  },
+  {
+   "i": 4,
+   "text": "Water vapor swells your soft tissues rapidly while blood oxygen dives toward zero.",
+   "start": 16.423,
+   "end": 20.646
+  },
+  {
+   "i": 5,
+   "text": "Within fifteen seconds, your starved brain shuts down into total blackout.",
+   "start": 20.806,
+   "end": 24.652
+  },
+  {
+   "i": 6,
+   "text": "Minus eighty degree cold freezes your skin slowly over several minutes afterward.",
+   "start": 24.812,
+   "end": 28.634
+  },
+  {
+   "i": 7,
+   "text": "Mars kills by silent suffocation long before the cold ever freezes you.",
+   "start": 28.794,
+   "end": 32.389
+  }
+ ]
+}

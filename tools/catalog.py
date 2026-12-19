@@ -12,11 +12,12 @@ if str(tools_dir) not in sys.path:
 
 from topics_100 import TOPICS as _BASE_TOPICS
 from deep_dive_10 import DEEP_DIVE_10
+from monthly_topics_30 import MONTHLY_SHORTS_30, MONTHLY_LONGS_4
 
-_DD10_MAP = {t["id"]: t for t in DEEP_DIVE_10}
-TOPICS = [_DD10_MAP.get(t["id"], t) for t in _BASE_TOPICS]
+_OVERRIDES = {t["id"]: t for t in (DEEP_DIVE_10 + MONTHLY_SHORTS_30 + MONTHLY_LONGS_4)}
+TOPICS = [_OVERRIDES.get(t["id"], t) for t in _BASE_TOPICS]
 _BASE_IDS = {t["id"] for t in _BASE_TOPICS}
-TOPICS.extend(t for t in DEEP_DIVE_10 if t["id"] not in _BASE_IDS)
+TOPICS.extend(t for t in (DEEP_DIVE_10 + MONTHLY_SHORTS_30 + MONTHLY_LONGS_4) if t["id"] not in _BASE_IDS)
 
 if __name__ == "__main__":
     print(f"Catalog contains {len(TOPICS)} verified topics from the 100 curiosity hooks PDF.")

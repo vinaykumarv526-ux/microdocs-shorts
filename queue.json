@@ -2395,5 +2395,100 @@
     ],
     "status": "ready",
     "publish_at": "2027-01-16T18:18:00Z"
+  },
+  {
+    "id": "crack-neck-risk",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/crack-neck-risk",
+    "video_file": "videos/crack-neck-risk/renders/crack-neck-risk.mp4",
+    "title": "What Actually Happens When You Crack Your Neck? \ud83e\uddb4\u26a0\ufe0f #Shorts",
+    "description": "Tiny nitrogen gas pops\u2014and the rare artery tear doctors warn against.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "NeckCrack",
+      "HumanBody",
+      "Anatomy",
+      "Medical",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-19T17:43:00Z"
+  },
+  {
+    "id": "triple-gravity-earth",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/triple-gravity-earth",
+    "video_file": "videos/triple-gravity-earth/renders/triple-gravity-earth.mp4",
+    "title": "What If Earth's Gravity Tripled for 60 Seconds? \ud83c\udf0d\u2b07\ufe0f #Shorts",
+    "description": "Inside your collapsing blood flow, ribcage strain, and 500-pound legs at 3G.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Gravity",
+      "Earth",
+      "HumanBody",
+      "Physics",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-20T16:41:00Z"
+  },
+  {
+    "id": "upside-down-24-hours",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/upside-down-24-hours",
+    "video_file": "videos/upside-down-24-hours/renders/upside-down-24-hours.mp4",
+    "title": "Why Hanging Upside Down Can Kill You in Hours \ud83d\ude43\ud83e\ude78 #Shorts",
+    "description": "How human blood circulation and heavy organs fail when inverted too long.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "HumanBody",
+      "Survival",
+      "Circulation",
+      "Anatomy",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-21T16:12:00Z"
+  },
+  {
+    "id": "loud-jet-tears-eardrum",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/loud-jet-tears-eardrum",
+    "video_file": "videos/loud-jet-tears-eardrum/renders/loud-jet-tears-eardrum.mp4",
+    "title": "What 150 Decibel Sound Waves Do Inside Your Ear \ud83d\udd0a\ud83e\ude78 #Shorts",
+    "description": "How extreme acoustic pressure waves shred microscopic inner-ear hair cells forever.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Sound",
+      "Ear",
+      "HumanBody",
+      "Physics",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-22T12:57:00Z"
+  },
+  {
+    "id": "venom-inside-bloodstream",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/venom-inside-bloodstream",
+    "video_file": "videos/venom-inside-bloodstream/renders/venom-inside-bloodstream.mp4",
+    "title": "What Snake Venom Actually Does Inside Your Blood \ud83d\udc0d\ud83e\ude78 #Shorts",
+    "description": "Watching hemotoxins turn liquid blood into solid jelly\u2014and neurotoxins block nerves.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Venom",
+      "Snake",
+      "HumanBody",
+      "Biology",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-23T15:52:00Z"
   }
 ]

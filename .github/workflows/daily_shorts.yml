@@ -59,6 +59,7 @@ jobs:
           MAX_UPLOADS_PER_RUN: "2"
           MAX_RUN_MINUTES: "36"
         run: |
+          python tools/reach_observer.py || echo "Reach observer notice"
           xvfb-run --auto-servernum python tools/run_scheduled_job.py
 
       - name: Commit and Push Updates Back to GitHub
@@ -66,7 +67,8 @@ jobs:
         run: |
           git config user.name "MicroDocs Automation Bot"
           git config user.email "bot@microdocs.media"
-          git add queue.json videos/ template_deep_dive/ tools/
+          git add queue.json videos/ template_deep_dive/ tools/ strategy_state.json
+          [ -f reach_report.md ] && git add reach_report.md || true
           git commit -m "Auto-generated & scheduled next 3D short on YouTube [skip ci]" || echo "No changes to commit"
           git pull --rebase origin main
           git push origin main

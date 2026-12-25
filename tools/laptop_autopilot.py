@@ -339,7 +339,7 @@ def schedule_available_slots(allow_auth_prompt: bool = True, max_uploads: int = 
             x for x in q
             if x.get("status") == "ready" and (ROOT / x["video_file"]).exists()
         ],
-        key=lambda x: x.get("publish_at") or "9999",
+        key=lambda x: (1 if x.get("format") == "long" else 0, x.get("publish_at") or "9999"),
     )
     if not ready_rendered:
         print("[Scheduler] No pre-rendered MP4s awaiting upload right now.")
@@ -427,6 +427,7 @@ def main():
         return
     try:
         os.chdir(ROOT)
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], cwd=str(ROOT), check=False)
         ensure_monthly_queue()
         if args.plan_only:
             return

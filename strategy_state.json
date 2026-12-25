@@ -1,0 +1,41 @@
+{
+  "active_method": "HUMAN_BODY_DEEP_DIVE",
+  "method_rotation": [
+    "HUMAN_BODY_DEEP_DIVE",
+    "TALL_TALE_CURIOSITY",
+    "ARCHITECTURAL_XRAY_SHOCK"
+  ],
+  "method_styles": {
+    "HUMAN_BODY_DEEP_DIVE": "deep-dive",
+    "TALL_TALE_CURIOSITY": "tall-tale",
+    "ARCHITECTURAL_XRAY_SHOCK": "inside-out-architectural"
+  },
+  "method_started_utc": "2026-12-25T03:50:00Z",
+  "generation": 2,
+  "thresholds": {
+    "min_evaluated_videos": 4,
+    "min_age_hours": 24,
+    "min_interval_hours": 72,
+    "keep_min_avg_views": 200,
+    "keep_min_max_views": 600,
+    "keep_min_sub_gain": 2
+  },
+  "last_observation_utc": "2026-12-25T03:50:00Z",
+  "last_channel_snapshot": {
+    "views": 27946,
+    "subscribers": 22,
+    "videos": 78
+  },
+  "history": [
+    {
+      "observed_utc": "2026-12-25T03:50:00Z",
+      "evaluated_method": "MIXED_INSIDE_OUT_DEFAULT",
+      "decision": "SWITCH_METHOD",
+      "next_method": "HUMAN_BODY_DEEP_DIVE",
+      "evaluated_count": 78,
+      "avg_views": 358.3,
+      "max_views": 1534,
+      "reason": "Analytics showed inside-out tech explainers averaged 169 views (0-3 views recently) while Human Body & Survival deep-dive Shorts hit 977-1,534 views. Prioritizing HUMAN_BODY_DEEP_DIVE + rotating only top styles (deep-dive, tall-tale, inside-out-architectural)."
+    }
+  ]
+}

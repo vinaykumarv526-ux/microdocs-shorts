@@ -18,12 +18,51 @@ from catalog import TOPICS
 from generate_topic_project import create_project_for_topic, render_project, CUSTOM_KIT_MAP
 
 QUEUE_FILE = Path("queue.json")
+STATE_FILE = Path("strategy_state.json")
 MIN_FUTURE_BUFFER = 7  # 7 slots = 7 full days ahead (1 peak Short per day)
 
-# Flagship Style: Inside Out / Deep Dive
+# Flagship Top-Performing Styles (tall-tale 1,035 | inside-out-architectural 553 avg | deep-dive 287 avg)
 STYLE_ROTATION = [
-    "inside-out",
+    "deep-dive",
+    "tall-tale",
+    "inside-out-architectural",
 ]
+
+# High-performing human-body & extreme-survival priority IDs
+PRIORITY_BODY_SURVIVAL_IDS = [
+    "swallow-button-battery",
+    "drink-six-liters-water",
+    "eat-ghost-pepper-capsaicin",
+    "crack-neck-risk",
+    "venom-inside-bloodstream",
+    "struck-by-lightning",
+    "anesthesia-brain-shutdown",
+    "loud-jet-tears-eardrum",
+    "hold-breath-until-blackout",
+    "upside-down-24-hours",
+    "no-water-4-days",
+    "never-blink-24-hours",
+    "liquid-nitrogen-touch",
+    "freezer-minus-40-body",
+    "breathe-pure-oxygen",
+    "falling-elevator-jump",
+    "triple-gravity-earth",
+    "inside-300mph-tornado",
+    "nuclear-blast-close",
+    "submarine-implosion-depth",
+]
+
+def _get_active_style_rotation():
+    if STATE_FILE.exists():
+        try:
+            st = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+            m = st.get("active_method")
+            pref = st.get("method_styles", {}).get(m)
+            if pref:
+                return [pref] + [s for s in STYLE_ROTATION if s != pref]
+        except Exception:
+            pass
+    return STYLE_ROTATION
 
 # 1 peak global daily slot: 14:00 UTC (07:30 PM IST / 09:00 AM EST / 02:00 PM GMT)
 # Gives every Short an uncontested 24-hour Shorts Shelf test window without self-competition.
@@ -126,7 +165,13 @@ def main():
     existing_titles, existing_slots = fetch_channel_existing()
     print(f"Channel guard loaded {len(existing_titles)} unique titles and {len(existing_slots)} scheduled slots from YouTube.")
 
-    ready_items = [x for x in queue if x.get("status") == "ready"]
+    def _ready_priority_key(x):
+        is_long = 1 if (x.get("format") == "long" or x.get("style") == "deep-dive-long") else 0
+        tid = x.get("id", "")
+        prio = PRIORITY_BODY_SURVIVAL_IDS.index(tid) if tid in PRIORITY_BODY_SURVIVAL_IDS else 999
+        return (is_long, prio, x.get("publish_at") or "9999")
+
+    ready_items = sorted([x for x in queue if x.get("status") == "ready"], key=_ready_priority_key)
     if ready_items:
         uploaded_count = 0
         target_batch = ready_items[:min(remaining_today, max_per_run)]
@@ -218,9 +263,10 @@ def main():
 
     if len(future_scheduled) < MIN_FUTURE_BUFFER:
         target_slot = get_next_slot(latest_slot)
+        active_rotation = _get_active_style_rotation()
         retry_count = 0
         for next_topic in available_topics:
-            assigned_style = next_topic.get("style", STYLE_ROTATION[len(queue) % len(STYLE_ROTATION)])
+            assigned_style = next_topic.get("style", active_rotation[len(queue) % len(active_rotation)])
             print(f"\n==========================================")
             print(f"AUTONOMOUS GENERATION INITIATED ON GIT SERVER")
             print(f"Topic: {next_topic['title']} (ID: {next_topic['id']})")

@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Fall Inside Jupiter? \ud83d\udfe0\u26a1",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Try standing on Jupiter, and you will fall straight through with zero solid ground.",
+      "caps": "No solid *ground | you fall *FOREVER"
+    },
+    {
+      "text": "At first, you plunge past freezing ammonia clouds at four hundred miles an hour.",
+      "caps": "*400 MPH winds | toxic *AMMONIA fog"
+    },
+    {
+      "text": "Two point five times Earth's gravity rips you down into blinding hurricane lightning.",
+      "caps": "*2.5x gravity | inside mega *LIGHTNING"
+    },
+    {
+      "text": "Deeper down, thick gas slams your chest harder than the deepest ocean trench.",
+      "caps": "Gas crushes *harder | than the *OCEAN"
+    },
+    {
+      "text": "Your ribs snap while temperatures climb past several thousand degrees Fahrenheit.",
+      "caps": "*Thousands of degrees | ribs *SNAP inward"
+    },
+    {
+      "text": "Eventually, crushing pressure squeezes hydrogen gas into glowing liquid metal.",
+      "caps": "Hydrogen turns *into | liquid *METAL"
+    },
+    {
+      "text": "There is nowhere to land\u2014every atom of your body vaporizes inside the storm.",
+      "caps": "Your *atoms vanish | inside the *STORM"
+    },
+    {
+      "text": "Falling into Jupiter means being crushed and melted inside an endless sky.",
+      "caps": "Crushed inside an *endless | planetary *STORM",
+      "gap": 0.22
+    }
+  ]
+}

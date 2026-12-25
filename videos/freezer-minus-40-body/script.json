@@ -1,0 +1,44 @@
+{
+  "title": "What -40\u00b0F Freezing Does Inside Your Body \ud83e\udd76\u2744\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Step into minus forty degree cold unprotected, and your body enters emergency lockdown.",
+      "caps": "At *-40\u00b0F cold | emergency *LOCKDOWN"
+    },
+    {
+      "text": "Blood vessels in your fingers and nose slam shut to protect your warm core.",
+      "caps": "Vessels *clamp shut | fingers lose *BLOOD"
+    },
+    {
+      "text": "Exposed skin freezes in under ten minutes as sharp ice crystals pierce cells.",
+      "caps": "*Ice crystals stab | living *SKIN cells"
+    },
+    {
+      "text": "Violent muscle shivering burns energy wildly, trying to spark internal heat.",
+      "caps": "Muscles *shiver | burning *ENERGY"
+    },
+    {
+      "text": "Once core heat drops below ninety degrees, shivering stops and confusion hits.",
+      "caps": "Below *90\u00b0F core | brain *CONFUSION"
+    },
+    {
+      "text": "Slow, freezing blood thickens like syrup as electrical heartbeats stumble unevenly.",
+      "caps": "Blood *thickens | heartbeats *STUMBLE"
+    },
+    {
+      "text": "Ironically, numb brains feel strangely warm right before fatal heart arrest.",
+      "caps": "Lethal *warmth trick | before *ARREST"
+    },
+    {
+      "text": "Extreme cold shuts down your body from your fingertips straight to your heart.",
+      "caps": "Cold *shuts down | core *ORGAN flow",
+      "gap": 0.22
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+ "duration": 34.18,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Standing one mile from a nuclear detonation breaks physics across four waves.",
+   "start": 0.25,
+   "end": 4.13
+  },
+  {
+   "i": 1,
+   "text": "In ten milliseconds, X-rays heat surrounding air past ten million degrees.",
+   "start": 4.29,
+   "end": 8.283
+  },
+  {
+   "i": 2,
+   "text": "That blinding white flash moves at light speed, burning retinas instantly.",
+   "start": 8.443,
+   "end": 12.071
+  },
+  {
+   "i": 3,
+   "text": "Next comes pure thermal radiation\u2014igniting clothes and scorching skin in one second.",
+   "start": 12.231,
+   "end": 16.746
+  },
+  {
+   "i": 4,
+   "text": "Four seconds later, a silent wall of compressed air arrives faster than sound.",
+   "start": 16.906,
+   "end": 20.691
+  },
+  {
+   "i": 5,
+   "text": "Overpressure slams chest walls inward, collapsing lungs and shattering nearby glass.",
+   "start": 20.851,
+   "end": 25.332
+  },
+  {
+   "i": 6,
+   "text": "Invisible gamma rays pierce straight through concrete, shredding dividing bone marrow.",
+   "start": 25.492,
+   "end": 29.564
+  },
+  {
+   "i": 7,
+   "text": "In five seconds, light, heat, and pressure arrive one after another.",
+   "start": 29.724,
+   "end": 33.48
+  }
+ ]
+}

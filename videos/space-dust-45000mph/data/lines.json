@@ -1,0 +1,55 @@
+{
+ "duration": 33.149,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A tiny speck of paint floating in orbit moves faster than any rifle bullet.",
+   "start": 0.25,
+   "end": 3.854
+  },
+  {
+   "i": 1,
+   "text": "At forty-five thousand miles an hour, kinetic energy spikes to terrifying levels.",
+   "start": 4.014,
+   "end": 8.292
+  },
+  {
+   "i": 2,
+   "text": "Even one millimeter wide, it carries the explosive punch of a bowling ball.",
+   "start": 8.452,
+   "end": 12.112
+  },
+  {
+   "i": 3,
+   "text": "On impact, metal doesn't bend\u2014both target and grain flash instantly to plasma.",
+   "start": 12.272,
+   "end": 16.694
+  },
+  {
+   "i": 4,
+   "text": "Against an astronaut's suit, it punches a clean glowing crater straight through.",
+   "start": 16.854,
+   "end": 20.453
+  },
+  {
+   "i": 5,
+   "text": "Shockwaves rattle ribs while pressurized oxygen screams outward into vacuum.",
+   "start": 20.613,
+   "end": 24.538
+  },
+  {
+   "i": 6,
+   "text": "That is why space stations wrap armored shields around every vital crew module.",
+   "start": 24.698,
+   "end": 28.545
+  },
+  {
+   "i": 7,
+   "text": "In deep orbit, even microscopic dust hits like hypervelocity artillery.",
+   "start": 28.705,
+   "end": 32.449
+  }
+ ]
+}

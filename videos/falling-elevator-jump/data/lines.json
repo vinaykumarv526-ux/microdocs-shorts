@@ -1,0 +1,55 @@
+{
+ "duration": 32.469,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "If an elevator falls fifty miles an hour, jumping last second seems genius.",
+   "start": 0.25,
+   "end": 4.309
+  },
+  {
+   "i": 1,
+   "text": "Here is why physics destroys that trick in less than one second.",
+   "start": 4.469,
+   "end": 7.342
+  },
+  {
+   "i": 2,
+   "text": "Even an Olympic vertical jump pushes you upward at barely seven miles hourly.",
+   "start": 7.502,
+   "end": 11.15
+  },
+  {
+   "i": 3,
+   "text": "So instead of fifty, your body slams into steel floor at forty-three.",
+   "start": 11.31,
+   "end": 14.966
+  },
+  {
+   "i": 4,
+   "text": "Worse, you can't see the bottom\u2014jumping early slams your skull into ceiling.",
+   "start": 15.126,
+   "end": 19.015
+  },
+  {
+   "i": 5,
+   "text": "Standing upright concentrates lethal force straight through ankles, knees, and spine.",
+   "start": 19.175,
+   "end": 23.539
+  },
+  {
+   "i": 6,
+   "text": "Instead, lying flat on your back spreads deceleration force across wide ribs.",
+   "start": 23.699,
+   "end": 27.833
+  },
+  {
+   "i": 7,
+   "text": "Luckily, modern elevators clamp eight safety brakes the instant tension drops.",
+   "start": 27.993,
+   "end": 31.769
+  }
+ ]
+}

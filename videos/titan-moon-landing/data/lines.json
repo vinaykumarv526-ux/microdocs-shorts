@@ -1,0 +1,55 @@
+{
+ "duration": 31.858,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Saturn's giant moon Titan is the strangest world with real rain and lakes.",
+   "start": 0.25,
+   "end": 3.874
+  },
+  {
+   "i": 1,
+   "text": "Unlike vacuum Mars, its orange nitrogen air is fifty percent thicker than Earth's.",
+   "start": 4.034,
+   "end": 8.205
+  },
+  {
+   "i": 2,
+   "text": "Without pressure suits, your blood wouldn't boil\u2014though there is zero oxygen.",
+   "start": 8.365,
+   "end": 12.174
+  },
+  {
+   "i": 3,
+   "text": "Even crazier, gravity sits at only fourteen percent of Earth's pull.",
+   "start": 12.334,
+   "end": 15.744
+  },
+  {
+   "i": 4,
+   "text": "Combined with thick air, strapping on small wings lets humans literally fly!",
+   "start": 15.904,
+   "end": 19.85
+  },
+  {
+   "i": 5,
+   "text": "Just don't touch the lakes\u2014they are pools of minus two ninety liquid methane.",
+   "start": 20.01,
+   "end": 23.818
+  },
+  {
+   "i": 6,
+   "text": "And the solid rocks beneath your boots are frozen water ice hard as granite.",
+   "start": 23.978,
+   "end": 27.396
+  },
+  {
+   "i": 7,
+   "text": "Titan lets you fly like a bird\u2014while freezing inside gasoline rain.",
+   "start": 27.556,
+   "end": 31.159
+  }
+ ]
+}

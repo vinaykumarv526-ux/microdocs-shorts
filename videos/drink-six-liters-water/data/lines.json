@@ -1,0 +1,55 @@
+{
+ "duration": 32.531,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Water keeps you alive, yet drinking six liters in one hour can kill you.",
+   "start": 0.25,
+   "end": 4.023
+  },
+  {
+   "i": 1,
+   "text": "Healthy kidneys can only flush out about zero point eight liters every hour.",
+   "start": 4.183,
+   "end": 7.785
+  },
+  {
+   "i": 2,
+   "text": "Excess plain water floods your bloodstream and dangerously dilutes vital blood sodium.",
+   "start": 7.945,
+   "end": 11.926
+  },
+  {
+   "i": 3,
+   "text": "Through osmosis, water rushes inside your cells faster than walls can stretch.",
+   "start": 12.086,
+   "end": 16.135
+  },
+  {
+   "i": 4,
+   "text": "Red blood cells bloat outward while nerve signals start misfiring everywhere.",
+   "start": 16.295,
+   "end": 20.024
+  },
+  {
+   "i": 5,
+   "text": "Worst of all, your thirsty brain swells tightly against rigid solid bone.",
+   "start": 20.184,
+   "end": 23.953
+  },
+  {
+   "i": 6,
+   "text": "Rising skull pressure crushes blood flow, causing seizures and coma rapidly.",
+   "start": 24.113,
+   "end": 28.194
+  },
+  {
+   "i": 7,
+   "text": "Even pure water turns toxic when you drown your body's sodium balance.",
+   "start": 28.354,
+   "end": 31.831
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "duration": 32.511,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Try standing on Jupiter, and you will fall straight through with zero solid ground.",
+   "start": 0.25,
+   "end": 4.041
+  },
+  {
+   "i": 1,
+   "text": "At first, you plunge past freezing ammonia clouds at four hundred miles an hour.",
+   "start": 4.201,
+   "end": 8.22
+  },
+  {
+   "i": 2,
+   "text": "Two point five times Earth's gravity rips you down into blinding hurricane lightning.",
+   "start": 8.38,
+   "end": 12.27
+  },
+  {
+   "i": 3,
+   "text": "Deeper down, thick gas slams your chest harder than the deepest ocean trench.",
+   "start": 12.43,
+   "end": 16.093
+  },
+  {
+   "i": 4,
+   "text": "Your ribs snap while temperatures climb past several thousand degrees Fahrenheit.",
+   "start": 16.253,
+   "end": 19.991
+  },
+  {
+   "i": 5,
+   "text": "Eventually, crushing pressure squeezes hydrogen gas into glowing liquid metal.",
+   "start": 20.151,
+   "end": 23.982
+  },
+  {
+   "i": 6,
+   "text": "There is nowhere to land\u2014every atom of your body vaporizes inside the storm.",
+   "start": 24.142,
+   "end": 28.053
+  },
+  {
+   "i": 7,
+   "text": "Falling into Jupiter means being crushed and melted inside an endless sky.",
+   "start": 28.213,
+   "end": 31.811
+  }
+ ]
+}

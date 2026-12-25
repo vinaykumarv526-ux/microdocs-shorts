@@ -1,0 +1,84 @@
+{
+  "title": "What the World's Deadliest Venoms Do Inside Your Organs | 3D Deep Dive",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.18,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Across millions of years, predators evolved toxic proteins targeting human organs with surgical precision.",
+      "caps": "Venom *targets | exact *ORGANS"
+    },
+    {
+      "text": "Watch what happens inside the bloodstream seconds after a Russell's viper sinks sharp fangs deep.",
+      "caps": "*Viper fangs | inject *HEMOTXINS"
+    },
+    {
+      "text": "Its hemotoxic enzymes hijack your natural clotting cascade\u2014turning liquid blood into solid jelly.",
+      "caps": "Blood *clumps | into thick *JELLY"
+    },
+    {
+      "text": "Thick clots jam narrow lung capillaries while eating away every reserve platelet inside vessels.",
+      "caps": "Clots *jam | lung *CAPILLARIES"
+    },
+    {
+      "text": "Moments later, blood can't clot anywhere\u2014rupturing delicate vessel walls from head to toe.",
+      "caps": "Vessel *walls | bleed *INTERNALLY"
+    },
+    {
+      "text": "Other snakes take the opposite route\u2014cobra neurotoxins ignore blood and hunt nerve junctions.",
+      "caps": "*Cobra toxin | hunts *NERVES"
+    },
+    {
+      "text": "Venom molecules wedge tightly into muscle receptor locks, jamming electrical brain messages.",
+      "caps": "Blocks *signal | locks *SHUT"
+    },
+    {
+      "text": "Eyelids droop first, speech slurs next, and finally chest diaphragm muscles lock frozen.",
+      "caps": "Lungs *freeze | diaphragm *STOPS"
+    },
+    {
+      "text": "Underneath ocean waves, the tiny blue-ringed octopus delivers tetrodotoxin without sharp fangs.",
+      "caps": "Tetrodotoxin *blocks | sodium *GATES"
+    },
+    {
+      "text": "Wait just five minutes\u2014sodium channels slam shut silently while victims stay awake inside frozen bodies.",
+      "caps": "Victim stays *awake | body *PARALYZED"
+    },
+    {
+      "text": "In tropical waters, box jellyfish fire millions of spring-loaded harpoons in a single microsecond.",
+      "caps": "Jellyfish *fires | million *HARPOONS"
+    },
+    {
+      "text": "Pore-forming toxins punch actual holes into heart cells, leaking potassium wildly into blood.",
+      "caps": "*Punches holes | in heart *CELLS"
+    },
+    {
+      "text": "Excess potassium stops heart muscle signals cleanly inside under five terrifying minutes.",
+      "caps": "*Potassium spike | stops *HEART"
+    },
+    {
+      "text": "Even prettier shells hide danger\u2014geography cone snails pack two hundred distinct peptide toxins.",
+      "caps": "Cone snail *packs | 200 *TOXINS"
+    },
+    {
+      "text": "Inside hospital emergency rooms, doctors inject purified animal antibodies known as antivenom.",
+      "caps": "*Antivenom | binds toxic *PROTEINS"
+    },
+    {
+      "text": "Each antibody locks onto free venom enzymes before they shred another organ cell.",
+      "caps": "Neutralizes *enzymes | saves *ORGANS"
+    },
+    {
+      "text": "Meanwhile, ventilators push steady oxygen through locked chests until nerve blocks naturally clear.",
+      "caps": "*Ventilators | keep brain *ALIVE"
+    },
+    {
+      "text": "Every toxic weapon in nature reveals exactly which protein switches keep human life alive.",
+      "caps": "Every toxin *exposes | vital *SWITCHES",
+      "gap": 0.28
+    }
+  ]
+}

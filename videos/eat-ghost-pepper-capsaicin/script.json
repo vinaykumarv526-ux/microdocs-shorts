@@ -1,0 +1,44 @@
+{
+  "title": "What Ultra-Spicy Capsaicin Actually Does Inside Your Body \ud83c\udf36\ufe0f\ud83d\udd25",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Ultra-hot peppers feel like molten lava\u2014yet they don't burn a single cell.",
+      "caps": "Ghost peppers *don't | burn your *CELLS"
+    },
+    {
+      "text": "Capsaicin molecules simply trick heat sensors called TRPV1 on your tongue.",
+      "caps": "Tricks *TRPV1 | heat *RECEPTORS"
+    },
+    {
+      "text": "Those nerves scream to your brain that your mouth is literally on fire.",
+      "caps": "Nerves *scream | mouth on *FIRE"
+    },
+    {
+      "text": "Your tricked brain immediately hits panic buttons across your entire body.",
+      "caps": "Brain hits *full | emergency *ALARM"
+    },
+    {
+      "text": "Heartbeats pound faster, pupils widen, and sweat glands dump water to cool down.",
+      "caps": "Sweat *pours | heart *POUNDS"
+    },
+    {
+      "text": "Nose mucus floods your airways while stomach lining pumps protective slime fast.",
+      "caps": "Stomach *pumps | protective *MUCUS"
+    },
+    {
+      "text": "Moments later, your brain releases pain-blocking endorphins and happy dopamine waves.",
+      "caps": "*Endorphins rush | creating *SPICY HIGH"
+    },
+    {
+      "text": "Spiciness isn't a flavor at all\u2014it is pure biological pain hijacked for fun.",
+      "caps": "Spice is pure *pain | hacked for *FUN",
+      "gap": 0.22
+    }
+  ]
+}

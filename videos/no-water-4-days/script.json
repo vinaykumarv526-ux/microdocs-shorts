@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Drink Zero Water for 4 Days? \ud83c\udfdc\ufe0f\ud83e\ude78",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Your body survives weeks without food, yet dies in roughly four days without water.",
+      "caps": "Zero *water | lethal in *4 DAYS"
+    },
+    {
+      "text": "After twenty-four hours, your brain triggers urgent thirst while kidneys hoard fluids.",
+      "caps": "Hour *24 | kidneys *LOCK water"
+    },
+    {
+      "text": "Day two stops sweating completely\u2014causing core temperature to climb dangerously high.",
+      "caps": "Day 2 \u00b7 *No sweat | heat *CLIMBS"
+    },
+    {
+      "text": "By day three, blood volume shrinks and turns sluggish inside strained blood vessels.",
+      "caps": "Day 3 \u00b7 *Blood thickens | vessels *STRAIN"
+    },
+    {
+      "text": "Heartbeats race frantically over one hundred thirty beats per minute just to circulate.",
+      "caps": "Heart *races | above *130 BPM"
+    },
+    {
+      "text": "Brain tissue physically shrinks inward, pulling away from your skull with blinding pain.",
+      "caps": "*Brain shrinks | pulling from *SKULL"
+    },
+    {
+      "text": "Day four triggers toxic kidney shutdown, confusion, and sudden fatal shock.",
+      "caps": "Day 4 \u00b7 *Kidneys fail | shock *HITS"
+    },
+    {
+      "text": "Water isn't just a drink\u2014it is the fluid highway keeping your organs firing.",
+      "caps": "Water runs *every | organ *SYSTEM",
+      "gap": 0.22
+    }
+  ]
+}

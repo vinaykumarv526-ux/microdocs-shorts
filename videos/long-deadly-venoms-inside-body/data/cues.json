@@ -1,0 +1,163 @@
+{
+ "duration": 95.397,
+ "cues": [
+  {
+   "t": 0,
+   "type": "whoosh"
+  },
+  {
+   "t": 0.2,
+   "type": "sizzle",
+   "gain": 0.7
+  },
+  {
+   "t": 5.92,
+   "type": "slam"
+  },
+  {
+   "t": 6.07,
+   "type": "pop",
+   "gain": 0.65
+  },
+  {
+   "t": 10.735,
+   "type": "whoosh"
+  },
+  {
+   "t": 10.985,
+   "type": "sizzle",
+   "gain": 0.75
+  },
+  {
+   "t": 16.224,
+   "type": "whoosh"
+  },
+  {
+   "t": 16.404,
+   "type": "bubbles",
+   "dur": 1.2,
+   "gain": 0.65
+  },
+  {
+   "t": 21.498,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 21.748,
+   "type": "sizzle",
+   "gain": 0.7
+  },
+  {
+   "t": 26.506,
+   "type": "slam",
+   "gain": 0.85
+  },
+  {
+   "t": 31.608,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 31.808,
+   "type": "heartbeat",
+   "gain": 0.85
+  },
+  {
+   "t": 36.6,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 36.85,
+   "type": "sizzle",
+   "gain": 0.7
+  },
+  {
+   "t": 41.735,
+   "type": "whoosh"
+  },
+  {
+   "t": 41.915,
+   "type": "bubbles",
+   "dur": 1.2,
+   "gain": 0.65
+  },
+  {
+   "t": 47.064,
+   "type": "alarm",
+   "gain": 0.85
+  },
+  {
+   "t": 53.247,
+   "type": "whoosh"
+  },
+  {
+   "t": 53.447,
+   "type": "sizzle",
+   "gain": 0.7
+  },
+  {
+   "t": 58.603,
+   "type": "slam"
+  },
+  {
+   "t": 58.753,
+   "type": "pop",
+   "gain": 0.65
+  },
+  {
+   "t": 63.807,
+   "type": "whoosh"
+  },
+  {
+   "t": 64.057,
+   "type": "sizzle",
+   "gain": 0.75
+  },
+  {
+   "t": 68.724,
+   "type": "whoosh"
+  },
+  {
+   "t": 68.904,
+   "type": "bubbles",
+   "dur": 1.2,
+   "gain": 0.65
+  },
+  {
+   "t": 74.542,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 74.792,
+   "type": "sizzle",
+   "gain": 0.7
+  },
+  {
+   "t": 80.019,
+   "type": "slam",
+   "gain": 0.85
+  },
+  {
+   "t": 84.355,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 84.555,
+   "type": "heartbeat",
+   "gain": 0.85
+  },
+  {
+   "t": 89.655,
+   "type": "whoosh"
+  },
+  {
+   "t": 89.905,
+   "type": "sparkle",
+   "gain": 0.55
+  }
+ ]
+}

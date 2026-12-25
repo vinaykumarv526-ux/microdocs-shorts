@@ -1,0 +1,55 @@
+{
+ "duration": 33.642,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Caught inside a monster EF5 tornado, the wind itself isn't the worst killer.",
+   "start": 0.25,
+   "end": 4.306
+  },
+  {
+   "i": 1,
+   "text": "At three hundred miles an hour, ordinary grass and wood turn into bullets.",
+   "start": 4.466,
+   "end": 8.162
+  },
+  {
+   "i": 2,
+   "text": "Pressure inside the funnel drops sharply, making eardrums pop violently outward.",
+   "start": 8.322,
+   "end": 12.2
+  },
+  {
+   "i": 3,
+   "text": "Updraft currents lift cars and people hundreds of feet cleanly skyward.",
+   "start": 12.36,
+   "end": 15.88
+  },
+  {
+   "i": 4,
+   "text": "Spinning clouds choke airways with swirling mud, insulation glass, and fine dust.",
+   "start": 16.04,
+   "end": 20.658
+  },
+  {
+   "i": 5,
+   "text": "Most fatal injuries happen seconds later when swirling updrafts suddenly spit you out.",
+   "start": 20.818,
+   "end": 24.772
+  },
+  {
+   "i": 6,
+   "text": "Surviving inside requires dodging flying steel while protecting your skull.",
+   "start": 24.932,
+   "end": 28.528
+  },
+  {
+   "i": 7,
+   "text": "An EF5 tornado isn't wind\u2014it is a swirling blender of concrete and wood.",
+   "start": 28.688,
+   "end": 32.942
+  }
+ ]
+}

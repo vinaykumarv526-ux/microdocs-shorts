@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If Space Dust Hits You at 45,000 MPH \u2604\ufe0f\ud83d\udca5",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "A tiny speck of paint floating in orbit moves faster than any rifle bullet.",
+      "caps": "Tiny *paint speck | beats *ANY BULLET"
+    },
+    {
+      "text": "At forty-five thousand miles an hour, kinetic energy spikes to terrifying levels.",
+      "caps": "*45,000 MPH | insane *ENERGY"
+    },
+    {
+      "text": "Even one millimeter wide, it carries the explosive punch of a bowling ball.",
+      "caps": "1mm grain *hits | like a *BOWLING BALL"
+    },
+    {
+      "text": "On impact, metal doesn't bend\u2014both target and grain flash instantly to plasma.",
+      "caps": "Impact turns *solid | metal to *PLASMA"
+    },
+    {
+      "text": "Against an astronaut's suit, it punches a clean glowing crater straight through.",
+      "caps": "Punches *clean | through *KEVLAR layers"
+    },
+    {
+      "text": "Shockwaves rattle ribs while pressurized oxygen screams outward into vacuum.",
+      "caps": "Oxygen *screams | into *VACUUM"
+    },
+    {
+      "text": "That is why space stations wrap armored shields around every vital crew module.",
+      "caps": "ISS *armors | against tiny *GRAINS"
+    },
+    {
+      "text": "In deep orbit, even microscopic dust hits like hypervelocity artillery.",
+      "caps": "Tiny *orbital dust | hits like *ARTILLERY",
+      "gap": 0.22
+    }
+  ]
+}

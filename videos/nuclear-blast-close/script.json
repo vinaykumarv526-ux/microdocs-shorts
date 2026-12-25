@@ -1,0 +1,44 @@
+{
+  "title": "What Happens 1 Mile From a Nuclear Blast? \u2622\ufe0f\ud83d\udca5",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Standing one mile from a nuclear detonation breaks physics across four waves.",
+      "caps": "1 *mile away | 4 deadly *WAVES"
+    },
+    {
+      "text": "In ten milliseconds, X-rays heat surrounding air past ten million degrees.",
+      "caps": "*10 milliseconds | air hits *10M\u00b0F"
+    },
+    {
+      "text": "That blinding white flash moves at light speed, burning retinas instantly.",
+      "caps": "*Light flash | blinds *INSTANTLY"
+    },
+    {
+      "text": "Next comes pure thermal radiation\u2014igniting clothes and scorching skin in one second.",
+      "caps": "*Thermal wave | ignites in *1 SECOND"
+    },
+    {
+      "text": "Four seconds later, a silent wall of compressed air arrives faster than sound.",
+      "caps": "4s *shockwave | hits at *400 MPH"
+    },
+    {
+      "text": "Overpressure slams chest walls inward, collapsing lungs and shattering nearby glass.",
+      "caps": "Air slams *chest | lungs *COLLAPSE"
+    },
+    {
+      "text": "Invisible gamma rays pierce straight through concrete, shredding dividing bone marrow.",
+      "caps": "*Gamma rays | shred *CELL DNA"
+    },
+    {
+      "text": "In five seconds, light, heat, and pressure arrive one after another.",
+      "caps": "Light, heat, *shockwave | strike in *5 SECONDS",
+      "gap": 0.22
+    }
+  ]
+}

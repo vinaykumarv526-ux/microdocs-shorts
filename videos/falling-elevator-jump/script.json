@@ -1,0 +1,44 @@
+{
+  "title": "Why Jumping Inside a Falling Elevator Won't Save You \ud83d\uded7\ud83d\udca5",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "If an elevator falls fifty miles an hour, jumping last second seems genius.",
+      "caps": "Jump at *bottom | seems like *GENIUS"
+    },
+    {
+      "text": "Here is why physics destroys that trick in less than one second.",
+      "caps": "Physics *destroys | that *MYTH"
+    },
+    {
+      "text": "Even an Olympic vertical jump pushes you upward at barely seven miles hourly.",
+      "caps": "Best jump *only | cuts *7 MPH"
+    },
+    {
+      "text": "So instead of fifty, your body slams into steel floor at forty-three.",
+      "caps": "Still slam *floor | at *43 MPH"
+    },
+    {
+      "text": "Worse, you can't see the bottom\u2014jumping early slams your skull into ceiling.",
+      "caps": "Jump *too early | crack your *SKULL"
+    },
+    {
+      "text": "Standing upright concentrates lethal force straight through ankles, knees, and spine.",
+      "caps": "Standing *snaps | knees and *SPINE"
+    },
+    {
+      "text": "Instead, lying flat on your back spreads deceleration force across wide ribs.",
+      "caps": "Lie *flat down | spread *IMPACT"
+    },
+    {
+      "text": "Luckily, modern elevators clamp eight safety brakes the instant tension drops.",
+      "caps": "Modern *brakes | lock *AUTOMATICALLY",
+      "gap": 0.22
+    }
+  ]
+}

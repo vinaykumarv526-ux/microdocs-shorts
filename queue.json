@@ -1956,8 +1956,11 @@
       "Survival",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-30T16:25:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-30T16:25:00Z",
+    "uploaded_at": "2026-12-25T04:25:16.074793+00:00",
+    "youtube_url": "https://youtu.be/KpsKwY6p25s",
+    "thumbnail": "videos/fall-into-jupiter/thumbnail.jpg"
   },
   {
     "id": "drink-six-liters-water",
@@ -1975,8 +1978,11 @@
       "Medical",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-31T17:15:00Z"
+    "status": "scheduled",
+    "publish_at": "2026-12-31T17:15:00Z",
+    "uploaded_at": "2026-12-25T04:26:18.070048+00:00",
+    "youtube_url": "https://youtu.be/o1dt51yz9FQ",
+    "thumbnail": "videos/drink-six-liters-water/thumbnail.jpg"
   },
   {
     "id": "freezer-minus-40-body",
@@ -1994,8 +2000,11 @@
       "Survival",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-01T12:28:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-01T12:28:00Z",
+    "uploaded_at": "2026-12-25T04:27:17.282253+00:00",
+    "youtube_url": "https://youtu.be/T-mr9ZTnWHU",
+    "thumbnail": "videos/freezer-minus-40-body/thumbnail.jpg"
   },
   {
     "id": "hold-breath-until-blackout",
@@ -2490,5 +2499,24 @@
     ],
     "status": "ready",
     "publish_at": "2027-01-23T15:52:00Z"
+  },
+  {
+    "id": "marathon-nonstop-body",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/marathon-nonstop-body",
+    "video_file": "videos/marathon-nonstop-body/renders/marathon-nonstop-body.mp4",
+    "title": "What Happens Inside Your Body During a 26-Mile Marathon \ud83c\udfc3\ud83d\udd25 #Shorts",
+    "description": "Mile-by-mile inside your muscles, glycogen tank, and heart over 26.2 miles.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Marathon",
+      "Running",
+      "HumanBody",
+      "Fitness",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-24T17:04:00Z"
   }
 ]

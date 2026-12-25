@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Fly Into the Sun? \u2600\ufe0f\ud83d\udd25",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Fly toward the Sun, and you burn up millions of miles before touching it.",
+      "caps": "Burn up *long | before *TOUCHING Sun"
+    },
+    {
+      "text": "Its thin outer halo, the corona, blazes past three million degrees Fahrenheit.",
+      "caps": "Outer *corona | hits *3,600,000\u00b0F"
+    },
+    {
+      "text": "Intense X-rays and solar wind shred DNA and boil shield metal immediately.",
+      "caps": "*Solar rays | vaporize *SHIELDS"
+    },
+    {
+      "text": "As heat pours inward, your spacecraft cracks open into blinding superheated plasma.",
+      "caps": "Metal *cracks | into glowing *PLASMA"
+    },
+    {
+      "text": "Every hydrogen and carbon atom in your body splits apart into bare ions.",
+      "caps": "Body splits *apart | into *BARE IONS"
+    },
+    {
+      "text": "Before light even reaches your eyes, heat flash turns flesh straight into gas.",
+      "caps": "Flesh *flashes | straight to *GAS"
+    },
+    {
+      "text": "Yet NASA's armored Parker Probe survived nearby behind four-inch carbon foam.",
+      "caps": "*Carbon shield | braves *2,500\u00b0F"
+    },
+    {
+      "text": "To anything alive, our life-giving star is a blazing thermonuclear furnace.",
+      "caps": "Our star is a *thermonuclear | plasma *FURNACE",
+      "gap": 0.22
+    }
+  ]
+}

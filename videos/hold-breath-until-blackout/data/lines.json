@@ -1,0 +1,55 @@
+{
+ "duration": 32.503,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Hold your breath past two minutes, and your chest feels like it's catching fire.",
+   "start": 0.25,
+   "end": 3.805
+  },
+  {
+   "i": 1,
+   "text": "That panic isn't missing oxygen\u2014it is acid-forming carbon dioxide piling up.",
+   "start": 3.965,
+   "end": 8.188
+  },
+  {
+   "i": 2,
+   "text": "Your diaphragm spasms violently, trying to force your mouth open for air.",
+   "start": 8.348,
+   "end": 12.02
+  },
+  {
+   "i": 3,
+   "text": "Meanwhile, your spleen squeezes spare red blood cells into circulation automatically.",
+   "start": 12.18,
+   "end": 16.492
+  },
+  {
+   "i": 4,
+   "text": "If you resist long enough, brain oxygen plunges past the safety threshold.",
+   "start": 16.652,
+   "end": 20.489
+  },
+  {
+   "i": 5,
+   "text": "To protect neurons, your brainstem pulls the plug and knocks you unconscious.",
+   "start": 20.649,
+   "end": 24.325
+  },
+  {
+   "i": 6,
+   "text": "Once out cold, breathing reflex kicks back in automatically\u2014unless underwater.",
+   "start": 24.485,
+   "end": 28.748
+  },
+  {
+   "i": 7,
+   "text": "Your brain will knock you out just to take control of breathing again.",
+   "start": 28.908,
+   "end": 31.803
+  }
+ ]
+}

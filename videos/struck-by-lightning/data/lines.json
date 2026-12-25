@@ -1,0 +1,55 @@
+{
+ "duration": 34.172,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A single bolt packs three hundred million volts and heats air hotter than the Sun.",
+   "start": 0.25,
+   "end": 3.868
+  },
+  {
+   "i": 1,
+   "text": "When lightning strikes a human, most current races fast across damp outer skin.",
+   "start": 4.028,
+   "end": 7.89
+  },
+  {
+   "i": 2,
+   "text": "Sweat flashes instantly into steam, blowing apart shoes and leaving fern-like marks.",
+   "start": 8.05,
+   "end": 12.472
+  },
+  {
+   "i": 3,
+   "text": "Current punching deeper inside instantly jams your heart's delicate electrical pacemaker.",
+   "start": 12.632,
+   "end": 16.632
+  },
+  {
+   "i": 4,
+   "text": "Respiratory nerves freeze too\u2014stopping breathing even after your heart restarts.",
+   "start": 16.792,
+   "end": 20.855
+  },
+  {
+   "i": 5,
+   "text": "Meanwhile, muscles clamp so violently that bones can actually fracture mid-air.",
+   "start": 21.015,
+   "end": 24.989
+  },
+  {
+   "i": 6,
+   "text": "Shockingly, ninety percent survive\u2014yet many suffer permanent nerve and memory damage.",
+   "start": 25.149,
+   "end": 29.805
+  },
+  {
+   "i": 7,
+   "text": "Two milliseconds of sky electricity rewires your entire nervous system.",
+   "start": 29.965,
+   "end": 33.472
+  }
+ ]
+}

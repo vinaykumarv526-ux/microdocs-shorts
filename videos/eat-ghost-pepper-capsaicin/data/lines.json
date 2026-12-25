@@ -1,0 +1,55 @@
+{
+ "duration": 33.28,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Ultra-hot peppers feel like molten lava\u2014yet they don't burn a single cell.",
+   "start": 0.25,
+   "end": 3.829
+  },
+  {
+   "i": 1,
+   "text": "Capsaicin molecules simply trick heat sensors called TRPV1 on your tongue.",
+   "start": 3.989,
+   "end": 8.151
+  },
+  {
+   "i": 2,
+   "text": "Those nerves scream to your brain that your mouth is literally on fire.",
+   "start": 8.311,
+   "end": 11.42
+  },
+  {
+   "i": 3,
+   "text": "Your tricked brain immediately hits panic buttons across your entire body.",
+   "start": 11.58,
+   "end": 14.906
+  },
+  {
+   "i": 4,
+   "text": "Heartbeats pound faster, pupils widen, and sweat glands dump water to cool down.",
+   "start": 15.066,
+   "end": 19.43
+  },
+  {
+   "i": 5,
+   "text": "Nose mucus floods your airways while stomach lining pumps protective slime fast.",
+   "start": 19.59,
+   "end": 23.615
+  },
+  {
+   "i": 6,
+   "text": "Moments later, your brain releases pain-blocking endorphins and happy dopamine waves.",
+   "start": 23.775,
+   "end": 28.144
+  },
+  {
+   "i": 7,
+   "text": "Spiciness isn't a flavor at all\u2014it is pure biological pain hijacked for fun.",
+   "start": 28.304,
+   "end": 32.58
+  }
+ ]
+}

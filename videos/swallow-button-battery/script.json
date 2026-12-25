@@ -1,0 +1,44 @@
+{
+  "title": "Why Swallowing One Tiny Battery Melts Your Throat \ud83d\udd0b\u26a0\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Swallowing a tiny shiny coin battery causes irreversible damage in just two hours.",
+      "caps": "Tiny *coin battery | burns in *2 HOURS"
+    },
+    {
+      "text": "It isn't leaking acid\u2014wet throat mucus bridges the battery's positive and negative sides.",
+      "caps": "Saliva *closes | electrical *CIRCUIT"
+    },
+    {
+      "text": "Electrical current splits nearby water molecules straight into harsh caustic lye.",
+      "caps": "Current spawns *harsh | alkaline *LYE"
+    },
+    {
+      "text": "That liquid alkali burns cleanly through delicate esophagus muscle like drain cleaner.",
+      "caps": "Burns through *muscle | like *DRAIN CLEANER"
+    },
+    {
+      "text": "Even dead batteries hold enough residual voltage to scorch wet internal tissue.",
+      "caps": "*Dead batteries | STILL burn *TISSUE"
+    },
+    {
+      "text": "Within hours, deep ulcers can rupture straight into your windpipe or main aorta.",
+      "caps": "Can pierce *straight | into your *AORTA"
+    },
+    {
+      "text": "Worst of all, early symptoms look harmless like a simple cough or sore throat.",
+      "caps": "Looks *harmless | while *BURNING deep"
+    },
+    {
+      "text": "One electric spark inside wet tissue turns a toy battery into surgery.",
+      "caps": "Tiny *current | burns *INTERNAL walls",
+      "gap": 0.22
+    }
+  ]
+}

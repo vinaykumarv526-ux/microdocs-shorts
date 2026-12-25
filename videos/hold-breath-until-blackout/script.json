@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Hold Your Breath Until You Pass Out? \ud83e\udec1\u23f3",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Hold your breath past two minutes, and your chest feels like it's catching fire.",
+      "caps": "Hold *breath long | chest *BURNS"
+    },
+    {
+      "text": "That panic isn't missing oxygen\u2014it is acid-forming carbon dioxide piling up.",
+      "caps": "CO2 *buildup | triggers *PANIC"
+    },
+    {
+      "text": "Your diaphragm spasms violently, trying to force your mouth open for air.",
+      "caps": "*Diaphragm spasms | begging for *AIR"
+    },
+    {
+      "text": "Meanwhile, your spleen squeezes spare red blood cells into circulation automatically.",
+      "caps": "Spleen *pumps | backup *BLOOD"
+    },
+    {
+      "text": "If you resist long enough, brain oxygen plunges past the safety threshold.",
+      "caps": "Oxygen *crashes | past *SAFE limit"
+    },
+    {
+      "text": "To protect neurons, your brainstem pulls the plug and knocks you unconscious.",
+      "caps": "Brain pulls *plug | forces *BLACKOUT"
+    },
+    {
+      "text": "Once out cold, breathing reflex kicks back in automatically\u2014unless underwater.",
+      "caps": "Underwater blackout | inhales *WATER"
+    },
+    {
+      "text": "Your brain will knock you out just to take control of breathing again.",
+      "caps": "Brain forces *reset | to save *YOUR LIFE",
+      "gap": 0.22
+    }
+  ]
+}

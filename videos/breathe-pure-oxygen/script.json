@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Only Breathe 100% Oxygen? \ud83e\udee7\u26a0\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Air is only twenty-one percent oxygen\u2014so breathing one hundred percent sounds amazing.",
+      "caps": "Normal air is *21% | 100% sounds *GREAT"
+    },
+    {
+      "text": "Yet pure oxygen quietly transforms into chemical poison inside your own chest.",
+      "caps": "Pure oxygen *turns | into *POISON"
+    },
+    {
+      "text": "Extra oxygen spawns aggressive free radicals that rip apart delicate cell walls.",
+      "caps": "*Free radicals | shred *CELL walls"
+    },
+    {
+      "text": "Inside twenty-four hours, tiny air sacs inflame and swell with leaking fluid.",
+      "caps": "*24 hours in | lungs fill with *FLUID"
+    },
+    {
+      "text": "Nitrogen usually props alveoli open\u2014without it, lung pockets literally collapse shut.",
+      "caps": "Air pockets *collapse | without *NITROGEN"
+    },
+    {
+      "text": "Under deep diving pressure, pure oxygen attacks your brain even faster.",
+      "caps": "Under *pressure | brain *SEIZES fast"
+    },
+    {
+      "text": "Divers suffer sudden twitching, tunnel vision, and underwater convulsions within minutes.",
+      "caps": "Triggers *sudden | diving *SEIZURES"
+    },
+    {
+      "text": "Even life-giving oxygen becomes deadly when there is nothing left diluting it.",
+      "caps": "Too much *oxygen | burns your *LUNGS",
+      "gap": 0.22
+    }
+  ]
+}

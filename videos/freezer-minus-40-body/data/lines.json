@@ -1,0 +1,55 @@
+{
+ "duration": 33.431,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Step into minus forty degree cold unprotected, and your body enters emergency lockdown.",
+   "start": 0.25,
+   "end": 4.787
+  },
+  {
+   "i": 1,
+   "text": "Blood vessels in your fingers and nose slam shut to protect your warm core.",
+   "start": 4.947,
+   "end": 8.304
+  },
+  {
+   "i": 2,
+   "text": "Exposed skin freezes in under ten minutes as sharp ice crystals pierce cells.",
+   "start": 8.464,
+   "end": 12.313
+  },
+  {
+   "i": 3,
+   "text": "Violent muscle shivering burns energy wildly, trying to spark internal heat.",
+   "start": 12.473,
+   "end": 16.359
+  },
+  {
+   "i": 4,
+   "text": "Once core heat drops below ninety degrees, shivering stops and confusion hits.",
+   "start": 16.519,
+   "end": 20.769
+  },
+  {
+   "i": 5,
+   "text": "Slow, freezing blood thickens like syrup as electrical heartbeats stumble unevenly.",
+   "start": 20.929,
+   "end": 25.174
+  },
+  {
+   "i": 6,
+   "text": "Ironically, numb brains feel strangely warm right before fatal heart arrest.",
+   "start": 25.334,
+   "end": 29.282
+  },
+  {
+   "i": 7,
+   "text": "Extreme cold shuts down your body from your fingertips straight to your heart.",
+   "start": 29.442,
+   "end": 32.731
+  }
+ ]
+}

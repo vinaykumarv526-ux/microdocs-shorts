@@ -1,0 +1,55 @@
+{
+ "duration": 33.964,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Fly toward the Sun, and you burn up millions of miles before touching it.",
+   "start": 0.25,
+   "end": 3.751
+  },
+  {
+   "i": 1,
+   "text": "Its thin outer halo, the corona, blazes past three million degrees Fahrenheit.",
+   "start": 3.911,
+   "end": 8.2
+  },
+  {
+   "i": 2,
+   "text": "Intense X-rays and solar wind shred DNA and boil shield metal immediately.",
+   "start": 8.36,
+   "end": 12.644
+  },
+  {
+   "i": 3,
+   "text": "As heat pours inward, your spacecraft cracks open into blinding superheated plasma.",
+   "start": 12.804,
+   "end": 17.102
+  },
+  {
+   "i": 4,
+   "text": "Every hydrogen and carbon atom in your body splits apart into bare ions.",
+   "start": 17.262,
+   "end": 20.92
+  },
+  {
+   "i": 5,
+   "text": "Before light even reaches your eyes, heat flash turns flesh straight into gas.",
+   "start": 21.08,
+   "end": 25.066
+  },
+  {
+   "i": 6,
+   "text": "Yet NASA's armored Parker Probe survived nearby behind four-inch carbon foam.",
+   "start": 25.226,
+   "end": 29.192
+  },
+  {
+   "i": 7,
+   "text": "To anything alive, our life-giving star is a blazing thermonuclear furnace.",
+   "start": 29.352,
+   "end": 33.264
+  }
+ ]
+}

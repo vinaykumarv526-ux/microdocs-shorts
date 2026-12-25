@@ -1,0 +1,55 @@
+{
+ "duration": 31.611,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "A neutron star packs two whole Suns squeezed inside the width of a city.",
+   "start": 0.25,
+   "end": 3.948
+  },
+  {
+   "i": 1,
+   "text": "One sugar-cube scoop of it weighs as much as Mount Everest on Earth.",
+   "start": 4.108,
+   "end": 7.288
+  },
+  {
+   "i": 2,
+   "text": "Fly within miles, and gravity pulls millions of times harder on your feet.",
+   "start": 7.448,
+   "end": 11.312
+  },
+  {
+   "i": 3,
+   "text": "Your body stretches vertically into a thin bloody ribbon\u2014called spaghettification.",
+   "start": 11.472,
+   "end": 15.41
+  },
+  {
+   "i": 4,
+   "text": "Before touching ground, intense magnetic fields tear chemical bonds cleanly apart.",
+   "start": 15.57,
+   "end": 19.886
+  },
+  {
+   "i": 5,
+   "text": "Hitting the crust at half light speed releases nuclear blast energy.",
+   "start": 20.046,
+   "end": 23.109
+  },
+  {
+   "i": 6,
+   "text": "Your remains flatten thinner than a single atom across crystal iron crust.",
+   "start": 23.269,
+   "end": 26.769
+  },
+  {
+   "i": 7,
+   "text": "Next to black holes, neutron stars are nature's deadliest cosmic crushers.",
+   "start": 26.929,
+   "end": 30.911
+  }
+ ]
+}

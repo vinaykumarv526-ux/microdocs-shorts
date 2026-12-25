@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Drink 6 Liters of Water Fast? \ud83d\udca7\u26a0\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Water keeps you alive, yet drinking six liters in one hour can kill you.",
+      "caps": "*6 liters fast | can actually *KILL"
+    },
+    {
+      "text": "Healthy kidneys can only flush out about zero point eight liters every hour.",
+      "caps": "*Kidneys max out | at *0.8L/hour"
+    },
+    {
+      "text": "Excess plain water floods your bloodstream and dangerously dilutes vital blood sodium.",
+      "caps": "Blood *sodium drops | danger zone *LOW"
+    },
+    {
+      "text": "Through osmosis, water rushes inside your cells faster than walls can stretch.",
+      "caps": "Osmosis *floods | every single *CELL"
+    },
+    {
+      "text": "Red blood cells bloat outward while nerve signals start misfiring everywhere.",
+      "caps": "Cells *bloat up | signals *MISFIRE"
+    },
+    {
+      "text": "Worst of all, your thirsty brain swells tightly against rigid solid bone.",
+      "caps": "*Brain swells | against hard *SKULL"
+    },
+    {
+      "text": "Rising skull pressure crushes blood flow, causing seizures and coma rapidly.",
+      "caps": "Skull *pressure spikes | triggering *SEIZURES"
+    },
+    {
+      "text": "Even pure water turns toxic when you drown your body's sodium balance.",
+      "caps": "Too much *water | drowns your *BRAIN",
+      "gap": 0.22
+    }
+  ]
+}

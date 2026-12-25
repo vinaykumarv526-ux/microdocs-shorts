@@ -1,0 +1,44 @@
+{
+  "title": "What Happens If You Get Sucked Into a Tornado? \ud83c\udf2a\ufe0f\u26a0\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Caught inside a monster EF5 tornado, the wind itself isn't the worst killer.",
+      "caps": "Wind isn't *the | deadliest *PART"
+    },
+    {
+      "text": "At three hundred miles an hour, ordinary grass and wood turn into bullets.",
+      "caps": "*Wood splinters | fly like *BULLETS"
+    },
+    {
+      "text": "Pressure inside the funnel drops sharply, making eardrums pop violently outward.",
+      "caps": "Pressure *drops | eardrums *POP"
+    },
+    {
+      "text": "Updraft currents lift cars and people hundreds of feet cleanly skyward.",
+      "caps": "Updrafts *lift | cars *SKYWARD"
+    },
+    {
+      "text": "Spinning clouds choke airways with swirling mud, insulation glass, and fine dust.",
+      "caps": "Swirling *debris | chokes your *LUNGS"
+    },
+    {
+      "text": "Most fatal injuries happen seconds later when swirling updrafts suddenly spit you out.",
+      "caps": "Drop *impacts | cause *MOST DEATHS"
+    },
+    {
+      "text": "Surviving inside requires dodging flying steel while protecting your skull.",
+      "caps": "Protect your *head | from flying *STEEL"
+    },
+    {
+      "text": "An EF5 tornado isn't wind\u2014it is a swirling blender of concrete and wood.",
+      "caps": "A tornado is a *spinning | debris *BLENDER",
+      "gap": 0.22
+    }
+  ]
+}

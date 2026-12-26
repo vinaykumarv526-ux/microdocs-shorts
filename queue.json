@@ -2170,8 +2170,11 @@
       "Biology",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-09T14:26:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-09T14:26:00Z",
+    "uploaded_at": "2026-12-26T16:08:13.530758+00:00",
+    "youtube_url": "https://youtu.be/wln0NX8BAlc",
+    "thumbnail": "videos/eat-ghost-pepper-capsaicin/thumbnail.jpg"
   },
   {
     "id": "falling-elevator-jump",
@@ -2436,8 +2439,11 @@
       "Medical",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-19T17:43:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-19T17:43:00Z",
+    "uploaded_at": "2026-12-26T16:29:21.974961+00:00",
+    "youtube_url": "https://youtu.be/6Qxb-EvsuFA",
+    "thumbnail": "videos/crack-neck-risk/thumbnail.jpg"
   },
   {
     "id": "triple-gravity-earth",

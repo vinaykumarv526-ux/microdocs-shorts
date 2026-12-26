@@ -1,0 +1,44 @@
+{
+  "title": "What Snake Venom Actually Does Inside Your Blood \ud83d\udc0d\ud83e\ude78",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "One drop of viper venom doesn't just sting\u2014it hijacks blood chemistry immediately.",
+      "caps": "One *drop | hijacks *BLOOD"
+    },
+    {
+      "text": "Hemotoxic enzymes force millions of platelets to weld together into thick jelly.",
+      "caps": "Blood *clumps | into thick *JELLY"
+    },
+    {
+      "text": "Those sudden clots choke tiny lung vessels while eating away clotting proteins.",
+      "caps": "Clots *choke | delicate *LUNGS"
+    },
+    {
+      "text": "Then enzymes dissolve blood vessel walls from inside, triggering massive bruising.",
+      "caps": "Walls *dissolve | bleeding *INSIDE"
+    },
+    {
+      "text": "Meanwhile, cobra neurotoxins race straight into nerve gaps across your chest.",
+      "caps": "*Neurotoxins | race toward *CHEST"
+    },
+    {
+      "text": "Molecules plug acetylcholine locks, freezing diaphragm muscles completely still.",
+      "caps": "*Freezes lungs | muscle by *MUSCLE"
+    },
+    {
+      "text": "Only lab-crafted antivenom antibodies can latch onto venom and neutralize it.",
+      "caps": "*Antivenom | traps toxic *PROTEINS"
+    },
+    {
+      "text": "Venom is nature's microscopic biochemical weapon built to shut organs down.",
+      "caps": "Biochemical *weapon | shuts down *ORGANS",
+      "gap": 0.22
+    }
+  ]
+}

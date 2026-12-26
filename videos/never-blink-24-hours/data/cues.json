@@ -1,0 +1,101 @@
+{
+ "duration": 34.115,
+ "cues": [
+  {
+   "t": 0,
+   "type": "whoosh"
+  },
+  {
+   "t": 0.2,
+   "type": "tock",
+   "gain": 0.7
+  },
+  {
+   "t": 2.171,
+   "type": "slam"
+  },
+  {
+   "t": 2.321,
+   "type": "pop",
+   "gain": 0.65
+  },
+  {
+   "t": 4.191,
+   "type": "whoosh"
+  },
+  {
+   "t": 4.441,
+   "type": "tock",
+   "gain": 0.75
+  },
+  {
+   "t": 8.326,
+   "type": "whoosh"
+  },
+  {
+   "t": 8.506,
+   "type": "bubbles",
+   "dur": 1.2,
+   "gain": 0.65
+  },
+  {
+   "t": 10.674,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 10.874,
+   "type": "heartbeat",
+   "gain": 0.85
+  },
+  {
+   "t": 13.063,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 13.313,
+   "type": "tock",
+   "gain": 0.7
+  },
+  {
+   "t": 17.485,
+   "type": "slam",
+   "gain": 0.85
+  },
+  {
+   "t": 21.493,
+   "type": "thud",
+   "gain": 0.9
+  },
+  {
+   "t": 21.743,
+   "type": "tock",
+   "gain": 0.7
+  },
+  {
+   "t": 23.593,
+   "type": "whoosh"
+  },
+  {
+   "t": 23.773,
+   "type": "bubbles",
+   "dur": 1.2,
+   "gain": 0.65
+  },
+  {
+   "t": 25.734,
+   "type": "alarm",
+   "gain": 0.85
+  },
+  {
+   "t": 29.339,
+   "type": "whoosh"
+  },
+  {
+   "t": 29.589,
+   "type": "sparkle",
+   "gain": 0.55
+  }
+ ]
+}

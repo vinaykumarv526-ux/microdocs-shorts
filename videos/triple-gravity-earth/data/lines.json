@@ -1,0 +1,55 @@
+{
+ "duration": 32.567,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "If Earth's gravity suddenly tripled, your body immediately weighs five hundred pounds.",
+   "start": 0.25,
+   "end": 4.403
+  },
+  {
+   "i": 1,
+   "text": "Your knees buckle instantly under triple strain as simple standing feels impossible.",
+   "start": 4.563,
+   "end": 8.213
+  },
+  {
+   "i": 2,
+   "text": "Inside arteries, heavy blood pools rapidly down toward your ankles and calves.",
+   "start": 8.373,
+   "end": 12.479
+  },
+  {
+   "i": 3,
+   "text": "Your heart struggles furiously to pump thick blood three feet upward.",
+   "start": 12.639,
+   "end": 15.904
+  },
+  {
+   "i": 4,
+   "text": "Meanwhile, your ribcage feels stacked with bricks\u2014making every breath shallow.",
+   "start": 16.064,
+   "end": 20.043
+  },
+  {
+   "i": 5,
+   "text": "Outside, heavy skyscrapers groan while airplanes plunge sharply out of thinned air.",
+   "start": 20.203,
+   "end": 24.316
+  },
+  {
+   "i": 6,
+   "text": "Wait sixty seconds flat on the ground, and blood reaches your brain safely.",
+   "start": 24.476,
+   "end": 28.168
+  },
+  {
+   "i": 7,
+   "text": "Every beat of your heart quietly fights gravity every single second of life.",
+   "start": 28.328,
+   "end": 31.867
+  }
+ ]
+}

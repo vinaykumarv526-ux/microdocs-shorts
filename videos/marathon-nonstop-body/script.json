@@ -1,0 +1,44 @@
+{
+  "title": "What Happens Inside Your Body During a 26-Mile Marathon \ud83c\udfc3\ud83d\udd25",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Run twenty-six miles nonstop, and your body burns three thousand calories straight.",
+      "caps": "26 *miles | burns *3,000 CALORIES"
+    },
+    {
+      "text": "By mile five, heart rate jumps past one sixty, pumping oxygen four times faster.",
+      "caps": "Heart pumps *4x | more *OXYGEN"
+    },
+    {
+      "text": "Around mile twenty, muscles empty their last stored sugar\u2014known as hitting the wall.",
+      "caps": "Mile *20 | sugar hits *ZERO"
+    },
+    {
+      "text": "Suddenly legs feel like wet concrete while your brain urges you to quit.",
+      "caps": "Legs feel *like | solid *CONCRETE"
+    },
+    {
+      "text": "Forced to adapt, cells switch engines and burn fat slowly alongside lactic acid.",
+      "caps": "Body *flips | onto *FAT FUEL"
+    },
+    {
+      "text": "Meanwhile, three liters of sweat pour out while kidneys conserve every drop.",
+      "caps": "3 *liters sweat | kidneys *HOARD"
+    },
+    {
+      "text": "Microscopic tears ripple through calves while endorphins dull sharp pain signals.",
+      "caps": "*Micro-tears | heal *STRONGER"
+    },
+    {
+      "text": "Crossing the finish line proves muscles break down solely to rebuild stronger.",
+      "caps": "Muscles *break | to rebuild *STRONGER",
+      "gap": 0.22
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "title": "What If Earth's Gravity Tripled for 60 Seconds? \ud83c\udf0d\u2b07\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "If Earth's gravity suddenly tripled, your body immediately weighs five hundred pounds.",
+      "caps": "*3x gravity | weigh *500 POUNDS"
+    },
+    {
+      "text": "Your knees buckle instantly under triple strain as simple standing feels impossible.",
+      "caps": "Knees *buckle | legs turn *LEAD"
+    },
+    {
+      "text": "Inside arteries, heavy blood pools rapidly down toward your ankles and calves.",
+      "caps": "Blood *drains | down into *LEGS"
+    },
+    {
+      "text": "Your heart struggles furiously to pump thick blood three feet upward.",
+      "caps": "Heart *strains | pumping *UPWARD"
+    },
+    {
+      "text": "Meanwhile, your ribcage feels stacked with bricks\u2014making every breath shallow.",
+      "caps": "Chest feels *crushed | shallow *BREATH"
+    },
+    {
+      "text": "Outside, heavy skyscrapers groan while airplanes plunge sharply out of thinned air.",
+      "caps": "*Planes drop | bridges *FRACTURE"
+    },
+    {
+      "text": "Wait sixty seconds flat on the ground, and blood reaches your brain safely.",
+      "caps": "Lie *flat down | save brain *FLOW"
+    },
+    {
+      "text": "Every beat of your heart quietly fights gravity every single second of life.",
+      "caps": "Your heart *fights | gravity *24/7",
+      "gap": 0.22
+    }
+  ]
+}

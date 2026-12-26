@@ -1,0 +1,44 @@
+{
+  "title": "What Happens When a Submarine Implodes? \ud83d\udea2\ud83d\udca5",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "At twelve thousand feet underwater, one tiny hull crack triggers total collapse.",
+      "caps": "One *hull crack | total *COLLAPSE"
+    },
+    {
+      "text": "Water outside pushes inward at nearly six thousand pounds every square inch.",
+      "caps": "*6,000 PSI | crushes every *INCH"
+    },
+    {
+      "text": "The moment carbon fiber or steel buckles, seawater rockets inward faster than sound.",
+      "caps": "Water slams *in | faster than *SOUND"
+    },
+    {
+      "text": "Cabin air squeezes so violently it briefly heats hotter than the Sun's surface.",
+      "caps": "Compressed *air | flashes *HOT"
+    },
+    {
+      "text": "The entire hull flattens completely inside roughly one thousandth of a second.",
+      "caps": "Crushed flat *in | 1 *MILLISECOND"
+    },
+    {
+      "text": "Human nerves need ten milliseconds just to send pain toward your brain.",
+      "caps": "Brain needs *10 ms | just to *FEEL"
+    },
+    {
+      "text": "Meaning nobody inside ever hears a crack, sees darkness, or feels pain.",
+      "caps": "*Zero pain | brain never *KNOWS"
+    },
+    {
+      "text": "Deep-sea implosion finishes cleanly before a human brain even processes light.",
+      "caps": "Finishes *faster | than human *THOUGHT",
+      "gap": 0.22
+    }
+  ]
+}

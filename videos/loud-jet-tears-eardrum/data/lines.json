@@ -1,0 +1,55 @@
+{
+ "duration": 34.15,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Stand beside a roaring jet engine without ear protection, and sound draws blood.",
+   "start": 0.25,
+   "end": 4.119
+  },
+  {
+   "i": 1,
+   "text": "Decibels jump exponentially\u2014so one fifty is ten million times louder than chatter.",
+   "start": 4.279,
+   "end": 8.586
+  },
+  {
+   "i": 2,
+   "text": "Massive air shockwaves slam inward, stretching your thin eardrum past tearing.",
+   "start": 8.746,
+   "end": 12.729
+  },
+  {
+   "i": 3,
+   "text": "Tiny middle-ear bones rattle violently like hammers pounding on fluid cochlea.",
+   "start": 12.889,
+   "end": 16.544
+  },
+  {
+   "i": 4,
+   "text": "Inside fluid, sixteen thousand microscopic hair sensors snap flat like crushed grass.",
+   "start": 16.704,
+   "end": 21.443
+  },
+  {
+   "i": 5,
+   "text": "Unlike cut skin, human inner-ear hair cells NEVER grow back once snapped.",
+   "start": 21.603,
+   "end": 25.584
+  },
+  {
+   "i": 6,
+   "text": "Brain circuits misread dead spots, sparking permanent ringing called tinnitus.",
+   "start": 25.744,
+   "end": 29.644
+  },
+  {
+   "i": 7,
+   "text": "Extreme sound doesn't just feel loud\u2014it is an invisible mechanical hammer.",
+   "start": 29.804,
+   "end": 33.45
+  }
+ ]
+}

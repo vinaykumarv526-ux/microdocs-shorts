@@ -1,0 +1,55 @@
+{
+ "duration": 32.949,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "At twelve thousand feet underwater, one tiny hull crack triggers total collapse.",
+   "start": 0.25,
+   "end": 4.26
+  },
+  {
+   "i": 1,
+   "text": "Water outside pushes inward at nearly six thousand pounds every square inch.",
+   "start": 4.42,
+   "end": 8.307
+  },
+  {
+   "i": 2,
+   "text": "The moment carbon fiber or steel buckles, seawater rockets inward faster than sound.",
+   "start": 8.467,
+   "end": 12.742
+  },
+  {
+   "i": 3,
+   "text": "Cabin air squeezes so violently it briefly heats hotter than the Sun's surface.",
+   "start": 12.902,
+   "end": 16.704
+  },
+  {
+   "i": 4,
+   "text": "The entire hull flattens completely inside roughly one thousandth of a second.",
+   "start": 16.864,
+   "end": 20.523
+  },
+  {
+   "i": 5,
+   "text": "Human nerves need ten milliseconds just to send pain toward your brain.",
+   "start": 20.683,
+   "end": 23.948
+  },
+  {
+   "i": 6,
+   "text": "Meaning nobody inside ever hears a crack, sees darkness, or feels pain.",
+   "start": 24.108,
+   "end": 28.151
+  },
+  {
+   "i": 7,
+   "text": "Deep-sea implosion finishes cleanly before a human brain even processes light.",
+   "start": 28.311,
+   "end": 32.249
+  }
+ ]
+}

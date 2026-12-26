@@ -1,0 +1,44 @@
+{
+  "title": "Why Hanging Upside Down Can Kill You in Hours \ud83d\ude43\ud83e\ude78",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Hanging upside down for two minutes feels funny\u2014do it for hours, and lungs fail.",
+      "caps": "Upside down *for | hours turns *LETHAL"
+    },
+    {
+      "text": "Human blood veins inside legs carry one-way valves\u2014your skull veins have none.",
+      "caps": "*Skull veins | have *ZERO VALVES"
+    },
+    {
+      "text": "Gravity floods liters of dark blood straight into your eyes, throat, and brain.",
+      "caps": "Blood *floods | eyes and *BRAIN"
+    },
+    {
+      "text": "Brain vessels bulge violently under soaring pressure as optic nerves blur out.",
+      "caps": "Vessels *bulge | vision *BLURS"
+    },
+    {
+      "text": "Worse, heavy liver and stomach organs slide downward onto your delicate lungs.",
+      "caps": "*Heavy gut | squishes *LUNGS flat"
+    },
+    {
+      "text": "Your diaphragm can't push organs back upward\u2014trapping stale CO2 inside chest.",
+      "caps": "Cannot *push | air out *PROPERLY"
+    },
+    {
+      "text": "Within hours, drowned lungs and overworked heart rhythms crash toward fatal arrest.",
+      "caps": "Drowned *lungs | heart *EXHAUSTS"
+    },
+    {
+      "text": "Human anatomy evolved upright\u2014inverting it reverses every valve and organ.",
+      "caps": "Human organs *fail | when *INVERTED",
+      "gap": 0.22
+    }
+  ]
+}

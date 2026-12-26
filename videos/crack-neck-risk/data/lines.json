@@ -1,0 +1,55 @@
+{
+ "duration": 33.116,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "That loud crack in your neck isn't bones grinding\u2014it is exploding gas bubbles.",
+   "start": 0.25,
+   "end": 4.233
+  },
+  {
+   "i": 1,
+   "text": "Stretching facet joints lowers pressure, popping dissolved nitrogen right inside fluid.",
+   "start": 4.393,
+   "end": 8.663
+  },
+  {
+   "i": 2,
+   "text": "Fast motion fires tiny stretch sensors, releasing calming pain-relief endorphins.",
+   "start": 8.823,
+   "end": 13.169
+  },
+  {
+   "i": 3,
+   "text": "Yet running straight inside your neck vertebrae sit delicate vertebral arteries.",
+   "start": 13.329,
+   "end": 16.827
+  },
+  {
+   "i": 4,
+   "text": "These vessels deliver crucial oxygen straight upward toward your brainstem.",
+   "start": 16.987,
+   "end": 20.28
+  },
+  {
+   "i": 5,
+   "text": "A violent twist can tear the inner artery lining\u2014known as arterial dissection.",
+   "start": 20.44,
+   "end": 24.353
+  },
+  {
+   "i": 6,
+   "text": "Blood clots form inside that tear and shoot upward, triggering sudden stroke.",
+   "start": 24.513,
+   "end": 28.399
+  },
+  {
+   "i": 7,
+   "text": "Gentle stretching relieves tension safely without jerking blood vessels near your brain.",
+   "start": 28.559,
+   "end": 32.416
+  }
+ ]
+}

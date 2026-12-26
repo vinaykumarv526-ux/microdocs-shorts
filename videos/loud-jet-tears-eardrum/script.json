@@ -1,0 +1,44 @@
+{
+  "title": "What 150 Decibel Sound Waves Do Inside Your Ear \ud83d\udd0a\ud83e\ude78",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Stand beside a roaring jet engine without ear protection, and sound draws blood.",
+      "caps": "*150 decibels | turns sound *PHYSICAL"
+    },
+    {
+      "text": "Decibels jump exponentially\u2014so one fifty is ten million times louder than chatter.",
+      "caps": "10 *million times | louder than *SPEECH"
+    },
+    {
+      "text": "Massive air shockwaves slam inward, stretching your thin eardrum past tearing.",
+      "caps": "*Eardrum tears | cleanly *OPEN"
+    },
+    {
+      "text": "Tiny middle-ear bones rattle violently like hammers pounding on fluid cochlea.",
+      "caps": "Ear bones *hammer | fluid *SPIRAL"
+    },
+    {
+      "text": "Inside fluid, sixteen thousand microscopic hair sensors snap flat like crushed grass.",
+      "caps": "*Hair sensors | snap *FOREVER"
+    },
+    {
+      "text": "Unlike cut skin, human inner-ear hair cells NEVER grow back once snapped.",
+      "caps": "Never *grow back | once *BROKEN"
+    },
+    {
+      "text": "Brain circuits misread dead spots, sparking permanent ringing called tinnitus.",
+      "caps": "Sparks *forever | ringing *TINNITUS"
+    },
+    {
+      "text": "Extreme sound doesn't just feel loud\u2014it is an invisible mechanical hammer.",
+      "caps": "Loud sound *is | a physical *HAMMER",
+      "gap": 0.22
+    }
+  ]
+}

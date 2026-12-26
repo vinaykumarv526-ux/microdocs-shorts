@@ -1,0 +1,55 @@
+{
+ "duration": 35.526,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Hanging upside down for two minutes feels funny\u2014do it for hours, and lungs fail.",
+   "start": 0.25,
+   "end": 4.528
+  },
+  {
+   "i": 1,
+   "text": "Human blood veins inside legs carry one-way valves\u2014your skull veins have none.",
+   "start": 4.688,
+   "end": 9.078
+  },
+  {
+   "i": 2,
+   "text": "Gravity floods liters of dark blood straight into your eyes, throat, and brain.",
+   "start": 9.238,
+   "end": 13.385
+  },
+  {
+   "i": 3,
+   "text": "Brain vessels bulge violently under soaring pressure as optic nerves blur out.",
+   "start": 13.545,
+   "end": 17.291
+  },
+  {
+   "i": 4,
+   "text": "Worse, heavy liver and stomach organs slide downward onto your delicate lungs.",
+   "start": 17.451,
+   "end": 21.316
+  },
+  {
+   "i": 5,
+   "text": "Your diaphragm can't push organs back upward\u2014trapping stale CO2 inside chest.",
+   "start": 21.476,
+   "end": 26.252
+  },
+  {
+   "i": 6,
+   "text": "Within hours, drowned lungs and overworked heart rhythms crash toward fatal arrest.",
+   "start": 26.412,
+   "end": 30.673
+  },
+  {
+   "i": 7,
+   "text": "Human anatomy evolved upright\u2014inverting it reverses every valve and organ.",
+   "start": 30.833,
+   "end": 34.826
+  }
+ ]
+}

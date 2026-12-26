@@ -1,0 +1,55 @@
+{
+ "duration": 34.115,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Every time you blink, eyelids paint three protective layers across your eyeballs.",
+   "start": 0.25,
+   "end": 4.091
+  },
+  {
+   "i": 1,
+   "text": "Hold your eyes taped open past ten seconds, and oily tear film cracks.",
+   "start": 4.251,
+   "end": 8.226
+  },
+  {
+   "i": 2,
+   "text": "Exposed cornea tissue has zero blood vessels\u2014it pulls oxygen straight from tears.",
+   "start": 8.386,
+   "end": 12.963
+  },
+  {
+   "i": 3,
+   "text": "As moisture evaporates, light scatters weirdly and vision smears into foggy blur.",
+   "start": 13.123,
+   "end": 17.385
+  },
+  {
+   "i": 4,
+   "text": "Microscopic friction sparks sharp burning signals straight into optic nerves.",
+   "start": 17.545,
+   "end": 21.393
+  },
+  {
+   "i": 5,
+   "text": "After minutes dry, dusty specks scratch tiny pits directly across eye surface.",
+   "start": 21.553,
+   "end": 25.634
+  },
+  {
+   "i": 6,
+   "text": "Tear glands flood wildly while your brain screams to slam eyelids shut.",
+   "start": 25.794,
+   "end": 29.239
+  },
+  {
+   "i": 7,
+   "text": "Without constant blinking, crystal-clear eyeballs literally dry into cloudy leather.",
+   "start": 29.399,
+   "end": 33.415
+  }
+ ]
+}

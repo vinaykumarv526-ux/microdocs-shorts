@@ -2249,8 +2249,11 @@
       "HumanBody",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-13T14:30:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-13T14:30:00Z",
+    "uploaded_at": "2026-12-26T19:37:58.135598+00:00",
+    "youtube_url": "https://youtu.be/BHU9LsY5uPE",
+    "thumbnail": "videos/anesthesia-brain-shutdown/thumbnail.jpg"
   },
   {
     "id": "nuclear-blast-close",
@@ -2518,8 +2521,11 @@
       "Biology",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-23T15:52:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-23T15:52:00Z",
+    "uploaded_at": "2026-12-26T19:23:37.061115+00:00",
+    "youtube_url": "https://youtu.be/lgN32QrLp3I",
+    "thumbnail": "videos/venom-inside-bloodstream/thumbnail.jpg"
   },
   {
     "id": "marathon-nonstop-body",

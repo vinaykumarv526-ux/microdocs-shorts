@@ -1,0 +1,55 @@
+{
+ "duration": 34.166,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "One drop of viper venom doesn't just sting\u2014it hijacks blood chemistry immediately.",
+   "start": 0.25,
+   "end": 4.701
+  },
+  {
+   "i": 1,
+   "text": "Hemotoxic enzymes force millions of platelets to weld together into thick jelly.",
+   "start": 4.861,
+   "end": 8.813
+  },
+  {
+   "i": 2,
+   "text": "Those sudden clots choke tiny lung vessels while eating away clotting proteins.",
+   "start": 8.973,
+   "end": 12.795
+  },
+  {
+   "i": 3,
+   "text": "Then enzymes dissolve blood vessel walls from inside, triggering massive bruising.",
+   "start": 12.955,
+   "end": 17.075
+  },
+  {
+   "i": 4,
+   "text": "Meanwhile, cobra neurotoxins race straight into nerve gaps across your chest.",
+   "start": 17.235,
+   "end": 21.202
+  },
+  {
+   "i": 5,
+   "text": "Molecules plug acetylcholine locks, freezing diaphragm muscles completely still.",
+   "start": 21.362,
+   "end": 25.566
+  },
+  {
+   "i": 6,
+   "text": "Only lab-crafted antivenom antibodies can latch onto venom and neutralize it.",
+   "start": 25.726,
+   "end": 29.533
+  },
+  {
+   "i": 7,
+   "text": "Venom is nature's microscopic biochemical weapon built to shut organs down.",
+   "start": 29.693,
+   "end": 33.466
+  }
+ ]
+}

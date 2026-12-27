@@ -2483,8 +2483,11 @@
       "Anatomy",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-21T16:12:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-21T16:12:00Z",
+    "uploaded_at": "2026-12-27T17:07:03.050870+00:00",
+    "youtube_url": "https://youtu.be/THPvckIjr2k",
+    "thumbnail": "videos/upside-down-24-hours/thumbnail.jpg"
   },
   {
     "id": "loud-jet-tears-eardrum",
@@ -2502,8 +2505,11 @@
       "Physics",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-22T12:57:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-22T12:57:00Z",
+    "uploaded_at": "2026-12-27T16:44:09.790082+00:00",
+    "youtube_url": "https://youtu.be/sHwQRjqkoMU",
+    "thumbnail": "videos/loud-jet-tears-eardrum/thumbnail.jpg"
   },
   {
     "id": "venom-inside-bloodstream",

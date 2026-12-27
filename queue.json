@@ -2211,8 +2211,9 @@
       "Chemistry",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-11T16:18:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-11T16:18:00Z",
+    "youtube_url": "https://youtu.be/3iu3HmDTTpc"
   },
   {
     "id": "space-dust-45000mph",
@@ -2347,8 +2348,11 @@
       "Curiosity",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-18T17:16:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-18T17:16:00Z",
+    "uploaded_at": "2026-12-27T19:27:59.698687+00:00",
+    "youtube_url": "https://youtu.be/YXibqobzUsk",
+    "thumbnail": "videos/never-blink-24-hours/thumbnail.jpg"
   },
   {
     "id": "long-survive-solar-system",

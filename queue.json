@@ -2132,8 +2132,9 @@
       "Science",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-07T15:18:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-07T15:18:00Z",
+    "youtube_url": "https://youtu.be/70UaZAGhMEk"
   },
   {
     "id": "stand-on-neutron-star",
@@ -2192,8 +2193,9 @@
       "HumanBody",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-10T13:36:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-10T13:36:00Z",
+    "youtube_url": "https://youtu.be/20NW8upxDjs"
   },
   {
     "id": "liquid-nitrogen-touch",

@@ -2152,8 +2152,9 @@
       "BlackHole",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-08T17:43:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-08T17:43:00Z",
+    "youtube_url": "https://youtu.be/kGI44BiAp7I"
   },
   {
     "id": "eat-ghost-pepper-capsaicin",
@@ -2233,8 +2234,9 @@
       "Orbit",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-12T17:28:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-12T17:28:00Z",
+    "youtube_url": "https://youtu.be/7pJGAt_GlaA"
   },
   {
     "id": "anesthesia-brain-shutdown",

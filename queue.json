@@ -2274,8 +2274,11 @@
       "Science",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-14T14:01:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-14T14:01:00Z",
+    "uploaded_at": "2026-12-29T17:40:43.734805+00:00",
+    "youtube_url": "https://youtu.be/ULay7cARYpc",
+    "thumbnail": "videos/nuclear-blast-close/thumbnail.jpg"
   },
   {
     "id": "titan-moon-landing",
@@ -2334,8 +2337,11 @@
       "Implosion",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-17T13:22:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-17T13:22:00Z",
+    "uploaded_at": "2026-12-29T17:54:43.832151+00:00",
+    "youtube_url": "https://youtu.be/JIeDRdQy5IQ",
+    "thumbnail": "videos/submarine-implosion-depth/thumbnail.jpg"
   },
   {
     "id": "never-blink-24-hours",

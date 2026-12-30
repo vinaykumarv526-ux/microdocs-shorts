@@ -201,6 +201,17 @@ def main():
             folder = Path(ready_item["folder"])
             video_path = Path(ready_item["video_file"])
             if not video_path.exists():
+                if not (folder / "generate_audio.py").exists():
+                    match = next((t for t in TOPICS if t.get("id") == ready_item["id"]), None)
+                    if match:
+                        print(f"Generating missing project folder for '{ready_item['id']}' using upgraded 3-stage renderer...")
+                        create_project_for_topic(match, style=ready_item.get("style", "deep-dive"), force=True)
+                    else:
+                        print(f"[SKIP] Missing source folder '{folder}' and topic '{ready_item['id']}' not in catalog.")
+                        ready_item["status"] = "missing_source"
+                        with open(QUEUE_FILE, "w", encoding="utf-8") as f:
+                            json.dump(queue, f, indent=2)
+                        continue
                 render_project(folder, ready_item["id"])
 
             thumb_file = folder / "thumbnail.jpg"

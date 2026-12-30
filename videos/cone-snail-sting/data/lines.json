@@ -1,0 +1,55 @@
+{
+ "duration": 35.8,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Pick up this pretty patterned ocean shell, and a hidden harpoon shoots straight in.",
+   "start": 0.25,
+   "end": 3.955
+  },
+  {
+   "i": 1,
+   "text": "The geography cone snail fires venom through a hollow needle-sharp tooth.",
+   "start": 4.115,
+   "end": 7.713
+  },
+  {
+   "i": 2,
+   "text": "First it drops insulin-like chemicals to crash blood sugar and stun prey instantly.",
+   "start": 7.873,
+   "end": 11.976
+  },
+  {
+   "i": 3,
+   "text": "Pain signals barely register because conotoxins block sodium nerve gates silently.",
+   "start": 12.136,
+   "end": 16.527
+  },
+  {
+   "i": 4,
+   "text": "Within ten minutes, lips turn numb while eyelids droop from spreading paralysis.",
+   "start": 16.687,
+   "end": 20.663
+  },
+  {
+   "i": 5,
+   "text": "Worse, there is ZERO antivenom\u2014doctors must pump lungs by machine for hours.",
+   "start": 20.823,
+   "end": 25.218
+  },
+  {
+   "i": 6,
+   "text": "Surprisingly, scientists turned one cone toxin into pain medicine stronger than morphine.",
+   "start": 25.378,
+   "end": 30.16
+  },
+  {
+   "i": 7,
+   "text": "Never touch mysterious ocean shells\u2014one sting packs two hundred deadly toxins.",
+   "start": 30.32,
+   "end": 34.88
+  }
+ ]
+}

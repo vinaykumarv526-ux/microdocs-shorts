@@ -1,0 +1,44 @@
+{
+  "title": "Why One Tiny Ocean Snail Venom Paralyzes in Minutes \ud83d\udc1a\u26a0\ufe0f",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Pick up this pretty patterned ocean shell, and a hidden harpoon shoots straight in.",
+      "caps": "Pretty *shell | shoots hidden *HARPOON"
+    },
+    {
+      "text": "The geography cone snail fires venom through a hollow needle-sharp tooth.",
+      "caps": "Hollow *tooth | fires lethal *TOXIN"
+    },
+    {
+      "text": "First it drops insulin-like chemicals to crash blood sugar and stun prey instantly.",
+      "caps": "Crashes *blood | sugar to *STUN"
+    },
+    {
+      "text": "Pain signals barely register because conotoxins block sodium nerve gates silently.",
+      "caps": "*Blocks nerves | practically *PAINLESS"
+    },
+    {
+      "text": "Within ten minutes, lips turn numb while eyelids droop from spreading paralysis.",
+      "caps": "10 *minutes | numbness *SPREADS"
+    },
+    {
+      "text": "Worse, there is ZERO antivenom\u2014doctors must pump lungs by machine for hours.",
+      "caps": "*Zero antivenom | requires *VENTILATOR"
+    },
+    {
+      "text": "Surprisingly, scientists turned one cone toxin into pain medicine stronger than morphine.",
+      "caps": "Venom became *strong | pain *MEDICINE"
+    },
+    {
+      "text": "Never touch mysterious ocean shells\u2014one sting packs two hundred deadly toxins.",
+      "caps": "One sting *holds | 200 *TOXINS",
+      "gap": 0.22
+    }
+  ]
+}

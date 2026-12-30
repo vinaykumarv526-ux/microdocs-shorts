@@ -20,11 +20,11 @@
     "keep_min_max_views": 600,
     "keep_min_sub_gain": 2
   },
-  "last_observation_utc": "2026-12-25T03:50:00Z",
+  "last_observation_utc": "2026-12-30T19:48:42Z",
   "last_channel_snapshot": {
-    "views": 27946,
+    "views": 33054,
     "subscribers": 22,
-    "videos": 78
+    "videos": 87
   },
   "history": [
     {
@@ -36,6 +36,18 @@
       "avg_views": 358.3,
       "max_views": 1534,
       "reason": "Analytics showed inside-out tech explainers averaged 169 views (0-3 views recently) while Human Body & Survival deep-dive Shorts hit 977-1,534 views. Prioritizing HUMAN_BODY_DEEP_DIVE + rotating only top styles (deep-dive, tall-tale, inside-out-architectural)."
+    },
+    {
+      "observed_utc": "2026-12-30T19:48:42Z",
+      "evaluated_method": "HUMAN_BODY_DEEP_DIVE",
+      "decision": "KEEP_METHOD",
+      "next_method": "HUMAN_BODY_DEEP_DIVE",
+      "evaluated_count": 9,
+      "avg_views": 564.56,
+      "max_views": 1005,
+      "view_delta": 5108,
+      "sub_delta": 0,
+      "reason": "Reach target met on HUMAN_BODY_DEEP_DIVE: avg=564.6, max=1005, sub_delta=+0."
     }
   ]
 }

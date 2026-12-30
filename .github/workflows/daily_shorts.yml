@@ -54,10 +54,10 @@ jobs:
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
           SOFTWARE_GL: "1"
           CHROME: "/usr/bin/google-chrome"
-          QS: "&res=0.75&aa=0&shadow=512"
-          FPS: "24"
-          MAX_UPLOADS_PER_RUN: "2"
-          MAX_RUN_MINUTES: "36"
+          QS: "&res=1&aa=1&shadow=1024"
+          FPS: "30"
+          MAX_UPLOADS_PER_RUN: "1"
+          MAX_RUN_MINUTES: "42"
         run: |
           python tools/reach_observer.py || echo "Reach observer notice"
           xvfb-run --auto-servernum python tools/run_scheduled_job.py

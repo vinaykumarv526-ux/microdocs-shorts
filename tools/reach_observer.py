@@ -48,10 +48,6 @@ def get_youtube_service():
         token_uri="https://oauth2.googleapis.com/token",
         client_id=cid,
         client_secret=csec,
-        scopes=[
-            "https://www.googleapis.com/auth/youtube.readonly",
-            "https://www.googleapis.com/auth/youtube.upload",
-        ],
     )
     creds.refresh(Request())
     return build("youtube", "v3", credentials=creds)

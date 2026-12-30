@@ -1,0 +1,55 @@
+{
+ "duration": 34.216,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Run twenty-six miles nonstop, and your body burns three thousand calories straight.",
+   "start": 0.25,
+   "end": 4.458
+  },
+  {
+   "i": 1,
+   "text": "By mile five, heart rate jumps past one sixty, pumping oxygen four times faster.",
+   "start": 4.618,
+   "end": 9.446
+  },
+  {
+   "i": 2,
+   "text": "Around mile twenty, muscles empty their last stored sugar\u2014known as hitting the wall.",
+   "start": 9.606,
+   "end": 13.591
+  },
+  {
+   "i": 3,
+   "text": "Suddenly legs feel like wet concrete while your brain urges you to quit.",
+   "start": 13.751,
+   "end": 16.968
+  },
+  {
+   "i": 4,
+   "text": "Forced to adapt, cells switch engines and burn fat slowly alongside lactic acid.",
+   "start": 17.128,
+   "end": 21.57
+  },
+  {
+   "i": 5,
+   "text": "Meanwhile, three liters of sweat pour out while kidneys conserve every drop.",
+   "start": 21.73,
+   "end": 25.537
+  },
+  {
+   "i": 6,
+   "text": "Microscopic tears ripple through calves while endorphins dull sharp pain signals.",
+   "start": 25.697,
+   "end": 29.573
+  },
+  {
+   "i": 7,
+   "text": "Crossing the finish line proves muscles break down solely to rebuild stronger.",
+   "start": 29.733,
+   "end": 33.516
+  }
+ ]
+}

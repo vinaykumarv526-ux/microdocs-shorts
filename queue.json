@@ -2298,8 +2298,11 @@
       "Astronomy",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-15T12:28:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-15T12:28:00Z",
+    "uploaded_at": "2026-12-30T17:21:15.274597+00:00",
+    "youtube_url": "https://youtu.be/9EoEAlGhVPk",
+    "thumbnail": "videos/titan-moon-landing/thumbnail.jpg"
   },
   {
     "id": "inside-300mph-tornado",
@@ -2569,8 +2572,11 @@
       "Fitness",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-24T17:04:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-24T17:04:00Z",
+    "uploaded_at": "2026-12-30T17:33:48.857666+00:00",
+    "youtube_url": "https://youtu.be/63iZ3raxq2g",
+    "thumbnail": "videos/marathon-nonstop-body/thumbnail.jpg"
   },
   {
     "id": "cone-snail-sting",

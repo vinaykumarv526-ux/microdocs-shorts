@@ -2603,8 +2603,9 @@
       "Biology",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-25T14:52:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-25T14:52:00Z",
+    "youtube_url": "https://youtu.be/O-65uysSIVQ"
   },
   {
     "id": "skydiver-hit-ocean",

@@ -1,0 +1,44 @@
+{
+  "title": "Why Hitting Ocean Water at 120 MPH Feels Like Concrete \ud83e\ude82\ud83d\udca5",
+  "voice": "en-US-ChristopherNeural",
+  "speed": 1.0,
+  "lead": 0.25,
+  "outro": 0.7,
+  "gap": 0.16,
+  "music": "tension",
+  "lines": [
+    {
+      "text": "Falling from a plane, landing over blue water looks way softer than stone.",
+      "caps": "Ocean *landing | looks way *SOFTER"
+    },
+    {
+      "text": "At one hundred twenty miles an hour, water behaves practically like solid steel.",
+      "caps": "At *120 MPH | water feels *STEEL"
+    },
+    {
+      "text": "Water molecules are heavy and packed tightly\u2014they simply cannot move aside fast.",
+      "caps": "Water *can't | move aside *FAST"
+    },
+    {
+      "text": "Your body slams down from one twenty to zero inside roughly two feet.",
+      "caps": "Stops in *2 feet | exceeds *100G"
+    },
+    {
+      "text": "Sudden hundred-G shock snaps femurs, pelvis, and ribs violently inward.",
+      "caps": "Shock *snaps | ribs and *SPINE"
+    },
+    {
+      "text": "Inside your chest, soft heart and aorta try keeping moving forward cleanly.",
+      "caps": "*Internal organs | tear on *IMPACT"
+    },
+    {
+      "text": "Even surviving initial impact leaves unconscious skydivers drowning seconds afterward.",
+      "caps": "Blackout *leads | straight to *DROWNING"
+    },
+    {
+      "text": "At terminal velocity, liquid ocean hits just as unforgiving as concrete pavement.",
+      "caps": "High speed *water | hits like *CONCRETE",
+      "gap": 0.22
+    }
+  ]
+}

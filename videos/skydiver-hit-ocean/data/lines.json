@@ -1,0 +1,55 @@
+{
+ "duration": 34.864,
+ "voice": "en-US-ChristopherNeural",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Falling from a plane, landing over blue water looks way softer than stone.",
+   "start": 0.25,
+   "end": 3.888
+  },
+  {
+   "i": 1,
+   "text": "At one hundred twenty miles an hour, water behaves practically like solid steel.",
+   "start": 4.048,
+   "end": 8.205
+  },
+  {
+   "i": 2,
+   "text": "Water molecules are heavy and packed tightly\u2014they simply cannot move aside fast.",
+   "start": 8.365,
+   "end": 12.617
+  },
+  {
+   "i": 3,
+   "text": "Your body slams down from one twenty to zero inside roughly two feet.",
+   "start": 12.777,
+   "end": 16.541
+  },
+  {
+   "i": 4,
+   "text": "Sudden hundred-G shock snaps femurs, pelvis, and ribs violently inward.",
+   "start": 16.701,
+   "end": 20.954
+  },
+  {
+   "i": 5,
+   "text": "Inside your chest, soft heart and aorta try keeping moving forward cleanly.",
+   "start": 21.114,
+   "end": 25.159
+  },
+  {
+   "i": 6,
+   "text": "Even surviving initial impact leaves unconscious skydivers drowning seconds afterward.",
+   "start": 25.319,
+   "end": 29.582
+  },
+  {
+   "i": 7,
+   "text": "At terminal velocity, liquid ocean hits just as unforgiving as concrete pavement.",
+   "start": 29.742,
+   "end": 33.944
+  }
+ ]
+}

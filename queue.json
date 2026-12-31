@@ -2386,8 +2386,11 @@
       "3DAnimation",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2026-12-23T17:12:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-28T17:48:00Z",
+    "uploaded_at": "2026-12-31T04:50:09.798483+00:00",
+    "youtube_url": "https://youtu.be/hGX0ZdCeE4I",
+    "thumbnail": "videos/long-survive-solar-system/thumbnail.jpg"
   },
   {
     "id": "long-human-body-limits",
@@ -2405,8 +2408,11 @@
       "Science",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-02T20:14:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-02T20:14:00Z",
+    "uploaded_at": "2026-12-31T04:52:57.983906+00:00",
+    "youtube_url": "https://youtu.be/3-gWdHnnCRI",
+    "thumbnail": "videos/long-human-body-limits/thumbnail.jpg"
   },
   {
     "id": "long-deadly-venoms-inside-body",
@@ -2424,8 +2430,11 @@
       "Medical",
       "MicroDocs"
     ],
-    "status": "ready",
-    "publish_at": "2027-01-10T18:08:00Z"
+    "status": "scheduled",
+    "publish_at": "2027-01-10T18:08:00Z",
+    "uploaded_at": "2026-12-31T04:55:56.876566+00:00",
+    "youtube_url": "https://youtu.be/37hdbou3dkI",
+    "thumbnail": "videos/long-deadly-venoms-inside-body/thumbnail.jpg"
   },
   {
     "id": "long-deepest-ocean-to-space",
@@ -2596,5 +2605,43 @@
     ],
     "status": "ready",
     "publish_at": "2027-01-25T14:52:00Z"
+  },
+  {
+    "id": "skydiver-hit-ocean",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/skydiver-hit-ocean",
+    "video_file": "videos/skydiver-hit-ocean/renders/skydiver-hit-ocean.mp4",
+    "title": "Why Hitting Ocean Water at 120 MPH Feels Like Concrete \ud83e\ude82\ud83d\udca5 #Shorts",
+    "description": "Surface tension and rapid deceleration when falling into water at terminal velocity.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Skydiving",
+      "Water",
+      "Physics",
+      "Survival",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-26T16:51:00Z"
+  },
+  {
+    "id": "swallow-magnetic-sand-metal",
+    "style": "deep-dive",
+    "format": "short",
+    "folder": "videos/swallow-magnetic-sand-metal",
+    "video_file": "videos/swallow-magnetic-sand-metal/renders/swallow-magnetic-sand-metal.mp4",
+    "title": "What Happens Inside Your Stomach If You Eat Iron Metal? \ud83e\uddf2\ud83e\ude7a #Shorts",
+    "description": "How hydrochloric stomach acid reacts with iron particles\u2014and why organs tear.\n\nWatch the full 3D breakdown!\n\nSubscribe to @MicroDocsOfficial for daily 3D science explainers!\n\n#Shorts #Science #MicroDocs #3DAnimation #HumanBody",
+    "tags": [
+      "Shorts",
+      "Medical",
+      "Stomach",
+      "HumanBody",
+      "Chemistry",
+      "MicroDocs"
+    ],
+    "status": "ready",
+    "publish_at": "2027-01-27T17:43:00Z"
   }
 ]

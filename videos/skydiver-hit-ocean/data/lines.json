@@ -1,5 +1,5 @@
 {
- "duration": 34.864,
+ "duration": 34.863,
  "voice": "en-US-ChristopherNeural",
  "speed": 1.0,
  "lines": [
@@ -30,26 +30,26 @@
   {
    "i": 4,
    "text": "Sudden hundred-G shock snaps femurs, pelvis, and ribs violently inward.",
-   "start": 16.701,
-   "end": 20.954
+   "start": 16.7,
+   "end": 20.953
   },
   {
    "i": 5,
    "text": "Inside your chest, soft heart and aorta try keeping moving forward cleanly.",
-   "start": 21.114,
-   "end": 25.159
+   "start": 21.113,
+   "end": 25.158
   },
   {
    "i": 6,
    "text": "Even surviving initial impact leaves unconscious skydivers drowning seconds afterward.",
-   "start": 25.319,
+   "start": 25.318,
    "end": 29.582
   },
   {
    "i": 7,
    "text": "At terminal velocity, liquid ocean hits just as unforgiving as concrete pavement.",
    "start": 29.742,
-   "end": 33.944
+   "end": 33.943
   }
  ]
 }
